@@ -2,7 +2,7 @@
 // Local PDF writer, A4, standard Helvetica fonts with WinAnsi encoding.
 const DentalPDF=(()=>{
 const navy='0.082 0.22 0.306',gold='0.68 0.53 0.27',green='0.13 0.42 0.27';
-function literal(s){return '('+Array.from(String(s).replace(/[–—−]/g,'-').replace(/•/g,'-').replace(/…/g,'...').replace(/[„“”]/g,'"').replace(/[‘’]/g,"'")).map(c=>{let n=c.charCodeAt(0);if(n===8364)n=128;if(n>255)n=63;return '\\'+n.toString(8).padStart(3,'0');}).join('')+')';}
+function literal(s){return '('+Array.from(String(s).replace(/[–—−]/g,'-').replace(/•/g,'-').replace(/…/g,'...').replace(/[„“”]/g,'"').replace(/[‘’]/g,"'")).map(c=>{let n=c.charCodeAt(0);if(n===8364)n=128;if(n===8594)n=62;if(n===8776)n=126;if(n>255)n=63;return '\\'+n.toString(8).padStart(3,'0');}).join('')+')';}
 function make(){let pages=[],ops=[];const text=(s,x,y,size=12,bold=false,color=navy)=>ops.push(`${color} rg BT /${bold?'F2':'F1'} ${size} Tf 1 0 0 1 ${x} ${842-y} Tm ${literal(s)} Tj ET`);const line=(x,y,w)=>ops.push(`${gold} RG 1 w ${x} ${842-y} m ${x+w} ${842-y} l S`);const rect=(x,y,w,h)=>ops.push(`${gold} RG 1 w ${x} ${842-y-h} ${w} ${h} re S`);const cap=()=>ops.push(`${gold} rg 247 765 m 297 786 l 347 765 l 297 744 l h f 270 750 m 297 739 l 324 750 l 324 730 l 297 720 l 270 730 l h f 337 762 m 340 762 l 340 734 l 337 734 l h f`);
 const ctx=typeof document!=='undefined'?document.createElement('canvas').getContext('2d'):null;
 function wrap(s,size,bold,width=495){if(String(s).includes('\n'))return String(s).split('\n').flatMap(t=>t?wrap(t,size,bold,width):['']);if(ctx)ctx.font=`${bold?'bold ':''}${size}px Arial`;const measure=t=>ctx?ctx.measureText(t).width:t.length*size*.58;let out=[],row='';for(const word of String(s).split(/\s+/)){let w=word;while(measure(w)>width){let k=1;while(k<w.length&&measure(w.slice(0,k+1))<=width)k++;if(row){out.push(row);row='';}out.push(w.slice(0,k));w=w.slice(k);}if(row&&measure(row+' '+w)>width){out.push(row);row=w;}else row+=(row?' ':'')+w;}if(row)out.push(row);return out;}
@@ -40,7 +40,7 @@ y=d.block('Monolithische Kronen, Teilkronen und Füllungen herstellen',45,252,15
 y=d.block(data.title.replace(/^LF\\s*8\\s*–\\s*/,''),45,y+2,12,true,black);
 d.line(45,y,505);y+=22;
 }d.text('Seite '+n,45,810,10);return y;}
-function parts(q){return [[q.question,13,true,navy],['Richtige Antwort: '+q.options[q.correct],12,true,green],['Fachliche Erklärung: '+q.explanation,11,false,navy],['Merksatz: '+q.merksatz,11,true,navy]];}
+function parts(q){if(data.topics)return [[q.title,12,true,navy],[q.situation,11,false,navy],[q.question,13,true,navy],[q.rounding,10,false,navy],["Lösung: "+q.options[q.correct],12,true,green],["Vollständiger Rechenweg:\n"+q.rechenweg,11,false,navy],["Fachliche Erklärung: "+q.explanation,11,false,navy],["Merksatz: "+q.merksatz,11,true,navy]];return [[q.question,13,true,navy],['Richtige Antwort: '+q.options[q.correct],12,true,green],['Fachliche Erklärung: '+q.explanation,11,false,navy],['Merksatz: '+q.merksatz,11,true,navy]];}
 function layout(q,scale){return parts(q).map(([s,z,b,c])=>{z=Math.round(z*scale*10)/10;return {rows:d.wrap(s,z,b,505),z,b,c};});}
 function height(p){return 19+p.reduce((a,r)=>a+r.rows.length*(r.z+3)+5,0);}
 // Common notes area, based on the longest page including the first-page header.
@@ -54,7 +54,7 @@ if(notesY>725)throw new Error('Aufgabe zu lang für eine PDF-Seite mit Notizen')
 const lineCount=Math.floor((785-notesY-28)/20)+1;
 for(let i=0;i<data.questions.length;i++){
 let y=header();
-d.text(data.cases?'KUNDENAUFTRAG '+String(data.questions[i].case+1).padStart(2,'0')+' - TEILAUFGABE '+data.questions[i].part+' / 3':'FRAGE '+String(i+1).padStart(2,'0')+' / '+data.questions.length,45,y,10,true,gold);y+=19;
+d.text(data.topics?'RECHENAUFGABE '+String(i+1).padStart(2,'0')+' / '+data.questions.length:data.cases?'KUNDENAUFTRAG '+String(data.questions[i].case+1).padStart(2,'0')+' - TEILAUFGABE '+data.questions[i].part+' / 3':'FRAGE '+String(i+1).padStart(2,'0')+' / '+data.questions.length,45,y,10,true,gold);y+=19;
 for(const r of layouts[i]){for(const t of r.rows){d.text(t,45,y,r.z,r.b,r.c);y+=r.z+3;}y+=5;}
 d.text('Eigene Notizen',45,notesY+10,10,true,navy);
 for(let j=0;j<lineCount;j++)d.line(45,notesY+28+j*20,505);
@@ -63,9 +63,9 @@ const competencies={"Grundlage": "Grundlegende Kenntnisse über monolithische Kr
 function certificate(data,result,name){const d=make();d.rect(27,27,541,788);d.rect(34,34,527,774);brandedHeader(d,true);
 let displayName=name.trim()||'Anonyme Teilnahme';let nameSize=23;while(nameSize>12&&d.wrap(displayName,nameSize,true,445).length>2)nameSize--;let nameRows=d.wrap(displayName,nameSize,true,445);if(nameRows.length>2){nameRows=nameRows.slice(0,2);nameRows[1]=nameRows[1].slice(0,-3)+'...';}
 let y=270;for(const row of nameRows){d.text(row,75,y,nameSize,true);y+=nameSize+5;}y+=12;
-y=d.block(data.cases?'Nachweis über die Teilnahme am digitalen Praxistraining':'Nachweis über die Teilnahme am digitalen Wissenstraining',75,y,14,false,navy,445)+8;y=d.block(data.title,75,y,17,true,navy,445)+10;y=d.block('Monolithische Kronen, Teilkronen und Füllungen herstellen',75,y,12,false,navy,445)+12;
+y=d.block(data.topics?'Nachweis über die Teilnahme am digitalen Fachrechnen':data.cases?'Nachweis über die Teilnahme am digitalen Praxistraining':'Nachweis über die Teilnahme am digitalen Wissenstraining',75,y,14,false,navy,445)+8;y=d.block(data.title,75,y,17,true,navy,445)+10;y=d.block('Monolithische Kronen, Teilkronen und Füllungen herstellen',75,y,12,false,navy,445)+12;
 for(const [label,value] of [['Punkte',result.points+' / '+data.questions.length],['Ergebnis',result.percent+' %'],['Note',result.grade],['Trainingsdauer',result.duration],['Datum',result.date]]){d.text(label,75,y,14,true);d.text(value,290,y,14);y+=25;}d.line(75,y,445);
-const competence=data.cases?'Kenntnisse zur fachlich begründeten Bearbeitung zahntechnischer Kundenaufträge, zur Werkstoffauswahl, Arbeitsplanung, Fehlerursachenanalyse und Qualitätssicherung.':competencies[data.title.split(' – ').pop()];if(competence){y+=24;d.text('Trainierte Fachkompetenzen',75,y,14,true,gold);y=d.block(competence,75,y+23,12,false,navy,445)+8;d.line(75,y,445);}
+const competence=data.topics?'Kenntnisse zur Berechnung von Materialbedarf und Materialkosten, Sinterschrumpfung und Vergrößerungsfaktoren, Schichtstärken, Mischungsverhältnissen sowie Arbeitszeit und anteiligen Arbeitskosten.':data.cases?'Kenntnisse zur fachlich begründeten Bearbeitung zahntechnischer Kundenaufträge, zur Werkstoffauswahl, Arbeitsplanung, Fehlerursachenanalyse und Qualitätssicherung.':competencies[data.title.split(' – ').pop()];if(competence){y+=24;d.text('Trainierte Fachkompetenzen',75,y,14,true,gold);y=d.block(competence,75,y+23,12,false,navy,445)+8;d.line(75,y,445);}
 d.block('Digitaler Trainingsnachweis – kein amtliches Prüfungszeugnis.',75,y+24,11,false,navy,445);return d.bytes();}
 function download(bytes,name){const url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);}
 return {solutions,certificate,download};})();
