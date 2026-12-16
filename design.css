@@ -1,0 +1,19 @@
+:root{color-scheme:dark;--navy:#15384e;--gold:#d4b578;--green:#78d6a0}*{box-sizing:border-box}body{margin:0;background:var(--navy);color:white;font-family:Arial,sans-serif;text-align:center}header{padding:5px 12px 26px;border-bottom:1px solid var(--gold)}.cap{font-size:36px;margin-bottom:20px}.welcome{font-size:14px;letter-spacing:3px;font-weight:bold;color:var(--gold);line-height:1.5}h1{font-size:28px;color:var(--gold);margin:16px 0}.subtitle{font-size:20px;letter-spacing:7px;font-weight:bold;color:var(--gold)}header h2{font-size:24px;margin:29px 0 0}.intro{padding:8px 0 14px}.intro h2{font-size:20px;margin:15px 0 24px}.intro p{font-size:15px;line-height:1.5;margin:0}main{max-width:1100px;margin:auto;padding:0 16px 24px}.section-title{color:var(--gold);font-size:22px;margin:22px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{display:flex;flex-direction:column;align-items:stretch;background:#153a52;border:1px solid var(--gold);border-radius:8px;padding:14px;min-width:0;overflow-wrap:anywhere}.card h3{color:var(--gold);font-size:20px;margin:0 0 7px}.field-title{color:var(--gold);font-weight:bold;font-size:15px;line-height:1.4}.description{color:var(--green);font-size:14px;line-height:1.5;margin:4px 0}.details{font-size:12px;line-height:1.5;margin:4px 0 12px}hr{width:100%;border:0;border-top:1px solid var(--gold);margin:9px 0}.action,.back{display:block;color:var(--gold);background:#20475f;border:1px solid var(--gold);border-radius:6px;padding:12px 6px;text-decoration:none;font-weight:bold;font-size:14px;line-height:1.4}.card .action{margin-top:auto}.pending{opacity:.8}.back{margin-top:16px;text-align:left}.notice{line-height:1.6}a:focus-visible{outline:3px solid white;outline-offset:3px}footer{padding:20px;border-top:1px solid var(--gold)}footer a{color:var(--gold);font-size:12px;text-decoration:none}@media(max-width:600px){main{padding:0 9px 20px}.grid{gap:8px}.card{padding:10px 7px}.card h3{font-size:17px}.field-title,.description{font-size:12px}.details{font-size:11px}.action{font-size:12px}h1{font-size:24px}.subtitle{font-size:16px;letter-spacing:4px}header h2{font-size:21px}.intro h2{font-size:17px}.intro p{font-size:13px}}@media(max-width:330px){.grid{grid-template-columns:1fr}}
+
+.competence{border:1px solid var(--gold);border-radius:8px;padding:16px;margin:0 0 18px;background:#153a52}.competence h3{color:var(--gold);margin:0 0 10px;font-size:18px}.competence p{color:var(--green);line-height:1.6;margin:0;font-size:15px}.card .description{margin-bottom:14px}
+
+.exam-card{grid-column:1 / -1}.exam-card .exam-action{background:#20475f;color:#ff9999;border-color:var(--gold)}.exam-card .exam-action:hover{background:#28536d}
+
+/* V7: kompakter Willkommensbereich */
+#welcome{padding:14px 12px 12px;border-bottom:0;}
+#welcome .cap{color:var(--gold);margin:0 0 6px;line-height:0;}
+#welcome .welcome{font-size:15px;letter-spacing:2px;line-height:1.35;}
+#welcome h1{font-size:clamp(22px,3.5vw,32px);line-height:1.2;margin:7px 0;}
+#welcome .subtitle{display:flex;align-items:center;justify-content:center;gap:12px;max-width:660px;margin:0 auto;font-size:15px;letter-spacing:2px;line-height:1.4;}
+#welcome .subtitle::before,#welcome .subtitle::after{content:"";height:1px;background:var(--gold);flex:1;max-width:150px;}
+#welcome h2{font-size:20px;line-height:1.3;margin:12px 0 0;}
+.intro{padding:0 0 12px;border-bottom:1px solid var(--gold);}
+.intro h2{font-size:15px;line-height:1.5;margin:0 0 6px;}
+.intro p{font-size:15px;line-height:1.5;margin:0;}
+.intro + .section-title{font-size:20px;margin:12px 0;}
+@media(max-width:600px){#welcome{padding:10px 8px;}#welcome .cap svg{width:48px;height:34px;}#welcome .welcome,#welcome .subtitle{font-size:13px;letter-spacing:1px;}#welcome .subtitle{gap:8px;}#welcome h2,.intro + .section-title{font-size:18px;} .intro h2,.intro p{font-size:13px;}}
