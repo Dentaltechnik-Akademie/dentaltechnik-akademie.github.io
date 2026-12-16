@@ -54,7 +54,7 @@ if(notesY>725)throw new Error('Aufgabe zu lang für eine PDF-Seite mit Notizen')
 const lineCount=Math.floor((785-notesY-28)/20)+1;
 for(let i=0;i<data.questions.length;i++){
 let y=header();
-d.text('FRAGE '+String(i+1).padStart(2,'0')+' / '+data.questions.length,45,y,10,true,gold);y+=19;
+d.text(data.cases?'KUNDENAUFTRAG '+String(data.questions[i].case+1).padStart(2,'0')+' - TEILAUFGABE '+data.questions[i].part+' / 3':'FRAGE '+String(i+1).padStart(2,'0')+' / '+data.questions.length,45,y,10,true,gold);y+=19;
 for(const r of layouts[i]){for(const t of r.rows){d.text(t,45,y,r.z,r.b,r.c);y+=r.z+3;}y+=5;}
 d.text('Eigene Notizen',45,notesY+10,10,true,navy);
 for(let j=0;j<lineCount;j++)d.line(45,notesY+28+j*20,505);
@@ -63,9 +63,9 @@ const competencies={"Grundlage": "Grundlegende Kenntnisse über monolithische Kr
 function certificate(data,result,name){const d=make();d.rect(27,27,541,788);d.rect(34,34,527,774);brandedHeader(d,true);
 let displayName=name.trim()||'Anonyme Teilnahme';let nameSize=23;while(nameSize>12&&d.wrap(displayName,nameSize,true,445).length>2)nameSize--;let nameRows=d.wrap(displayName,nameSize,true,445);if(nameRows.length>2){nameRows=nameRows.slice(0,2);nameRows[1]=nameRows[1].slice(0,-3)+'...';}
 let y=270;for(const row of nameRows){d.text(row,75,y,nameSize,true);y+=nameSize+5;}y+=12;
-y=d.block('Nachweis über die Teilnahme am digitalen Wissenstraining',75,y,14,false,navy,445)+8;y=d.block(data.title,75,y,17,true,navy,445)+10;y=d.block('Monolithische Kronen, Teilkronen und Füllungen herstellen',75,y,12,false,navy,445)+12;
+y=d.block(data.cases?'Nachweis über die Teilnahme am digitalen Praxistraining':'Nachweis über die Teilnahme am digitalen Wissenstraining',75,y,14,false,navy,445)+8;y=d.block(data.title,75,y,17,true,navy,445)+10;y=d.block('Monolithische Kronen, Teilkronen und Füllungen herstellen',75,y,12,false,navy,445)+12;
 for(const [label,value] of [['Punkte',result.points+' / '+data.questions.length],['Ergebnis',result.percent+' %'],['Note',result.grade],['Trainingsdauer',result.duration],['Datum',result.date]]){d.text(label,75,y,14,true);d.text(value,290,y,14);y+=25;}d.line(75,y,445);
-const competence=competencies[data.title.split(' – ').pop()];if(competence){y+=24;d.text('Trainierte Fachkompetenzen',75,y,14,true,gold);y=d.block(competence,75,y+23,12,false,navy,445)+8;d.line(75,y,445);}
+const competence=data.cases?'Kenntnisse zur fachlich begründeten Bearbeitung zahntechnischer Kundenaufträge, zur Werkstoffauswahl, Arbeitsplanung, Fehlerursachenanalyse und Qualitätssicherung.':competencies[data.title.split(' – ').pop()];if(competence){y+=24;d.text('Trainierte Fachkompetenzen',75,y,14,true,gold);y=d.block(competence,75,y+23,12,false,navy,445)+8;d.line(75,y,445);}
 d.block('Digitaler Trainingsnachweis – kein amtliches Prüfungszeugnis.',75,y+24,11,false,navy,445);return d.bytes();}
 function download(bytes,name){const url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);}
 return {solutions,certificate,download};})();
