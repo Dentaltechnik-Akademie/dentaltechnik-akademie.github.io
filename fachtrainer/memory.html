@@ -1,0 +1,1332 @@
+
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Memory Dental</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    background: #153a52;
+    color: #ffffff;
+}
+
+.trainer {
+    max-width: 800px;
+    margin: auto;
+    padding: 18px;
+    border: 1px solid #d4b578;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h1 {
+    color: #d4b578;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.untertitel {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #d4b578;
+    margin: 18px 0;
+}
+
+.gold {
+    color: #d4b578;
+}
+
+.gruen {
+    color: #78d6a0;
+}
+
+.rot {
+    color: #ff9090;
+}
+
+.datenbankinfo {
+    color: #d4b578;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.themenauswahl {
+    background: #20475f;
+    border: 1px solid #d4b578;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 18px;
+}
+
+.thementitel {
+    color: #d4b578;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.themenbeschreibung {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+select {
+    width: 100%;
+    padding: 14px 10px;
+    background: #153a52;
+    color: #ffffff;
+    border: 1px solid #d4b578;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+option {
+    background: #153a52;
+    color: #ffffff;
+}
+
+.themeninfo {
+    color: #d4b578;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+button {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 14px 8px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    line-height: 1.4;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+button:focus-visible,
+select:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+.button-gold {
+    background: #d4b578;
+    color: #153a52;
+}
+
+.button-blau {
+    background: #20475f;
+    color: #d4b578;
+    border: 1px solid #d4b578;
+}
+
+.startbutton {
+    width: 100%;
+    margin-top: 12px;
+}
+
+.aktives-thema {
+    color: #d4b578;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.statistik {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.statistik-box {
+    background: #20475f;
+    border: 1px solid #d4b578;
+    border-radius: 8px;
+    padding: 12px 4px;
+}
+
+.statistik-zahl {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.statistik-label {
+    font-size: 12px;
+}
+
+.fortschritt {
+    width: 100%;
+    height: 12px;
+    background: #20475f;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.fortschritt-balken {
+    height: 100%;
+    width: 0%;
+    background: #d4b578;
+    transition: width 0.3s;
+}
+
+.fortschritt-text {
+    font-size: 12px;
+    color: #d4b578;
+    margin-bottom: 18px;
+}
+
+.spielanleitung {
+    background: #20475f;
+    border: 1px solid #d4b578;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.spaltenkopf {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    color: #d4b578;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.spielfeld {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px;
+}
+
+.memorykarte {
+    width: 100%;
+    min-height: 100px;
+    background: #20475f;
+    border: 1px solid #d4b578;
+    border-radius: 10px;
+    color: #ffffff;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    overflow-wrap: anywhere;
+    transition: background 0.15s;
+}
+
+.memorykarte.begriff {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.memorykarte.erklaerung {
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+.memorykarte:not(:disabled):hover {
+    border-color: #ffffff;
+}
+
+.memorykarte.ausgewaehlt {
+    background: #d4b578;
+    color: #153a52;
+    border-color: #ffffff;
+}
+
+.memorykarte.richtig {
+    background: #216b43;
+    color: #ffffff;
+    border-color: #78d6a0;
+}
+
+.memorykarte.falsch {
+    background: #a83c46;
+    color: #ffffff;
+    border-color: #ff9090;
+}
+
+.memorykarte:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+.paarzeichen {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #a5f0c1;
+}
+
+.meldung {
+    min-height: 44px;
+    font-size: 14px;
+    color: #d4b578;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+.aktionen {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.ergebnis {
+    background: #20475f;
+    border: 2px solid #d4b578;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 18px;
+}
+
+.ergebnis-titel {
+    color: #d4b578;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.ergebnis-text {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.abschluss {
+    color: #d4b578;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+.footer {
+    color: #ffffff;
+    font-size: 12px;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 5px;
+    }
+
+    .trainer {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .spielfeld {
+        gap: 7px;
+    }
+
+    .memorykarte {
+        min-height: 110px;
+        padding: 8px;
+    }
+
+    .memorykarte.begriff {
+        font-size: 14px;
+    }
+
+    .memorykarte.erklaerung {
+        font-size: 12px;
+    }
+
+    .statistik-zahl {
+        font-size: 22px;
+    }
+
+    .statistik-label {
+        font-size: 11px;
+    }
+
+    button {
+        font-size: 13px;
+    }
+
+}
+
+#stufenauswahl { border:0; border-top:1px solid #d4b578; padding:14px 0 0; margin:18px 0 0; min-width:0; }
+#stufenauswahl legend { color:#d4b578; font-weight:bold; padding:0 6px; }
+.stufenraster { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.stufe { color:white; border:2px solid transparent; overflow-wrap:anywhere; padding:10px 5px; }
+.stufe0 { background:#217747; } .stufe1 { background:#2866a0; } .stufe2 { background:#995b16; } .stufe3 { background:#b49a60; color:#153a52; }
+.stufe4 { grid-column:1/-1; background:#153a52; border-color:#d4b578; }
+.stufe[aria-pressed="true"] { outline:2px solid white; outline-offset:2px; }
+.stufe[aria-pressed="true"]::before { content:"✓ "; }
+.stufenanzahl { display:block; font-size:12px; font-weight:normal; margin-top:4px; }
+
+/* Mobile Ruecknavigation */
+.ruecknavigation { display: grid; gap: 10px; margin: 20px 0 0; }
+.ruecknavigation a { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px; border: 1px solid #d4b578; border-radius: 8px; background: #20475f; color: #d4b578; font-size: 15px; font-weight: bold; text-decoration: none; overflow-wrap: anywhere; }
+.ruecknavigation a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+@media (max-width: 480px) {
+  .trainer { padding: 10px; }
+  .themenauswahl { padding: 10px; }
+  .statistik { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .statistik-box { min-width: 0; overflow-wrap: anywhere; }
+  .memorykarte.erklaerung { font-size: 13px; }
+  .aktionen, .navigation, .bewertung { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  button { overflow-wrap: anywhere; }
+}
+</style>
+
+</head>
+
+<body>
+
+<main class="trainer">
+
+    <div style="font-size:36px;">🧩</div>
+
+    <h1>Memory Dental</h1>
+
+    <div class="untertitel">
+        Dein interaktives Fachwort-Zuordnungsspiel
+    </div>
+
+    <div class="gold"
+         style="font-size:13px;margin-top:8px;">
+
+        Lesen. Zuordnen. Einprägen.
+
+    </div>
+
+    <div class="datenbankinfo" id="datenbankinfo">
+
+        Fachwortdatenbank wird geladen ...
+
+    </div>
+
+    <hr>
+
+    <section class="themenauswahl" id="themenauswahl">
+
+        <div class="thementitel">
+
+            🧩 Themenbereich auswählen
+
+        </div>
+
+        <div class="themenbeschreibung">
+
+            Wähle einen zahntechnischen Themenbereich
+            und ordne zehn Fachbegriffe ihren
+            passenden Erklärungen zu.
+
+        </div>
+
+        <select id="themenbereich"
+                aria-label="Themenbereich auswählen"
+                onchange="themaGeaendert()"
+                disabled>
+
+            <option value="">
+                Bitte Themenbereich auswählen
+            </option>
+
+            <option value="Alles gemischt">
+                Alles gemischt
+            </option>
+
+        </select>
+
+        <fieldset id="stufenauswahl" hidden>
+            <legend>Schwierigkeitsgrad auswählen</legend>
+            <div class="stufenraster">
+                <button type="button" class="stufe stufe0" data-stufe="Grundlage" aria-pressed="false" onclick="stufeWaehlen(this.dataset.stufe)">Grundlage<span class="stufenanzahl"></span></button>
+                <button type="button" class="stufe stufe1" data-stufe="Aufbau" aria-pressed="false" onclick="stufeWaehlen(this.dataset.stufe)">Aufbau<span class="stufenanzahl"></span></button>
+                <button type="button" class="stufe stufe2" data-stufe="Vertiefung" aria-pressed="false" onclick="stufeWaehlen(this.dataset.stufe)">Vertiefung<span class="stufenanzahl"></span></button>
+                <button type="button" class="stufe stufe3" data-stufe="Meisterhaft" aria-pressed="false" onclick="stufeWaehlen(this.dataset.stufe)">Meisterhaft<span class="stufenanzahl"></span></button>
+                <button type="button" class="stufe stufe4" data-stufe="Alle Schwierigkeitsgrade gemischt" aria-pressed="false" onclick="stufeWaehlen(this.dataset.stufe)">Alle Schwierigkeitsgrade gemischt<span class="stufenanzahl"></span></button>
+            </div>
+        </fieldset>
+
+        <div class="themeninfo" id="themeninfo">
+
+            Bitte wähle zunächst einen Themenbereich.
+
+        </div>
+
+        <button class="button-gold startbutton"
+                id="startbutton"
+                onclick="spielStarten()"
+                disabled>
+
+            ▶ Memory starten
+
+        </button>
+
+    </section>
+
+    <section id="spielbereich" hidden>
+
+        <div class="aktives-thema"
+             id="aktivesThema">
+        </div>
+
+        <div class="statistik">
+
+            <div class="statistik-box">
+
+                <div class="statistik-zahl gruen"
+                     id="paare">
+
+                    0 / 10
+
+                </div>
+
+                <div class="statistik-label gruen">
+
+                    ✓ Paare gefunden
+
+                </div>
+
+            </div>
+
+            <div class="statistik-box">
+
+                <div class="statistik-zahl gold"
+                     id="versuche">
+
+                    0
+
+                </div>
+
+                <div class="statistik-label gold">
+
+                    Versuche
+
+                </div>
+
+            </div>
+
+            <div class="statistik-box">
+
+                <div class="statistik-zahl rot"
+                     id="fehler">
+
+                    0
+
+                </div>
+
+                <div class="statistik-label rot">
+
+                    Fehlversuche
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="fortschritt"
+             id="fortschritt"
+             role="progressbar"
+             aria-label="Gefundene Begriffspaare"
+             aria-valuemin="0"
+             aria-valuemax="100"
+             aria-valuenow="0">
+
+            <div class="fortschritt-balken"
+                 id="balken">
+            </div>
+
+        </div>
+
+        <div class="fortschritt-text"
+             id="fortschrittText">
+
+            0 von 10 Begriffspaaren gefunden
+
+        </div>
+
+        <div class="spielanleitung">
+
+            <b class="gold">So funktioniert es:</b>
+
+            <br>
+
+            Wähle einen Fachbegriff und die passende
+            Erklärung aus. Richtige Begriffspaare
+            bleiben grün markiert.
+
+        </div>
+
+        <div class="spaltenkopf">
+
+            <div>Fachbegriffe</div>
+
+            <div>Erklärungen</div>
+
+        </div>
+
+        <div class="spielfeld" id="spielfeld"></div>
+
+        <div class="meldung"
+             id="meldung"
+             aria-live="polite">
+
+            Wähle ein Feld aus.
+
+        </div>
+
+        <div class="ergebnis"
+             id="ergebnis"
+             hidden>
+
+            <div style="font-size:42px;">🏆</div>
+
+            <div class="ergebnis-titel">
+
+                Herzlichen Glückwunsch!
+
+            </div>
+
+            <div class="ergebnis-text"
+                 id="ergebnisText">
+            </div>
+
+        </div>
+
+        <div class="aktionen">
+
+            <button class="button-gold"
+                    onclick="spielStarten()">
+
+                ⟳ Neues Spiel &amp; mischen
+
+            </button>
+
+            <button class="button-blau"
+                    onclick="themaWechseln()">
+
+                ↻ Thema wechseln
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <div class="abschluss">
+
+        Jedes Begriffspaar bringt dich weiter.
+
+    </div>
+
+    <div class="footer">
+
+        Dein Wissen. Dein Handwerk. Deine Kompetenz.
+
+    </div>
+
+    <div class="footer gold">
+
+        Lern- &amp; Prüfungsakademie Dental
+
+    </div>
+
+    <nav class="ruecknavigation" aria-label="Rücknavigation">
+        <a href="../index.html#fachtrainer" target="_top">← Zurück zum Fachtrainer</a>
+    </nav>
+
+</main>
+
+<!-- Gemeinsame Fachwortdatenbank -->
+
+<script src="./fachwoerter.js"></script>
+
+<script>
+
+const PAARANZAHL = 10;
+const gemischt = "Alle Schwierigkeitsgrade gemischt";
+let stufe = "";
+
+let begriffe = [];
+let erklaerungen = [];
+
+let gefundenePaare = new Set();
+
+let ausgewaehlterBegriff = null;
+let ausgewaehlteErklaerung = null;
+
+let versuche = 0;
+let fehler = 0;
+
+let gesperrt = false;
+let fehlerTimer = null;
+
+function element(id) {
+
+    return document.getElementById(id);
+
+}
+
+function mischen(liste) {
+
+    const kopie = [...liste];
+
+    for (let i = kopie.length - 1; i > 0; i--) {
+
+        const j = Math.floor(
+            Math.random() * (i + 1)
+        );
+
+        [kopie[i], kopie[j]] =
+            [kopie[j], kopie[i]];
+
+    }
+
+    return kopie;
+
+}
+
+function datenbankPruefen() {
+
+    if (
+        typeof fachwoerter === "undefined" ||
+        !Array.isArray(fachwoerter) ||
+        fachwoerter.length === 0
+    ) {
+
+        element("datenbankinfo").textContent =
+            "Die Fachwortdatenbank konnte nicht geladen werden.";
+
+        element("datenbankinfo").style.color =
+            "#ff9090";
+
+        element("themeninfo").textContent =
+            "Bitte lade die Seite erneut.";
+
+        return;
+
+    }
+
+    const kategorien = new Set(
+        fachwoerter.map(karte => karte.kategorie)
+    );
+
+    element("datenbankinfo").textContent =
+        fachwoerter.length +
+        " Fachbegriffe · " +
+        kategorien.size +
+        " Themenbereiche";
+
+    for (const kategorie of kategorien) {
+        const option = document.createElement("option");
+        option.value = kategorie;
+        option.textContent = kategorie;
+        element("themenbereich").appendChild(option);
+    }
+    element("themenbereich").disabled = false;
+
+    themaGeaendert();
+
+}
+
+function fachwoerterFiltern(thema, niveau = stufe) {
+    return fachwoerter.filter(karte =>
+        (thema === "Alles gemischt" || karte.kategorie === thema) &&
+        (niveau === gemischt || karte.schwierigkeit === niveau)
+    );
+}
+
+function eindeutigeAuswahl(liste) {
+
+    const ergebnis = [];
+
+    const verwendeteIDs = new Set();
+    const verwendeteBegriffe = new Set();
+    const verwendeteErklaerungen = new Set();
+
+    for (const karte of mischen(liste)) {
+
+        const begriff =
+            karte.begriff.trim().toLowerCase();
+
+        const erklaerung =
+            karte.erklaerung.trim().toLowerCase();
+
+        if (
+            verwendeteIDs.has(karte.id) ||
+            verwendeteBegriffe.has(begriff) ||
+            verwendeteErklaerungen.has(erklaerung)
+        ) {
+
+            continue;
+
+        }
+
+        verwendeteIDs.add(karte.id);
+        verwendeteBegriffe.add(begriff);
+        verwendeteErklaerungen.add(erklaerung);
+
+        ergebnis.push(karte);
+
+    }
+
+    return ergebnis;
+
+}
+
+function themaGeaendert() {
+    stufe = "";
+    auswahlAktualisieren();
+}
+
+function stufeWaehlen(niveau) {
+    stufe = niveau;
+    auswahlAktualisieren();
+}
+
+function auswahlAktualisieren() {
+    spielZuruecksetzen();
+    const thema = element("themenbereich").value;
+    element("spielbereich").hidden = true;
+    element("stufenauswahl").hidden = !thema;
+    for (const button of document.querySelectorAll(".stufe")) {
+        const anzahl = eindeutigeAuswahl(fachwoerterFiltern(thema, button.dataset.stufe)).length;
+        button.querySelector(".stufenanzahl").textContent = anzahl + " Fachbegriffe";
+        button.disabled = !thema || anzahl < PAARANZAHL;
+        button.setAttribute("aria-pressed", String(stufe === button.dataset.stufe));
+    }
+    const anzahl = stufe ? eindeutigeAuswahl(fachwoerterFiltern(thema)).length : 0;
+    element("startbutton").disabled = !thema || !stufe || anzahl < PAARANZAHL;
+    element("themeninfo").textContent = !thema ? "Bitte wähle zunächst einen Themenbereich." : !stufe ? "Bitte wähle einen Schwierigkeitsgrad." : anzahl < PAARANZAHL ? "Nicht genügend eindeutige Begriffspaare verfügbar." : anzahl + " verfügbare Fachbegriffe · " + PAARANZAHL + " Paare pro Spielrunde";
+}
+
+function spielZuruecksetzen() {
+
+    clearTimeout(fehlerTimer);
+
+    fehlerTimer = null;
+
+    begriffe = [];
+    erklaerungen = [];
+
+    gefundenePaare = new Set();
+
+    ausgewaehlterBegriff = null;
+    ausgewaehlteErklaerung = null;
+
+    versuche = 0;
+    fehler = 0;
+
+    gesperrt = false;
+
+    element("ergebnis").hidden = true;
+
+}
+
+function spielStarten() {
+
+    const thema =
+        element("themenbereich").value;
+
+    if (!thema || !stufe) return;
+
+    const auswahl = eindeutigeAuswahl(
+        fachwoerterFiltern(thema)
+    );
+
+    if (auswahl.length < PAARANZAHL) {
+
+        element("themeninfo").textContent =
+            "Es sind nicht genügend eindeutige Begriffspaare verfügbar.";
+
+        return;
+
+    }
+
+    spielZuruecksetzen();
+
+    const spielkarten =
+        auswahl.slice(0, PAARANZAHL);
+
+    begriffe = mischen(spielkarten);
+
+    erklaerungen = mischen(spielkarten);
+
+    /*
+       Verhindert, dass alle richtigen Paare
+       zufällig direkt nebeneinander stehen.
+    */
+
+    if (
+        begriffe.every(
+            (karte, index) =>
+                karte.id === erklaerungen[index].id
+        )
+    ) {
+
+        erklaerungen.push(
+            erklaerungen.shift()
+        );
+
+    }
+
+    element("aktivesThema").textContent =
+        "🧩 " + thema + " · " + stufe;
+
+    element("spielbereich").hidden = false;
+
+    element("meldung").textContent =
+        "Wähle einen Fachbegriff oder eine Erklärung aus.";
+
+    element("meldung").style.color =
+        "#d4b578";
+
+    spielfeldErstellen();
+
+    statistikAktualisieren();
+
+}
+
+function karteErstellen(karte, typ) {
+
+    const button =
+        document.createElement("button");
+
+    button.type = "button";
+
+    button.className =
+        "memorykarte " + typ;
+
+    button.id =
+        typ + "-" + karte.id;
+
+    button.setAttribute(
+        "aria-pressed",
+        "false"
+    );
+
+    button.textContent =
+        typ === "begriff"
+            ? karte.begriff
+            : karte.erklaerung;
+
+    button.addEventListener(
+        "click",
+        () => karteAuswaehlen(
+            karte.id,
+            typ
+        )
+    );
+
+    return button;
+
+}
+
+function spielfeldErstellen() {
+
+    const spielfeld =
+        element("spielfeld");
+
+    spielfeld.innerHTML = "";
+
+    for (let i = 0; i < PAARANZAHL; i++) {
+
+        spielfeld.appendChild(
+            karteErstellen(
+                begriffe[i],
+                "begriff"
+            )
+        );
+
+        spielfeld.appendChild(
+            karteErstellen(
+                erklaerungen[i],
+                "erklaerung"
+            )
+        );
+
+    }
+
+}
+
+function auswahlEntfernen(typ, id) {
+
+    if (id === null) return;
+
+    const karte =
+        element(typ + "-" + id);
+
+    if (!karte) return;
+
+    karte.classList.remove(
+        "ausgewaehlt"
+    );
+
+    karte.setAttribute(
+        "aria-pressed",
+        "false"
+    );
+
+}
+
+function karteAuswaehlen(id, typ) {
+
+    if (
+        gesperrt ||
+        gefundenePaare.has(id)
+    ) {
+
+        return;
+
+    }
+
+    if (typ === "begriff") {
+
+        auswahlEntfernen(
+            "begriff",
+            ausgewaehlterBegriff
+        );
+
+        if (ausgewaehlterBegriff === id) {
+
+            ausgewaehlterBegriff = null;
+
+        } else {
+
+            ausgewaehlterBegriff = id;
+
+        }
+
+    } else {
+
+        auswahlEntfernen(
+            "erklaerung",
+            ausgewaehlteErklaerung
+        );
+
+        if (ausgewaehlteErklaerung === id) {
+
+            ausgewaehlteErklaerung = null;
+
+        } else {
+
+            ausgewaehlteErklaerung = id;
+
+        }
+
+    }
+
+    const aktiveID =
+        typ === "begriff"
+            ? ausgewaehlterBegriff
+            : ausgewaehlteErklaerung;
+
+    if (aktiveID !== null) {
+
+        const karte =
+            element(typ + "-" + aktiveID);
+
+        karte.classList.add(
+            "ausgewaehlt"
+        );
+
+        karte.setAttribute(
+            "aria-pressed",
+            "true"
+        );
+
+    }
+
+    element("meldung").style.color =
+        "#d4b578";
+
+    if (
+        ausgewaehlterBegriff !== null &&
+        ausgewaehlteErklaerung !== null
+    ) {
+
+        paarPruefen();
+
+    } else if (ausgewaehlterBegriff !== null) {
+
+        element("meldung").textContent =
+            "Wähle jetzt die passende Erklärung.";
+
+    } else if (ausgewaehlteErklaerung !== null) {
+
+        element("meldung").textContent =
+            "Wähle jetzt den passenden Fachbegriff.";
+
+    } else {
+
+        element("meldung").textContent =
+            "Wähle ein Feld aus.";
+
+    }
+
+}
+
+function paarPruefen() {
+
+    versuche++;
+
+    const begriffKarte = element(
+        "begriff-" + ausgewaehlterBegriff
+    );
+
+    const erklaerungKarte = element(
+        "erklaerung-" + ausgewaehlteErklaerung
+    );
+
+    begriffKarte.classList.remove(
+        "ausgewaehlt"
+    );
+
+    erklaerungKarte.classList.remove(
+        "ausgewaehlt"
+    );
+
+    begriffKarte.setAttribute(
+        "aria-pressed",
+        "false"
+    );
+
+    erklaerungKarte.setAttribute(
+        "aria-pressed",
+        "false"
+    );
+
+    if (
+        ausgewaehlterBegriff ===
+        ausgewaehlteErklaerung
+    ) {
+
+        gefundenePaare.add(
+            ausgewaehlterBegriff
+        );
+
+        paarMarkieren(begriffKarte);
+
+        paarMarkieren(erklaerungKarte);
+
+        ausgewaehlterBegriff = null;
+        ausgewaehlteErklaerung = null;
+
+        element("meldung").textContent =
+            "✓ Richtig! Du hast ein Begriffspaar gefunden.";
+
+        element("meldung").style.color =
+            "#78d6a0";
+
+        statistikAktualisieren();
+
+        if (
+            gefundenePaare.size === PAARANZAHL
+        ) {
+
+            spielAbschliessen();
+
+        }
+
+    } else {
+
+        fehler++;
+
+        gesperrt = true;
+
+        begriffKarte.classList.add(
+            "falsch"
+        );
+
+        erklaerungKarte.classList.add(
+            "falsch"
+        );
+
+        element("meldung").textContent =
+            "✗ Diese Begriffe gehören nicht zusammen. Versuche es erneut.";
+
+        element("meldung").style.color =
+            "#ff9090";
+
+        statistikAktualisieren();
+
+        fehlerTimer = setTimeout(() => {
+
+            begriffKarte.classList.remove(
+                "falsch"
+            );
+
+            erklaerungKarte.classList.remove(
+                "falsch"
+            );
+
+            ausgewaehlterBegriff = null;
+            ausgewaehlteErklaerung = null;
+
+            gesperrt = false;
+
+            element("meldung").textContent =
+                "Wähle das nächste Begriffspaar.";
+
+            element("meldung").style.color =
+                "#d4b578";
+
+        }, 1000);
+
+    }
+
+}
+
+function paarMarkieren(karte) {
+
+    karte.classList.add(
+        "richtig"
+    );
+
+    karte.disabled = true;
+
+    const zeichen =
+        document.createElement("span");
+
+    zeichen.className =
+        "paarzeichen";
+
+    zeichen.textContent =
+        "✓";
+
+    karte.prepend(zeichen);
+
+}
+
+function statistikAktualisieren() {
+
+    const anzahl =
+        gefundenePaare.size;
+
+    const prozent =
+        anzahl / PAARANZAHL * 100;
+
+    element("paare").textContent =
+        anzahl + " / " + PAARANZAHL;
+
+    element("versuche").textContent =
+        versuche;
+
+    element("fehler").textContent =
+        fehler;
+
+    element("balken").style.width =
+        prozent + "%";
+
+    element("fortschritt").setAttribute(
+        "aria-valuenow",
+        Math.round(prozent)
+    );
+
+    element("fortschrittText").textContent =
+        anzahl +
+        " von " +
+        PAARANZAHL +
+        " Begriffspaaren gefunden";
+
+}
+
+function spielAbschliessen() {
+
+    gesperrt = true;
+
+    element("meldung").textContent =
+        "🏆 Alle Begriffspaare erfolgreich gefunden!";
+
+    element("meldung").style.color =
+        "#78d6a0";
+
+    const trefferquote = Math.round(
+        PAARANZAHL / versuche * 100
+    );
+
+    element("ergebnisText").innerHTML =
+        "Du hast alle <b>" + PAARANZAHL + " Begriffspaare</b> " +
+        "erfolgreich zugeordnet.<br><br>" +
+
+        "Versuche: <b>" +
+        versuche +
+        "</b><br>" +
+
+        "Fehlversuche: <b>" +
+        fehler +
+        "</b><br>" +
+
+        "Trefferquote: <b>" +
+        trefferquote +
+        " %</b><br><br>" +
+
+        (
+            fehler === 0
+                ? "Hervorragend! Du hast alle Paare ohne Fehlversuch gefunden."
+                : "Gut gemacht! Mit jeder weiteren Spielrunde festigst du dein Fachwissen."
+        );
+
+    element("ergebnis").hidden = false;
+
+}
+
+function themaWechseln() {
+
+    element("themenbereich").value = "";
+
+    themaGeaendert();
+
+    element("themenauswahl").scrollIntoView({
+
+        behavior: "smooth",
+        block: "start"
+
+    });
+
+}
+
+datenbankPruefen();
+
+</script>
+
+</body>
+</html>

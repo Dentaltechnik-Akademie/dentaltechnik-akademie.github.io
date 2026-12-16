@@ -1,0 +1,1015 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fachworttrainer Dental</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    background: #153a52;
+    color: #ffffff;
+}
+
+.trainer {
+    max-width: 800px;
+    margin: auto;
+    padding: 18px;
+    border: 1px solid #d4b578;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h1 {
+    color: #d4b578;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.untertitel {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #d4b578;
+    margin: 18px 0;
+}
+
+.gold {
+    color: #d4b578;
+}
+
+.gruen {
+    color: #78d6a0;
+}
+
+.rot {
+    color: #ff9090;
+}
+
+.themenauswahl {
+    background: #20475f;
+    border: 1px solid #d4b578;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 18px;
+}
+
+.thementitel {
+    color: #d4b578;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.themenbeschreibung {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+select {
+    width: 100%;
+    padding: 14px 10px;
+    background: #153a52;
+    color: #ffffff;
+    border: 1px solid #d4b578;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+option {
+    background: #153a52;
+    color: #ffffff;
+}
+
+.themeninfo {
+    color: #d4b578;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.startbutton {
+    width: 100%;
+    margin-top: 12px;
+}
+
+.statistik {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.statistik-box {
+    background: #20475f;
+    border: 1px solid #d4b578;
+    border-radius: 8px;
+    padding: 12px 4px;
+}
+
+.statistik-zahl {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.statistik-label {
+    font-size: 12px;
+}
+
+.fortschritt {
+    width: 100%;
+    height: 12px;
+    background: #20475f;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.fortschritt-balken {
+    height: 100%;
+    width: 0%;
+    background: #d4b578;
+    transition: width 0.3s;
+}
+
+.fortschritt-text {
+    font-size: 12px;
+    color: #d4b578;
+    margin-bottom: 18px;
+}
+
+.lernkarte {
+    width: 100%;
+    min-height: 260px;
+    background: #20475f;
+    color: #ffffff;
+    border: 2px solid #d4b578;
+    border-radius: 14px;
+    padding: 20px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    font-family: inherit;
+}
+
+.lernkarte:hover {
+    background: #29536c;
+}
+
+.kategorie {
+    color: #d4b578;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 1.5;
+}
+
+.karteninhalt {
+    font-size: 28px;
+    color: #d4b578;
+    font-weight: bold;
+    line-height: 1.5;
+    margin: 25px 0;
+    overflow-wrap: anywhere;
+}
+
+.karteninhalt.erklaerung {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.kartenhinweis {
+    color: #d4b578;
+    font-size: 12px;
+}
+
+.bewertung,
+.navigation,
+.aktionen {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+button {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 14px 8px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    line-height: 1.4;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+button:focus-visible,
+select:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+.button-rot {
+    background: #a83c46;
+    color: #ffffff;
+}
+
+.button-gruen {
+    background: #29945b;
+    color: #ffffff;
+}
+
+.button-blau {
+    background: #20475f;
+    border: 1px solid #d4b578;
+    color: #d4b578;
+}
+
+.button-gold {
+    background: #d4b578;
+    color: #153a52;
+}
+
+.kartennummer {
+    color: #d4b578;
+    font-size: 13px;
+    margin-top: 14px;
+}
+
+.kartenstatus {
+    font-size: 12px;
+    margin-top: 8px;
+    min-height: 18px;
+}
+
+.meldung {
+    min-height: 24px;
+    font-size: 13px;
+    color: #d4b578;
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+.aktives-thema {
+    color: #d4b578;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.abschluss {
+    color: #d4b578;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+.footer {
+    color: #ffffff;
+    font-size: 12px;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+.datenbankinfo {
+    color: #d4b578;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 5px;
+    }
+
+    .trainer {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .lernkarte {
+        min-height: 250px;
+        padding: 15px;
+    }
+
+    .karteninhalt {
+        font-size: 25px;
+    }
+
+    .karteninhalt.erklaerung {
+        font-size: 16px;
+    }
+
+    button {
+        font-size: 13px;
+    }
+
+}
+
+#stufenauswahl { border:0; border-top:1px solid #d4b578; padding:14px 0 0; margin:18px 0 0; min-width:0; }
+#stufenauswahl legend { color:#d4b578; font-weight:bold; padding:0 6px; }
+.stufenraster { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.stufe { color:white; border:2px solid transparent; overflow-wrap:anywhere; padding:10px 5px; }
+.stufe0 { background:#217747; } .stufe1 { background:#2866a0; } .stufe2 { background:#995b16; } .stufe3 { background:#b49a60; color:#153a52; }
+.stufe4 { grid-column:1/-1; background:#153a52; border-color:#d4b578; }
+.stufe[aria-pressed="true"] { outline:2px solid white; outline-offset:2px; }
+.stufe[aria-pressed="true"]::before { content:"✓ "; }
+.stufenanzahl { display:block; font-size:12px; font-weight:normal; margin-top:4px; }
+
+/* Mobile Ruecknavigation */
+.ruecknavigation { display: grid; gap: 10px; margin: 20px 0 0; }
+.ruecknavigation a { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px; border: 1px solid #d4b578; border-radius: 8px; background: #20475f; color: #d4b578; font-size: 15px; font-weight: bold; text-decoration: none; overflow-wrap: anywhere; }
+.ruecknavigation a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+@media (max-width: 480px) {
+  .trainer { padding: 10px; }
+  .themenauswahl { padding: 10px; }
+  .statistik { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .statistik-box { min-width: 0; overflow-wrap: anywhere; }
+  .memorykarte.erklaerung { font-size: 13px; }
+  .aktionen, .navigation, .bewertung { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  button { overflow-wrap: anywhere; }
+}
+</style>
+
+</head>
+
+<body>
+
+<main class="trainer">
+
+    <div style="font-size:36px;">📚</div>
+
+    <h1>Fachworttrainer Dental</h1>
+
+    <div class="untertitel">
+        Dein interaktiver Lernkartentrainer
+    </div>
+
+    <div class="gold" style="font-size:13px;margin-top:8px;">
+        Lesen. Verstehen. Einprägen.
+    </div>
+
+    <div class="datenbankinfo" id="datenbankinfo">
+        Fachwortdatenbank wird geladen ...
+    </div>
+
+    <hr>
+
+    <section class="themenauswahl">
+
+        <div class="thementitel">
+            📚 Themenbereich auswählen
+        </div>
+
+        <div class="themenbeschreibung">
+            Wähle einen zahntechnischen Themenbereich oder trainiere mit einer gemischten Auswahl an Fachbegriffen.
+        </div>
+
+        <select id="themenbereich"
+                aria-label="Themenbereich auswählen"
+                onchange="themaGeaendert()"
+                disabled>
+
+            <option value="">
+                Bitte Themenbereich auswählen
+            </option>
+
+            <option value="Alles gemischt">
+                Alles gemischt
+            </option>
+
+        </select>
+
+        <fieldset id="stufenauswahl" hidden>
+            <legend>Schwierigkeitsgrad auswählen</legend>
+            <div class="stufenraster">
+                <button type="button" class="stufe stufe0" data-stufe="Grundlage" aria-pressed="false" onclick="stufeWaehlen(this.dataset.stufe)">Grundlage<span class="stufenanzahl"></span></button>
+                <button type="button" class="stufe stufe1" data-stufe="Aufbau" aria-pressed="false" onclick="stufeWaehlen(this.dataset.stufe)">Aufbau<span class="stufenanzahl"></span></button>
+                <button type="button" class="stufe stufe2" data-stufe="Vertiefung" aria-pressed="false" onclick="stufeWaehlen(this.dataset.stufe)">Vertiefung<span class="stufenanzahl"></span></button>
+                <button type="button" class="stufe stufe3" data-stufe="Meisterhaft" aria-pressed="false" onclick="stufeWaehlen(this.dataset.stufe)">Meisterhaft<span class="stufenanzahl"></span></button>
+                <button type="button" class="stufe stufe4" data-stufe="Alle Schwierigkeitsgrade gemischt" aria-pressed="false" onclick="stufeWaehlen(this.dataset.stufe)">Alle Schwierigkeitsgrade gemischt<span class="stufenanzahl"></span></button>
+            </div>
+        </fieldset>
+
+        <div class="themeninfo" id="themeninfo">
+            Bitte wähle zunächst einen Themenbereich.
+        </div>
+
+        <button class="button-gold startbutton"
+                id="startbutton"
+                onclick="trainingStarten()"
+                disabled>
+            ▶ Lernkarten starten
+        </button>
+
+    </section>
+
+    <section id="lernbereich" hidden>
+
+        <div class="aktives-thema" id="aktivesThema"></div>
+
+        <div class="statistik">
+
+            <div class="statistik-box">
+                <div class="statistik-zahl gruen" id="gewusst">0</div>
+                <div class="statistik-label gruen">✓ Gewusst</div>
+            </div>
+
+            <div class="statistik-box">
+                <div class="statistik-zahl rot" id="ueben">0</div>
+                <div class="statistik-label rot">✗ Noch üben</div>
+            </div>
+
+            <div class="statistik-box">
+                <div class="statistik-zahl gold" id="offen">0</div>
+                <div class="statistik-label gold">Offen</div>
+            </div>
+
+        </div>
+
+        <div class="fortschritt"
+             role="progressbar"
+             aria-label="Bearbeitete Fachbegriffe"
+             aria-valuemin="0"
+             aria-valuemax="100"
+             aria-valuenow="0"
+             id="fortschritt">
+
+            <div class="fortschritt-balken" id="balken"></div>
+
+        </div>
+
+        <div class="fortschritt-text" id="fortschrittText"></div>
+
+        <button class="lernkarte"
+                id="lernkarte"
+                onclick="karteDrehen()">
+
+            <span class="kategorie" id="kategorie"></span>
+
+            <span class="karteninhalt" id="karteninhalt"></span>
+
+            <span class="kartenhinweis" id="kartenhinweis">
+                ↻ Zum Umdrehen antippen
+            </span>
+
+        </button>
+
+        <div class="bewertung">
+
+            <button class="button-rot"
+                    id="buttonUeben"
+                    onclick="bewerten('ueben')">
+                ✗ Noch üben
+            </button>
+
+            <button class="button-gruen"
+                    id="buttonGewusst"
+                    onclick="bewerten('gewusst')">
+                ✓ Gewusst
+            </button>
+
+        </div>
+
+        <div class="kartennummer" id="kartennummer"></div>
+
+        <div class="kartenstatus" id="kartenstatus"></div>
+
+        <div class="navigation">
+
+            <button class="button-blau"
+                    id="zurueck"
+                    onclick="wechseln(-1)">
+                ◀ Zurück
+            </button>
+
+            <button class="button-blau"
+                    id="weiter"
+                    onclick="wechseln(1)">
+                Weiter ▶
+            </button>
+
+        </div>
+
+        <div class="aktionen">
+
+            <button class="button-gold"
+                    id="wiederholen"
+                    onclick="unsichereWiederholen()">
+                ↻ Unsichere wiederholen
+            </button>
+
+            <button class="button-blau"
+                    onclick="neuStarten()">
+                ⟳ Neu starten &amp; mischen
+            </button>
+
+        </div>
+
+        <div class="meldung"
+             id="meldung"
+             aria-live="polite">
+        </div>
+
+    </section>
+
+    <hr>
+
+    <div class="abschluss">
+        Jeder Fachbegriff bringt dich weiter.
+    </div>
+
+    <div class="footer">
+        Dein Wissen. Dein Handwerk. Deine Kompetenz.
+    </div>
+
+    <div class="footer gold">
+        Lern- &amp; Prüfungsakademie Dental
+    </div>
+
+    <nav class="ruecknavigation" aria-label="Rücknavigation">
+        <a href="../index.html#fachtrainer" target="_top">← Zurück zum Fachtrainer</a>
+    </nav>
+
+</main>
+
+<!-- Zentrale Fachwortdatenbank -->
+
+<script src="./fachwoerter.js"></script>
+
+<script>
+
+let aktiveFachwoerter = [];
+let karten = [];
+let bewertungen = {};
+let position = 0;
+let umgedreht = false;
+let erklaerungGesehen = false;
+let aktivesThema = "";
+let stufe = "";
+const gemischt = "Alle Schwierigkeitsgrade gemischt";
+
+function element(id) {
+
+    return document.getElementById(id);
+
+}
+
+function datenbankPruefen() {
+
+    if (
+        typeof fachwoerter === "undefined" ||
+        !Array.isArray(fachwoerter) ||
+        fachwoerter.length === 0
+    ) {
+
+        element("datenbankinfo").textContent =
+            "Die Fachwortdatenbank konnte nicht geladen werden.";
+
+        element("datenbankinfo").style.color =
+            "#ff9090";
+
+        element("themeninfo").textContent =
+            "Bitte lade die Seite erneut.";
+
+        return;
+
+    }
+
+    const kategorien = new Set(
+        fachwoerter.map(karte => karte.kategorie)
+    );
+
+    element("datenbankinfo").textContent =
+        fachwoerter.length +
+        " Fachbegriffe · " +
+        kategorien.size +
+        " Themenbereiche";
+
+    for (const kategorie of kategorien) {
+        const option = document.createElement("option");
+        option.value = kategorie;
+        option.textContent = kategorie;
+        element("themenbereich").appendChild(option);
+    }
+    element("themenbereich").disabled = false;
+
+    themaGeaendert();
+
+}
+
+function mischen(liste) {
+
+    const kopie = [...liste];
+
+    for (let i = kopie.length - 1; i > 0; i--) {
+
+        const j = Math.floor(
+            Math.random() * (i + 1)
+        );
+
+        [kopie[i], kopie[j]] =
+            [kopie[j], kopie[i]];
+
+    }
+
+    return kopie;
+
+}
+
+function fachwoerterFiltern(thema, niveau = stufe) {
+    return fachwoerter.filter(karte =>
+        (thema === "Alles gemischt" || karte.kategorie === thema) &&
+        (niveau === gemischt || karte.schwierigkeit === niveau)
+    );
+}
+
+function themaGeaendert() {
+    stufe = "";
+    auswahlAktualisieren();
+}
+
+function stufeWaehlen(niveau) {
+    stufe = niveau;
+    auswahlAktualisieren();
+}
+
+function auswahlAktualisieren() {
+    const thema = element("themenbereich").value;
+    element("lernbereich").hidden = true;
+    element("stufenauswahl").hidden = !thema;
+    for (const button of document.querySelectorAll(".stufe")) {
+        const anzahl = fachwoerterFiltern(thema, button.dataset.stufe).length;
+        button.querySelector(".stufenanzahl").textContent = anzahl + " Fachbegriffe";
+        button.disabled = !thema || anzahl === 0;
+        button.setAttribute("aria-pressed", String(stufe === button.dataset.stufe));
+    }
+    const anzahl = stufe ? fachwoerterFiltern(thema).length : 0;
+    element("startbutton").disabled = !thema || !stufe || anzahl === 0;
+    element("themeninfo").textContent = !thema ? "Bitte wähle zunächst einen Themenbereich." : !stufe ? "Bitte wähle einen Schwierigkeitsgrad." : anzahl + " verfügbare Fachbegriffe";
+}
+
+function trainingStarten() {
+    const thema = element("themenbereich").value;
+    if (!thema || !stufe) return;
+    aktiveFachwoerter = fachwoerterFiltern(thema);
+    if (aktiveFachwoerter.length === 0) return;
+    aktivesThema = thema;
+    element("aktivesThema").textContent = "📚 " + thema + " · " + stufe;
+    element("lernbereich").hidden = false;
+    neuStarten();
+}
+
+function anzeigen() {
+
+    const karte = karten[position];
+
+    if (!karte) return;
+
+    umgedreht = false;
+    erklaerungGesehen = false;
+
+    element("kategorie").textContent =
+        karte.kategorie + " · " + (karte.schwierigkeit || "");
+
+    const inhalt = element("karteninhalt");
+
+    inhalt.textContent = karte.begriff;
+
+    inhalt.classList.remove("erklaerung");
+
+    element("kartenhinweis").textContent =
+        "↻ Zum Umdrehen antippen";
+
+    element("kartennummer").textContent =
+        "Karte " +
+        (position + 1) +
+        " / " +
+        karten.length;
+
+    element("zurueck").disabled =
+        position === 0;
+
+    element("weiter").disabled =
+        position === karten.length - 1;
+
+    element("buttonGewusst").disabled = true;
+
+    element("buttonUeben").disabled = true;
+
+    kartenstatusAktualisieren();
+
+    statistikAktualisieren();
+
+}
+
+function kartenstatusAktualisieren() {
+
+    const karte = karten[position];
+
+    if (!karte) return;
+
+    const status = bewertungen[karte.id];
+
+    const anzeige = element("kartenstatus");
+
+    anzeige.className = "kartenstatus";
+
+    if (status === "gewusst") {
+
+        anzeige.textContent =
+            "✓ Bereits gewusst";
+
+        anzeige.classList.add("gruen");
+
+    } else if (status === "ueben") {
+
+        anzeige.textContent =
+            "✗ Noch üben";
+
+        anzeige.classList.add("rot");
+
+    } else {
+
+        anzeige.textContent =
+            "Noch nicht bewertet";
+
+        anzeige.classList.add("gold");
+
+    }
+
+}
+
+function karteDrehen() {
+
+    const karte = karten[position];
+
+    if (!karte) return;
+
+    umgedreht = !umgedreht;
+
+    const inhalt = element("karteninhalt");
+
+    if (umgedreht) {
+
+        erklaerungGesehen = true;
+
+        inhalt.textContent =
+            karte.erklaerung;
+
+        inhalt.classList.add("erklaerung");
+
+        element("kartenhinweis").textContent =
+            "↻ Zurück zum Fachbegriff";
+
+    } else {
+
+        inhalt.textContent =
+            karte.begriff;
+
+        inhalt.classList.remove("erklaerung");
+
+        element("kartenhinweis").textContent =
+            "↻ Zum Umdrehen antippen";
+
+    }
+
+    element("buttonGewusst").disabled =
+        !erklaerungGesehen;
+
+    element("buttonUeben").disabled =
+        !erklaerungGesehen;
+
+}
+
+function bewerten(status) {
+
+    const karte = karten[position];
+
+    if (!karte || !erklaerungGesehen) return;
+
+    bewertungen[karte.id] = status;
+
+    element("meldung").textContent = "";
+
+    const naechsteOffene = karten.findIndex(
+        (eintrag, index) =>
+            index > position &&
+            !bewertungen[eintrag.id]
+    );
+
+    const ersteOffene = karten.findIndex(
+        eintrag => !bewertungen[eintrag.id]
+    );
+
+    if (naechsteOffene !== -1) {
+
+        position = naechsteOffene;
+
+        anzeigen();
+
+    } else if (ersteOffene !== -1) {
+
+        position = ersteOffene;
+
+        anzeigen();
+
+    } else {
+
+        kartenstatusAktualisieren();
+
+        statistikAktualisieren();
+
+        element("buttonGewusst").disabled = true;
+
+        element("buttonUeben").disabled = true;
+
+        erklaerungGesehen = false;
+
+        const werte = Object.values(bewertungen);
+
+        const gewusst = werte.filter(
+            wert => wert === "gewusst"
+        ).length;
+
+        const ueben = werte.filter(
+            wert => wert === "ueben"
+        ).length;
+
+        const offen =
+            aktiveFachwoerter.length -
+            gewusst -
+            ueben;
+
+        if (gewusst === aktiveFachwoerter.length) {
+
+            element("meldung").textContent =
+                "🏆 Hervorragend! Du hast alle Fachbegriffe gewusst.";
+
+        } else if (offen > 0) {
+
+            element("meldung").textContent =
+                "✓ Wiederholungsrunde abgeschlossen. Es sind noch Fachbegriffe offen.";
+
+        } else {
+
+            element("meldung").textContent =
+                "✓ Lernrunde abgeschlossen! Wiederhole jetzt gezielt deine unsicheren Fachbegriffe.";
+
+        }
+
+    }
+
+}
+
+function wechseln(richtung) {
+
+    const neuePosition = position + richtung;
+
+    if (
+        neuePosition >= 0 &&
+        neuePosition < karten.length
+    ) {
+
+        position = neuePosition;
+
+        element("meldung").textContent = "";
+
+        anzeigen();
+
+    }
+
+}
+
+function statistikAktualisieren() {
+
+    const werte = Object.values(bewertungen);
+
+    const gewusst = werte.filter(
+        wert => wert === "gewusst"
+    ).length;
+
+    const ueben = werte.filter(
+        wert => wert === "ueben"
+    ).length;
+
+    const gesamt = aktiveFachwoerter.length;
+
+    const bearbeitet = gewusst + ueben;
+
+    const offen = gesamt - bearbeitet;
+
+    const prozent = gesamt > 0
+        ? bearbeitet / gesamt * 100
+        : 0;
+
+    element("gewusst").textContent = gewusst;
+
+    element("ueben").textContent = ueben;
+
+    element("offen").textContent = offen;
+
+    element("balken").style.width =
+        prozent + "%";
+
+    element("fortschritt").setAttribute(
+        "aria-valuenow",
+        Math.round(prozent)
+    );
+
+    element("fortschrittText").textContent =
+        bearbeitet +
+        " von " +
+        gesamt +
+        " Fachbegriffen bearbeitet";
+
+    element("wiederholen").disabled =
+        ueben === 0 || offen > 0;
+
+}
+
+function unsichereWiederholen() {
+
+    const unsichere = aktiveFachwoerter.filter(
+        karte => bewertungen[karte.id] === "ueben"
+    );
+
+    if (unsichere.length === 0) return;
+
+    karten = mischen(unsichere);
+
+    position = 0;
+
+    unsichere.forEach(karte => {
+
+        delete bewertungen[karte.id];
+
+    });
+
+    anzeigen();
+
+    element("meldung").textContent =
+        "Wiederholungsrunde: " +
+        karten.length +
+        " Fachbegriffe";
+
+}
+
+function neuStarten() {
+
+    if (aktiveFachwoerter.length === 0) return;
+
+    karten = mischen(aktiveFachwoerter);
+
+    bewertungen = {};
+
+    position = 0;
+
+    umgedreht = false;
+
+    erklaerungGesehen = false;
+
+    element("meldung").textContent = "";
+
+    anzeigen();
+
+}
+
+datenbankPruefen();
+
+</script>
+
+</body>
+</html>
