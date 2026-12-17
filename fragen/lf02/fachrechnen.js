@@ -16,22 +16,22 @@ window.TRAININGS["lf2-rechnen"] = {
       "topic": 0,
       "first": true,
       "title": "Wassermenge berechnen",
-      "situation": "Für die Modellmontage werden 180 g Montagegips nach Herstellervorgabe angemischt.",
+      "situation": "Für die mittelwertige Montage eines Modellpaars werden 180 g Montagegips vorbereitet. Das vorgegebene Mischungsverhältnis ist einzuhalten.",
       "details": [
         [
           "Montagegips",
           "180 g"
         ],
         [
-          "Wasserbedarf je 100 g",
+          "Wasserbedarf je 100 g Gips",
           "25 ml"
         ]
       ],
       "rounding": "Gib das Ergebnis in ganzen Millilitern an.",
-      "rechenweg": "1. Mischungsverhältnis: 25 / 100 = 0,25 ml/g\n2. Wassermenge: 180 × 0,25 = 45 ml"
+      "rechenweg": "1. Wasserbedarf je Gramm: 25 / 100 = 0,25 ml/g\n2. Wassermenge: 180 × 0,25 = 45 ml"
     },
     {
-      "question": "Wie viel Gips kann damit angemischt werden?",
+      "question": "Wie viel Gipspulver wird benötigt?",
       "options": [
         "280 g",
         "320 g",
@@ -44,10 +44,10 @@ window.TRAININGS["lf2-rechnen"] = {
       "topic": 0,
       "first": false,
       "title": "Gipsmenge berechnen",
-      "situation": "Für eine Modellmontage stehen 84 ml Anmischwasser zur Verfügung.",
+      "situation": "Für eine Modellmontage stehen 84 ml Anmischwasser bereit. Die Pulvermenge soll passend zum vorgegebenen Mischungsverhältnis dosiert werden.",
       "details": [
         [
-          "Wassermenge",
+          "Anmischwasser",
           "84 ml"
         ],
         [
@@ -56,10 +56,10 @@ window.TRAININGS["lf2-rechnen"] = {
         ]
       ],
       "rounding": "Gib das Ergebnis in ganzen Gramm an.",
-      "rechenweg": "1. Pulvermenge je ml: 100 / 28 g\n2. Gipsmenge: 84 × 100 / 28 = 300 g"
+      "rechenweg": "1. Umrechnungsfaktor: 84 / 28 = 3\n2. Pulvermenge: 3 × 100 = 300 g"
     },
     {
-      "question": "Um wie viel nimmt die Länge zu?",
+      "question": "Um wie viel nimmt die Länge der Gipsprobe zu?",
       "options": [
         "0,040 mm",
         "0,080 mm",
@@ -72,22 +72,22 @@ window.TRAININGS["lf2-rechnen"] = {
       "topic": 1,
       "first": true,
       "title": "Abbindeexpansion berechnen",
-      "situation": "Eine frei expandierende Gipsprobe wird zur Beurteilung der Maßänderung untersucht.",
+      "situation": "Im Labor wird die Maßänderung einer frei expandierenden Gipsprobe während des Abbindens untersucht.",
       "details": [
         [
           "Ausgangslänge",
           "50 mm"
         ],
         [
-          "Abbindeexpansion",
+          "Lineare Abbindeexpansion",
           "0,08 %"
         ]
       ],
       "rounding": "Runde auf drei Nachkommastellen.",
-      "rechenweg": "1. Expansionsanteil: 0,08 / 100 = 0,0008\n2. Längenzunahme: 50 × 0,0008 = 0,040 mm"
+      "rechenweg": "1. Prozentwert umrechnen: 0,08 / 100 = 0,0008\n2. Längenzunahme: 50 × 0,0008 = 0,040 mm"
     },
     {
-      "question": "Wie groß ist die Differenz der Längenzunahmen?",
+      "question": "Wie groß ist die Differenz der beiden Längenzunahmen?",
       "options": [
         "0,020 mm",
         "0,060 mm",
@@ -99,8 +99,8 @@ window.TRAININGS["lf2-rechnen"] = {
       "merksatz": "Expansionsarmen Montagegips wählen.",
       "topic": 1,
       "first": false,
-      "title": "Expansion vergleichen",
-      "situation": "Zwei gleich lange, frei expandierende Gipsproben werden miteinander verglichen.",
+      "title": "Expansionsunterschied berechnen",
+      "situation": "Zwei gleich lange, frei expandierende Gipsproben werden hinsichtlich ihrer Maßänderung verglichen.",
       "details": [
         [
           "Ausgangslänge je Probe",
@@ -131,23 +131,23 @@ window.TRAININGS["lf2-rechnen"] = {
       "merksatz": "Umfang = 3 × Seitenlänge.",
       "topic": 2,
       "first": true,
-      "title": "Umfang berechnen",
-      "situation": "Für die mittelwertige Modellorientierung wird das Bonwill-Dreieck als gleichseitiges Dreieck idealisiert.",
+      "title": "Umfang des Bonwill-Dreiecks berechnen",
+      "situation": "Für die mittelwertige Modellorientierung wird das Bonwill-Dreieck vereinfacht als gleichseitiges Dreieck betrachtet.",
       "details": [
         [
           "Seitenlänge",
           "100 mm"
         ],
         [
-          "Anzahl der Seiten",
+          "Anzahl gleich langer Seiten",
           "3"
         ]
       ],
       "rounding": "Gib das Ergebnis in ganzen Millimetern an.",
-      "rechenweg": "1. Umfang = 3 × Seitenlänge\n2. Umfang = 3 × 100 = 300 mm"
+      "rechenweg": "1. Umfangsformel: U = 3 × a\n2. Umfang: 3 × 100 = 300 mm"
     },
     {
-      "question": "Wie groß ist der senkrechte Abstand?",
+      "question": "Wie groß ist der senkrechte Abstand des Inzisalpunkts zur Kondylenverbindung?",
       "options": [
         "81,6 mm",
         "91,6 mm",
@@ -159,20 +159,20 @@ window.TRAININGS["lf2-rechnen"] = {
       "merksatz": "Pythagoras anwenden.",
       "topic": 2,
       "first": false,
-      "title": "Dreieckshöhe berechnen",
-      "situation": "Im idealisierten Bonwill-Dreieck soll der senkrechte Abstand des Inzisalpunkts zur Verbindung der Kondylenmittelpunkte bestimmt werden.",
+      "title": "Höhe des Bonwill-Dreiecks berechnen",
+      "situation": "Bei der geometrischen Betrachtung des idealisierten Bonwill-Dreiecks soll der senkrechte Abstand des unteren Inzisalpunkts zur Verbindungslinie der Kondylenmittelpunkte bestimmt werden.",
       "details": [
-        [
-          "Seitenlänge",
-          "100 mm"
-        ],
         [
           "Dreiecksform",
           "Gleichseitig"
+        ],
+        [
+          "Seitenlänge",
+          "100 mm"
         ]
       ],
       "rounding": "Runde auf eine Nachkommastelle.",
-      "rechenweg": "1. Halbe Grundseite: 100 / 2 = 50 mm\n2. Höhe: √(100² − 50²) = √7500\n3. Ergebnis: 86,6 mm"
+      "rechenweg": "1. Halbe Grundseite: 100 / 2 = 50 mm\n2. Pythagoras: h² = 100² − 50² = 7500 mm²\n3. Höhe: √7500 ≈ 86,6 mm"
     },
     {
       "question": "Wie groß ist die vertikale Bewegungskomponente?",
@@ -187,8 +187,8 @@ window.TRAININGS["lf2-rechnen"] = {
       "merksatz": "Horizontalstrecke × Tangens.",
       "topic": 3,
       "first": true,
-      "title": "Vertikale Komponente berechnen",
-      "situation": "Eine Gelenkbahn wird vereinfacht als gerade, geneigte Strecke dargestellt.",
+      "title": "Vertikale Bewegungskomponente berechnen",
+      "situation": "Eine sagittale Kondylenbahn wird für eine vereinfachte geometrische Simulation als gerade Linie betrachtet. Der Winkel bezieht sich auf die horizontale Ebene.",
       "details": [
         [
           "Gelenkbahnneigung",
@@ -204,10 +204,10 @@ window.TRAININGS["lf2-rechnen"] = {
         ]
       ],
       "rounding": "Runde auf zwei Nachkommastellen.",
-      "rechenweg": "1. Vertikale Strecke = Horizontalstrecke × Tangens\n2. 6 × 0,57735 = 3,4641 mm\n3. Gerundet: 3,46 mm"
+      "rechenweg": "1. Formel: h = horizontale Strecke × tan(Winkel)\n2. Einsetzen: 6 × 0,57735 = 3,4641 mm\n3. Gerundet: 3,46 mm"
     },
     {
-      "question": "Wie groß ist die Differenz der vertikalen Komponenten?",
+      "question": "Wie groß ist die Differenz der vertikalen Bewegungskomponenten?",
       "options": [
         "1,27 mm",
         "1,43 mm",
@@ -220,18 +220,18 @@ window.TRAININGS["lf2-rechnen"] = {
       "topic": 3,
       "first": false,
       "title": "Gelenkbahnen vergleichen",
-      "situation": "Zwei idealisierte gerade Gelenkbahnen werden bei gleicher horizontaler Bewegung und gleicher Bezugsebene verglichen.",
+      "situation": "Zwei idealisierte geradlinige Kondylenbahnen mit unterschiedlichen Neigungen werden bei gleicher horizontaler Bewegung und gleicher Bezugsebene verglichen.",
       "details": [
         [
-          "Horizontale Strecke",
+          "Horizontale Strecke je Bahn",
           "6 mm"
         ],
         [
-          "Neigung A",
+          "Neigung Bahn A",
           "30°"
         ],
         [
-          "Neigung B",
+          "Neigung Bahn B",
           "40°"
         ],
         [
@@ -244,10 +244,10 @@ window.TRAININGS["lf2-rechnen"] = {
         ]
       ],
       "rounding": "Runde erst das Endergebnis auf zwei Nachkommastellen.",
-      "rechenweg": "1. Bahn A: 6 × 0,57735 = 3,4641 mm\n2. Bahn B: 6 × 0,83910 = 5,0346 mm\n3. Differenz: 1,5705 mm ≈ 1,57 mm"
+      "rechenweg": "1. Bahn A: 6 × 0,57735 = 3,4641 mm\n2. Bahn B: 6 × 0,83910 = 5,0346 mm\n3. Differenz: 5,0346 − 3,4641 = 1,5705 ≈ 1,57 mm"
     },
     {
-      "question": "Wie groß ist der arithmetische Mittelwert?",
+      "question": "Wie groß ist der mittlere Gelenkbahnwinkel?",
       "options": [
         "30°",
         "31°",
@@ -259,8 +259,8 @@ window.TRAININGS["lf2-rechnen"] = {
       "merksatz": "Mittelwerte sind keine Individualwerte.",
       "topic": 4,
       "first": true,
-      "title": "Mittelwert berechnen",
-      "situation": "Vier Gelenkbahnwinkel wurden zur gleichen Bezugsebene ermittelt.",
+      "title": "Mittleren Gelenkbahnwinkel berechnen",
+      "situation": "Vier Gelenkbahnwinkel wurden zur gleichen Bezugsebene ermittelt. Für eine Rechenübung soll daraus das arithmetische Mittel bestimmt werden.",
       "details": [
         [
           "Messwert 1",
@@ -283,7 +283,7 @@ window.TRAININGS["lf2-rechnen"] = {
       "rechenweg": "1. Summe: 24 + 28 + 36 + 40 = 128°\n2. Mittelwert: 128 / 4 = 32°"
     },
     {
-      "question": "Wie groß sind die absoluten Abweichungen rechts und links?",
+      "question": "Wie groß sind die absoluten Winkelabweichungen rechts und links?",
       "options": [
         "Rechts 6°, links 8°",
         "Rechts 8°, links 6°",
@@ -295,23 +295,23 @@ window.TRAININGS["lf2-rechnen"] = {
       "merksatz": "Absolute Differenz bilden.",
       "topic": 4,
       "first": false,
-      "title": "Individuelle Abweichungen berechnen",
-      "situation": "Die individuellen Gelenkbahnwinkel eines Patienten werden mit der mittelwertigen Artikulator-Einstellung zur gleichen Bezugsebene verglichen.",
+      "title": "Abweichungen der Gelenkbahnwinkel berechnen",
+      "situation": "Die individuellen Gelenkbahnwinkel eines Patienten werden mit der mittelwertigen Einstellung eines Artikulators verglichen. Alle Winkel beziehen sich auf dieselbe Bezugsebene.",
       "details": [
         [
-          "Patient rechts",
+          "Patientenwert rechts",
           "38°"
         ],
         [
-          "Patient links",
+          "Patientenwert links",
           "24°"
         ],
         [
-          "Artikulator beidseits",
+          "Artikulatoreinstellung beidseits",
           "30°"
         ]
       ],
-      "rounding": "Gib beide Ergebnisse in ganzen Grad an.",
+      "rounding": "Gib beide Abweichungen in ganzen Grad an.",
       "rechenweg": "1. Rechts: |38 − 30| = 8°\n2. Links: |24 − 30| = 6°"
     }
   ],
@@ -319,37 +319,37 @@ window.TRAININGS["lf2-rechnen"] = {
     {
       "title": "Wasser-Gips-Verhältnis",
       "count": 2,
-      "situation": "Bei der mittelwertigen Modellmontage beeinflusst die korrekte Dosierung von Montagegips und Wasser die Verarbeitungseigenschaften. Die Herstellerangaben sind einzuhalten.",
+      "situation": "Bei der Modellmontage beeinflusst das Wasser-Gips-Verhältnis die Verarbeitung und die Eigenschaften des Montagegipses. Eine genaue Dosierung nach Herstellervorgabe unterstützt reproduzierbare Ergebnisse.",
       "task": "01 – Wassermenge berechnen\n02 – Gipsmenge berechnen",
       "motto": "Dosieren. Mischen. Präzise montieren."
     },
     {
       "title": "Abbindeexpansion und Maßabweichungen",
       "count": 2,
-      "situation": "Die Abbindeexpansion von Gips kann die Maßhaltigkeit beeinflussen. An frei expandierenden Proben lassen sich rechnerische Längenänderungen vergleichen.",
-      "task": "03 – Abbindeexpansion berechnen\n04 – Expansion vergleichen",
-      "motto": "Messen. Berechnen. Maßhaltigkeit sichern."
+      "situation": "Gips verändert beim Abbinden seine Abmessungen. Die rechnerische Expansion einer freien Probe hilft, mögliche Maßabweichungen einzuordnen. Sie entspricht nicht unmittelbar der Verschiebung eines montierten Modells.",
+      "task": "03 – Abbindeexpansion berechnen\n04 – Expansionsunterschied berechnen",
+      "motto": "Messen. Berechnen. Maßhaltigkeit beurteilen."
     },
     {
       "title": "Bonwill-Dreieck",
       "count": 2,
-      "situation": "Das idealisierte Bonwill-Dreieck verbindet die Kondylenmittelpunkte mit dem unteren Inzisalpunkt. Seine Geometrie unterstützt das Verständnis mittelwertiger Modellorientierung.",
-      "task": "05 – Umfang berechnen\n06 – Dreieckshöhe berechnen",
+      "situation": "Das idealisierte Bonwill-Dreieck verbindet die Kondylenmittelpunkte mit dem unteren Inzisalpunkt. Seine geometrischen Beziehungen dienen dem Verständnis mittelwertiger Modellorientierung.",
+      "task": "05 – Umfang des Bonwill-Dreiecks berechnen\n06 – Höhe des Bonwill-Dreiecks berechnen",
       "motto": "Geometrie verstehen. Modelle orientieren."
     },
     {
       "title": "Gelenkbahnneigung",
       "count": 2,
-      "situation": "Vereinfachte geradlinige Gelenkbahnen ermöglichen die Berechnung horizontaler und vertikaler Bewegungskomponenten. Die Ergebnisse sind keine direkten Messwerte der Zahnseparation.",
-      "task": "07 – Vertikale Komponente berechnen\n08 – Gelenkbahnen vergleichen",
-      "motto": "Winkel verstehen. Bewegungen berechnen."
+      "situation": "Die sagittale Gelenkbahnneigung beeinflusst die simulierte Kondylenbewegung. Mit einem vereinfachten geradlinigen Modell lassen sich horizontale und vertikale Bewegungskomponenten rechnerisch verknüpfen.",
+      "task": "07 – Vertikale Bewegungskomponente berechnen\n08 – Gelenkbahnen vergleichen",
+      "motto": "Winkel verstehen. Bewegungen simulieren."
     },
     {
       "title": "Mittelwerte und individuelle Abweichungen",
       "count": 2,
-      "situation": "Mittelwertige Einstellungen vereinfachen die Simulation. Individuelle Gelenkbahnwerte können davon abweichen und müssen zur gleichen Bezugsebene verglichen werden.",
-      "task": "09 – Mittelwert berechnen\n10 – Individuelle Abweichungen berechnen",
-      "motto": "Mittelwerte berechnen. Grenzen erkennen."
+      "situation": "Mittelwertige Einstellungen vereinfachen die Simulation von Kieferbewegungen. Der Vergleich mit individuellen Messwerten verdeutlicht die Grenzen dieser Annäherung.",
+      "task": "09 – Mittleren Gelenkbahnwinkel berechnen\n10 – Abweichungen der Gelenkbahnwinkel berechnen",
+      "motto": "Vergleichen. Berechnen. Grenzen erkennen."
     }
   ]
 };

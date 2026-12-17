@@ -1,0 +1,5 @@
+V21.1 – technische Korrektur
+Korrigiert: LF3-Titel in Praxis, Fachrechnen und PDF; Zertifikatskompetenz; individuelle Praxismottos; PDF-Rechenwerte als beschriftete Zeilen; sechs Prüfungswertetabellen, Rundung, Rechenwege und Merksätze.
+Bestandsfragen LF1, LF2, LF8 und Fachtrainer unverändert.
+Browser-Test blockiert durch Browser-Richtlinie (ERR_BLOCKED_BY_ADMINISTRATOR), auch über lokalen HTTP-Server.
+Offen: vollständige Wiederherstellung sämtlicher ursprünglich im Chat formulierter Langtexte und Abbildungen; unabhängige fachliche Prüfung; visuelle PDF- und Browserprüfung. Keine endgültige Freigabe.
