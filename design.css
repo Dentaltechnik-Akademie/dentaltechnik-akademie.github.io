@@ -35,3 +35,11 @@
 
 /* V18.2: kompakte Fehlerfälle und Teilaufgaben */
 .analysis-case p,.analysis-prompt p{margin:5px 0 8px;line-height:1.45;color:white}.analysis-case h4,.analysis-prompt h4{margin:0 0 6px;color:var(--gold);font-size:15px}.analysis-case h3{margin:4px 0 7px}.analysis-meta{color:var(--gold);font-size:13px;margin:0 0 10px}.analysis-facts{background:#153a52;border:1px solid #587488;border-left:3px solid var(--gold);border-radius:6px;padding:9px 12px;margin:9px 0 12px}.analysis-facts ul{margin:0;padding-left:19px}.analysis-facts li{margin:3px 0;line-height:1.4;color:white}.analysis-task-list{list-style:none;padding:0;margin:0}.analysis-case .analysis-motto{color:var(--gold);font-size:13px;margin-bottom:0}.analysis-prompt-title{font-weight:bold}.analysis-prompt{margin-bottom:10px}
+
+.card h3 + hr + .details {margin:0;}
+
+/* V19.2: enger Abstand bei Kacheln ohne Beschreibung */
+.card h3 + hr:has(+ .details + hr),
+.card h3 + hr + .details + hr {margin:3px 0;}
+.card h3 + hr + .details:has(+ hr) {margin:0;line-height:1.25;}
+.card h3 + hr + .details + hr {margin-bottom:7px;}
