@@ -12,3 +12,11 @@
 @media(max-width:480px){.result-grid{gap:5px}.result-metric strong{font-size:19px}.result-metric span{font-size:11px}.result-time strong{font-size:19px}#result .result-heading{font-size:20px}#result article h3{font-size:16px}}
 
 .exam-values{width:100%;border-collapse:collapse;margin:10px 0;text-align:left}.exam-values th,.exam-values td{padding:7px;border:1px solid #d4b578;overflow-wrap:anywhere}.exam-values th{width:55%;color:#d4b578}.exam-steps{white-space:pre-line}
+
+/* V26.1 – einheitliche Lernfeld-Navigation */
+.lf-navigation{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:760px;margin:0 auto 12px;width:100%;text-align:center}
+.lf-navigation-bottom{margin:12px auto 0}
+.lf-navigation .lf-nav-link{display:flex;align-items:center;justify-content:center;text-align:center;min-height:40px;width:100%;margin:0;padding:7px 8px;font-size:13px;font-weight:bold;line-height:1.3;text-decoration:none;overflow-wrap:anywhere}
+.lf-navigation .lf-nav-link:hover{background:#31566b}
+.lf-navigation .lf-nav-link:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:420px){.lf-navigation{gap:6px;margin-bottom:8px}.lf-navigation-bottom{margin:8px auto 0}.lf-navigation .lf-nav-link{font-size:12px;padding:7px 5px}}

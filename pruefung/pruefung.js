@@ -1,7 +1,13 @@
 'use strict';
 const $=id=>document.getElementById(id), shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const key=new URLSearchParams(location.search).get('lf')||'lf08', data=window.PRUEFUNGEN[key];let questions=[],answers=[],marked=new Set(),current=0,deadline=0,startedAt=0,timer,active=false;
-$('exam-back').href='../index.html#lf'+Number(key.slice(2));$('exam-back').textContent='← Zurück zu LF '+Number(key.slice(2));
+const examField=Number(key.slice(2)), validField=[1,2,3,4,5,6,8].includes(examField);
+for(const id of ['exam-back-top','exam-back']){
+ const link=$(id);
+ link.href=validField?'../index.html#lf'+examField:'../index.html';
+ link.textContent=validField?'← Zurück zu LF '+examField:'← Zurück zur Akademie';
+}
+
 const el=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e};
 if(!data){$('lf').textContent='Dieses Lernfeld ist noch nicht verfügbar.';$('begin').disabled=true}else $('lf').textContent=data.title;
 function context(q){const a=el("div","","exam-context");if(q.situation)a.append(el("p",q.situation));if(q.details){const t=el("table","","exam-values");for(const [k,v] of q.details){const tr=el("tr","");tr.append(el("th",k),el("td",v));t.append(tr)}a.append(t)}return a}
@@ -37,6 +43,6 @@ function finish(timeout){
     if(!ok)a.append(el('p','Lösung: '+correct.text,'result-answer answer-good'));
     a.append(el('strong','Erklärung / Rechenweg','result-explanation-title'),el('p',q.explanation,'result-explanation'));if(q.rechenweg)a.append(el('strong','Vollständiger Rechenweg'),el('p',q.rechenweg,'exam-steps'));if(q.merksatz)a.append(el('strong','Merksatz'),el('p',q.merksatz));r.append(a);
   });
-  const b=el('button','Neue Prüfung starten');b.onclick=()=>location.reload();r.append(b);r.scrollIntoView();
+  const b=el('button','Neue Prüfung starten');b.onclick=()=>location.reload();r.append(b);window.scrollTo(0,0);
 }
 window.addEventListener('beforeunload',e=>{if(active){e.preventDefault();e.returnValue=''}});
