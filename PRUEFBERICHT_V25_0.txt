@@ -1,0 +1,16 @@
+lf5-grundlage verified: 15 questions, all correct, score, retry, PDF generation
+lf5-aufbau verified: 15 questions, all correct, score, retry, PDF generation
+lf5-vertiefung verified: 15 questions, all correct, score, retry, PDF generation
+lf5-meisterhaft verified: 15 questions, all correct, score, retry, PDF generation
+lf4-praxis verified: 15 questions, all correct, score, retry, PDF generation
+lf4-rechnen verified: 10 questions, all correct, score, retry, PDF generation
+lf4-fehleranalyse verified: 15 questions, all correct, score, retry, PDF generation
+lf5-praxis verified: 15 questions, all correct, score, retry, PDF generation
+lf5-rechnen verified: 10 questions, all correct, score, retry, PDF generation
+lf5-fehleranalyse verified: 15 questions, all correct, score, retry, PDF generation
+PASS: 42 training scripts, 6 knowledge menus, LF4 and LF5 complete.
+PASS Prüfung LF5: 30 Fragen, 24 Fachwissen / 6 Fachrechnen, Shuffle, Markierung, Navigation, 60 Min., Punkte 30/30, automatische Abgabe.
+JavaScript-Syntaxprüfung aller Dateien: bestanden.
+PDF-Lösungserstellung und Zertifikate für die neuen Trainings: bestanden; Seitenzahlen 15/10/15 bzw. jeweils eine Zertifikatseite.
+42 Trainingsdatensätze; LF1–5 und LF8 weiterhin erreichbar. 60 LF5-Wissensfragen unverändert.
+Automatisierter Test mit simuliertem DOM; Online-Veröffentlichung und abschließender Live-Browsertest stehen noch aus.

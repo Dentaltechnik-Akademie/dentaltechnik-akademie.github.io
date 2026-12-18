@@ -17,7 +17,7 @@ const tiles=categories.map(([name,details,route])=>{
 const available=route==='wissen'||!!window.TRAININGS['lf'+n+'-'+route];
 return card(name,'','',available?details:'',available?'#lf'+n+'-'+route:null,'Training öffnen →');
 }).join('');
-const examTile=n===5?'<article class="card exam-card"><h3>Prüfungssimulation</h3><span class="action pending">⏳ In Vorbereitung</span></article>':`<article class="card exam-card"><h3>Prüfungssimulation</h3><hr><p class="details">30 Fragen · 60 Minuten</p><a class="action exam-action" href="${exam+'?lf=lf'+String(n).padStart(2,'0')}">Prüfung starten →</a></article>`;
+const examTile=`<article class="card exam-card"><h3>Prüfungssimulation</h3><hr><p class="details">60 Minuten · 30 Punkte</p><a class="action exam-action" href="${exam+'?lf=lf'+String(n).padStart(2,'0')}">Prüfung starten →</a></article>`;
 return `<h2 class="section-title">LF ${n} – ${fields[n-1][1]}</h2><section class="competence"><h3>Das lernst du in diesem Lernfeld</h3><p>${fields[n-1][3]}</p></section><div class="grid">${tiles}${examTile}</div>`+back;
 }
 function trainer(){return '<h2 class="section-title">Fachtrainer Dental</h2><div class="grid">'+[ ['📖 Fachworttraining','1.000 Fachbegriffe trainieren',words+'index.html'],['🧠 Memory','Fachbegriffe und Erklärungen zuordnen',words+'memory.html'],['🖼 Bildbeschriftung','Nummerierte Abbildungen selbst beschriften',null],['🔢 Bildzuordnung','Fachbegriffen die richtige Nummer zuordnen',null]].map(([n,d,l])=>card(n,'',d,'',l,'Training öffnen →')).join('')+'</div>'+back;}
