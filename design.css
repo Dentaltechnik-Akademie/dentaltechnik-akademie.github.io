@@ -43,3 +43,22 @@
 .card h3 + hr + .details + hr {margin:3px 0;}
 .card h3 + hr + .details:has(+ hr) {margin:0;line-height:1.25;}
 .card h3 + hr + .details + hr {margin-bottom:7px;}
+
+/* V22.0 – kompakte Wissenstrainingskarten für LF 1, 2, 3, 4 und 8 */
+.wissen-title{margin:14px 0 10px}
+.wissen-grid{gap:10px}
+.wissen-card{background:#121d30;border:1px solid #a68e60;border-radius:10px;padding:11px 13px;text-align:left;gap:0}
+.wissen-card h3{color:#f3e4c4;font-size:19px;line-height:1.2;margin:0 0 8px}
+.wissen-count{border-top:1px solid #a68e60;border-bottom:1px solid #a68e60;color:#e5c688;text-align:center;font-size:16px;line-height:1.3;font-weight:bold;padding:7px 0}
+.wissen-topic{color:#d8e2ed;font-size:14px;line-height:1.35;margin:7px 0 9px;flex:1}
+.wissen-card .action{background:#20475f;text-align:center;padding:7px 5px;font-size:13px;margin-top:auto}
+.wissen-card .action:hover{background:#31566b}
+.wissen-back{margin-top:10px;padding:9px 8px}
+@media(max-width:600px){
+.wissen-grid{gap:7px}
+.wissen-card{padding:9px 8px}
+.wissen-card h3{font-size:16px;margin-bottom:6px}
+.wissen-count{font-size:14px;padding:6px 0}
+.wissen-topic{font-size:12px;margin:6px 0 8px}
+.wissen-card .action{font-size:12px;padding:7px 3px}
+}
