@@ -1,0 +1,15 @@
+Prüfbericht V23.0 – 18.12.2026
+Basis: V22.0 LF4
+
+PASS – JavaScript-Syntax der neuen und aktualisierten Dateien.
+PASS – 37 Trainingsdatensätze, 6 Wissenstrainingsmenüs.
+PASS – LF5: vier Wissensbereiche mit je 15 unterschiedlichen Fragen.
+PASS – LF4: fünf Kundenaufträge mit je drei Teilaufgaben und Auftragsdaten.
+PASS – 75 neue Aufgaben mit vier Antwortoptionen, gültiger Lösung, Erklärung, Merksatz.
+PASS – Verlinkung, Trainingsauswertung (15/15), Fortgang, Wiederholung,
+       PDF-Schaltflächen per JavaScript-Test mit simuliertem DOM.
+PASS – 5 Lösungshefte à 15 Seiten, 5 Zertifikate à 1 Seite erzeugt und
+       korrekte Lernfeldbezeichnungen im PDF-Text überprüft.
+PASS – Alte Trainingsfragebanken unverändert.
+Hinweis: Der visuelle Test der neuen Version im Live-Browser erfolgt
+nach der Veröffentlichung. Kein Live-Upload mit diesem Paket durchgeführt.

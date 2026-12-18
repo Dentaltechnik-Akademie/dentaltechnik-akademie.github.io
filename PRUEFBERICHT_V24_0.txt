@@ -1,0 +1,12 @@
+Prüfbericht V24.0 – 18.12.2026
+Basis: V23.0
+
+PASS – JavaScript-Syntax aller veränderten/neuen Skripte.
+PASS – 39 Trainingsdatensätze; LF4 alle fünf Module aktiv; LF5 vier Wissensbereiche.
+PASS – LF4 Fachrechnen: 5 Themenbereiche, 10 Rechenaufgaben; Lösungsschlüssel und Rechenwege geprüft.
+PASS – LF4 Fehleranalyse: 5 Fehlerfälle, 15 Aufgaben, Fehlerprotokolle vorhanden.
+PASS – Neue Prüfungssimulation: 30 Fragen, davon 6 Fachrechnen, je 4 Optionen mit Lösung und Erklärung. Zufallsmischung, Navigation, Markierung, 60-Minuten-Timer, Zeitablauf und Ergebnis 30/30 im DOM-Simulationstest geprüft.
+PASS – Verlinkung, Trainingsauswertung, Wiederholung, Lösungsheft und Zertifikat für LF4 und LF5-Ergänzungen via JavaScript-Test mit simuliertem DOM.
+PASS – PDF-Lösungshefte für Fachrechnen (10 Seiten) und Fehleranalyse (15 Seiten), einseitige Zertifikate, korrekte Lernfeldbezeichnung.
+PASS – Alle bisherigen Fragebanken unverändert.
+Hinweis: Der Live-Browsertest der Version erfolgt nach der GitHub-Pages-Veröffentlichung. Das Paket wurde noch nicht veröffentlicht.
