@@ -8,7 +8,8 @@ function home(){return `<section class="intro"><h2>Deine digitale Lernplattform 
 const back='<a class="back" href="#">← Zurück zur Akademie</a>';
 function lfNavigation(n,position,overview=false){
  const number=Number(n), locationLabel=position==='top'?'oben':'unten';
- return `<nav class="lf-navigation lf-navigation-${position}" aria-label="Lernfeld-Navigation ${locationLabel}"><a class="action lf-nav-link" href="#lf${number}"${overview?' onclick="window.scrollTo(0,0)" aria-current="page"':''}>← Zurück zu LF ${number}</a><a class="action lf-nav-link" href="#">⌂ Startseite der Akademie</a></nav>`;
+ const returnLink=overview?'':`<a class="action lf-nav-link" href="#lf${number}">← Zurück zu LF ${number}</a>`;
+ return `<nav class="lf-navigation lf-navigation-${position}${overview?' lf-navigation-overview':''}" aria-label="Lernfeld-Navigation ${locationLabel}">${returnLink}<a class="action lf-nav-link" href="#">⌂ Startseite der Akademie</a></nav>`;
 }
 function field(n){
 const categories=[

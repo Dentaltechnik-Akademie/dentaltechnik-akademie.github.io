@@ -1,0 +1,16 @@
+LF1: 2 Menüs, 7 Trainings, 7 Ergebnisse, Wiederholung und Navigationsschutz OK
+LF2: 2 Menüs, 7 Trainings, 7 Ergebnisse, Wiederholung und Navigationsschutz OK
+LF3: 2 Menüs, 7 Trainings, 7 Ergebnisse, Wiederholung und Navigationsschutz OK
+LF4: 2 Menüs, 7 Trainings, 7 Ergebnisse, Wiederholung und Navigationsschutz OK
+LF5: 2 Menüs, 7 Trainings, 7 Ergebnisse, Wiederholung und Navigationsschutz OK
+LF6: 2 Menüs, 7 Trainings, 7 Ergebnisse, Wiederholung und Navigationsschutz OK
+LF8: 2 Menüs, 7 Trainings, 7 Ergebnisse, Wiederholung und Navigationsschutz OK
+PASS: 49 Trainings und Ergebnisse, 14 Menüs, insgesamt 112 Ansichten; Übersichten: nur Startseite; sonst 4 Navigationslinks pro Ansicht.
+LF1: Prüfung Start, Ablauf und Ergebnis; beide Nav-Bereiche und Verlassensschutz OK
+LF2: Prüfung Start, Ablauf und Ergebnis; beide Nav-Bereiche und Verlassensschutz OK
+LF3: Prüfung Start, Ablauf und Ergebnis; beide Nav-Bereiche und Verlassensschutz OK
+LF4: Prüfung Start, Ablauf und Ergebnis; beide Nav-Bereiche und Verlassensschutz OK
+LF5: Prüfung Start, Ablauf und Ergebnis; beide Nav-Bereiche und Verlassensschutz OK
+LF6: Prüfung Start, Ablauf und Ergebnis; beide Nav-Bereiche und Verlassensschutz OK
+LF8: Prüfung Start, Ablauf und Ergebnis; beide Nav-Bereiche und Verlassensschutz OK
+PASS: 7 Prüfungen mit 21 Zuständen, korrekten Rückzielen und Startseite.

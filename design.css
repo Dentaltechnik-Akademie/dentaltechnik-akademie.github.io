@@ -70,3 +70,6 @@
 .lf-navigation .lf-nav-link:hover{background:#31566b}
 .lf-navigation .lf-nav-link:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media(max-width:420px){.lf-navigation{gap:6px;margin-bottom:8px}.lf-navigation-bottom{margin:8px auto 0}.lf-navigation .lf-nav-link{font-size:12px;padding:7px 5px}}
+
+/* V26.2 – Lernfeldübersicht: nur Navigation zur Akademie */
+.lf-navigation-overview{grid-template-columns:minmax(0,1fr);max-width:380px}
