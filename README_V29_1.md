@@ -1,6 +1,10 @@
-# Dentaltechnik-Akademie V29.0 – LF 10 vollständig
+# Dentaltechnik-Akademie V29.1 – Prüfungsthemen LF 1–10
 
-Stand: 19.12.2026. Basis: veröffentlichte V28.0. Lernfelder 1–9, Fachtrainer und bisherige Funktionen sind weiterhin enthalten.
+Stand: 19.12.2026. Basis: veröffentlichte V29.0. Lernfelder 1–10, Fachtrainer und bisherige Funktionen sind weiterhin enthalten.
+
+## Neu in V29.1
+
+Vor jeder Prüfungssimulation: kompakter Abschnitt „Das wird geprüft“ mit einer fachlichen Einleitung und vier individuellen Schwerpunkten, einschließlich Fachrechnen. Auf breiten Bildschirmen zweispaltig, auf schmalen Geräten einspaltig. Die Hinweise erscheinen nur vor Prüfungsbeginn. Alle 300 Prüfungsfragen und sämtliche Trainingsfragen, der Timer, die Auswertung und die Navigation bleiben unverändert.
 
 ## LF 10 – Brücken herstellen
 

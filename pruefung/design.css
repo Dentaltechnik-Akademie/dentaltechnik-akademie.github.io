@@ -20,3 +20,15 @@
 .lf-navigation .lf-nav-link:hover{background:#31566b}
 .lf-navigation .lf-nav-link:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media(max-width:420px){.lf-navigation{gap:6px;margin-bottom:8px}.lf-navigation-bottom{margin:8px auto 0}.lf-navigation .lf-nav-link{font-size:12px;padding:7px 5px}}
+
+/* V29.1 – kompakte Themenübersicht vor Prüfungsbeginn */
+#start .exam-meta{margin:0 0 10px;font-weight:bold}
+.exam-topics{border-top:1px solid #d4b578;border-bottom:1px solid #d4b578;padding:10px 0;margin:0 0 10px}
+.exam-topics h2{color:#d4b578;font-size:17px;text-align:left;margin:0 0 4px;line-height:1.35}
+.exam-topics p{margin:0 0 8px;line-height:1.45;font-size:15px}
+.exam-topics ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;margin:0;padding:0;list-style:none}
+.exam-topics li{position:relative;padding-left:13px;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
+.exam-topics li::before{content:'·';position:absolute;left:2px;color:#d4b578;font-weight:bold}
+#start>p:not(.exam-meta){margin:10px 0;font-size:14px;line-height:1.45}
+#start #begin{margin:10px 0 0}
+@media(max-width:540px){.exam-topics ul{grid-template-columns:1fr;gap:4px}.exam-topics{padding:9px 0}}

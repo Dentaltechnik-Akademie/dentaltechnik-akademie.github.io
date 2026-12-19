@@ -1,4 +1,4 @@
-V29.0 – LF 10: Technische Funktionsprüfung
+V29.1 – Prüfungsthemen LF 1–10
 Stand: 19.12.2026
 
 lf10-grundlage verified: 15 questions, all correct, score, retry, PDF generation
@@ -32,7 +32,7 @@ LF8: Prüfung Start, Ablauf und Ergebnis; beide Nav-Bereiche und Verlassensschut
 LF9: Prüfung Start, Ablauf und Ergebnis; beide Nav-Bereiche und Verlassensschutz OK
 LF10: Prüfung Start, Ablauf und Ergebnis; beide Nav-Bereiche und Verlassensschutz OK
 PASS: 10 Prüfungen mit 30 Zuständen, korrekten Rückzielen und Startseite.
+PASS: 10 unterschiedliche Themen-Einleitungen mit je 4 lernfeldbezogenen Schwerpunkten. Nur auf der Startansicht sichtbar.
 
-Syntaxprüfung aller JavaScript-Dateien erfolgreich. 130 unterschiedliche LF10-Fragen geprüft, mit je vier verschiedenen Antworten und ausgewogenen korrekten Antwortpositionen. Alle 16 Rechenergebnisse kontrolliert.
-PDF-Prüfung: 7 Lösungsbögen mit je 15 bzw. 10 Seiten und 7 einseitige Zertifikate; LF10-Bezeichnung, Rechenweg und Punktedarstellung im extrahierten PDF-Text geprüft.
-Alte Versionsdokumentation entfernt, nur aktuelle README und aktueller Prüfbericht. Früherer Stand und ZIP-Sicherungen bleiben unverändert.
+Syntaxprüfung der geänderten Prüfungsskripte erfolgreich. Alle Trainings- und Prüfungsfragen sind bytegleich mit V29.0. Alle 10 Prüfungsthemen durch jeweilige Datenzuordnung, 4 Themen und Sichtbarkeit vor Beginn geprüft.
+Nur aktuelle README und aktueller Prüfbericht enthalten.
