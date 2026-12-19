@@ -1,4 +1,4 @@
-V29.1 – Prüfungsthemen LF 1–10
+V29.2 – Einheitliche Wissenskarten LF 1–10
 Stand: 19.12.2026
 
 lf10-grundlage verified: 15 questions, all correct, score, retry, PDF generation
@@ -34,5 +34,4 @@ LF10: Prüfung Start, Ablauf und Ergebnis; beide Nav-Bereiche und Verlassensschu
 PASS: 10 Prüfungen mit 30 Zuständen, korrekten Rückzielen und Startseite.
 PASS: 10 unterschiedliche Themen-Einleitungen mit je 4 lernfeldbezogenen Schwerpunkten. Nur auf der Startansicht sichtbar.
 
-Syntaxprüfung der geänderten Prüfungsskripte erfolgreich. Alle Trainings- und Prüfungsfragen sind bytegleich mit V29.0. Alle 10 Prüfungsthemen durch jeweilige Datenzuordnung, 4 Themen und Sichtbarkeit vor Beginn geprüft.
-Nur aktuelle README und aktueller Prüfbericht enthalten.
+Farbprüfung im CSS: Wissenskarten und reguläre Trainingskarten verwenden denselben Hintergrund #153a52 sowie den Goldton der übrigen Akademie. Alle Fragen, Prüfungsdaten und Prüfungsseiten gegenüber V29.1 unverändert. Nur aktuelle README und aktueller Prüfbericht enthalten.
