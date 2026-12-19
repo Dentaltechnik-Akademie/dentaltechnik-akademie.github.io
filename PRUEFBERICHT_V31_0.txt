@@ -1,0 +1,28 @@
+DENTALTECHNIK-AKADEMIE V31.0 – PRÜFBERICHT
+19.12.2026 | LF 12 – Implantatgetragenen Zahnersatz herstellen
+
+INHALT
+- 60 Wissensfragen (4 × 15).
+- 15 Praxisaufgaben (5 Kundenaufträge × 3).
+- 10 Fachrechenaufgaben (5 Themen × 2).
+- 15 Fehleranalyseaufgaben (5 Fälle × 3).
+- 30 Prüfungsfragen (24 Fachwissen/Anwendung + 6 Fachrechnen).
+- Summe 130 eigenständige Fragen mit vier verschiedenen Antwortoptionen, Erklärung und Merksatz.
+- 16 Rechenergebnisse unabhängig nachgerechnet; Rundung und Einheiten kontrolliert.
+- Fachliche Orientierung: NRW-Bildungsplan S. 36, ITI und DGZMK (Quellen in README).
+- Fiktive Trainingsfälle; keine individuellen klinischen Vorgaben. Keine amtlichen Prüfungsfragen.
+
+TECHNIK
+- JavaScript-Syntax aller Skripte überprüft.
+- 84 Trainingsskripte eingebunden; alle 12 LF mit 4 Wissenskacheln und vollständiger Modulnavigation.
+- 84 Trainings und Ergebnisse, 24 Menüs, 192 Ansichten geprüft (Node-VM-Tests).
+- Startseite und Rücksprung zum jeweiligen LF oben und unten; im LF selbst nur Startseite.
+- LF12: richtige Auswahl, Punkte, Lösungsanzeige, Wiederholung, Funktionen der PDF-Buttons geprüft.
+- 7 PDF-Lösungsbögen (6 × 15, 1 × 10 Seiten) und 7 Zertifikate (je 1 Seite) erzeugt; Inhalte, Titel, Seitenanzahlen und Textgrenzen kontrolliert.
+- Prüfung LF12: 30 Aufgaben/60 Minuten/30 Punkte; Reihenfolgen, Antworten, Markierung, Navigation, Timer, automatische Abgabe und 30/30-Punkte-Auswertung geprüft.
+- Alle 12 Prüfungen in jeweils Start-, Lauf- und Ergebniszustand geprüft (36 Zustände).
+- 12 unterschiedliche Prüfungseinleitungen mit je 4 Schwerpunkten.
+- CSS unverändert; LF1–11 Fragebanken und Fachtrainer bleiben byte-identisch.
+- Ausschließlich README und Prüfbericht der aktuellen Version enthalten.
+
+Einschränkung: Technische Prüfungen sind keine externe fachliche Zertifizierung; keine klinische Anwendung ohne individuelle Freigaben.
