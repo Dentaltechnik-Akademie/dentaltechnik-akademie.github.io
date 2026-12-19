@@ -1,7 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id), shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const key=new URLSearchParams(location.search).get('lf')||'lf08', data=window.PRUEFUNGEN[key];let questions=[],answers=[],marked=new Set(),current=0,deadline=0,startedAt=0,timer,active=false;
-const examField=Number(key.slice(2)), validField=[1,2,3,4,5,6,7,8,9].includes(examField);
+const examField=Number(key.slice(2)), validField=[1,2,3,4,5,6,7,8,9,10].includes(examField);
 for(const id of ['exam-back-top','exam-back']){
  const link=$(id);
  link.href=validField?'../index.html#lf'+examField:'../index.html';
