@@ -127,10 +127,10 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Welche Referenz nutzt du für die Planung der vestibulären Form?",
       "options": [
-        "Nur die Breite des Stumpfes übernehmen.",
-        "Zahn 21, Fotos und benachbarte Zähne gemeinsam beurteilen.",
-        "Ausschließlich eine standardisierte Katalogform wählen.",
-        "Die Vestibulärfläche von Zahn 16 kopieren."
+        "Nur die Breite des Stumpfes übernehmen",
+        "Zahn 21, Fotos und Nachbarzähne",
+        "Ausschließlich eine standardisierte Katalogform wählen",
+        "Die Vestibulärfläche von Zahn 16 kopieren"
       ],
       "correct": 1,
       "explanation": "Der kontralaterale Schneidezahn liefert Anhaltspunkte für Proportion, Kontur und individuelle Merkmale; die reale Situation bleibt maßgeblich.",
@@ -141,12 +141,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Wie gestaltest du den mesialen Übergang zu Zahn 21?",
       "options": [
-        "Den gesamten Approximalraum mit einer breiten Fläche schließen.",
-        "Den Zahn grundsätzlich schmaler als die Lücke gestalten.",
-        "Den Kontakt bis an die Präparationsgrenze ausdehnen.",
-        "Kontakt und inzisale Kontur passend zur Zahnreihe gestalten und kontrollieren."
+        "Kontakt und Inzisalkontur gemeinsam abstimmen",
+        "Den Zahn grundsätzlich schmaler als die Lücke gestalten",
+        "Den gesamten Approximalraum mit einer breiten Fläche schließen",
+        "Den Kontakt bis an die Präparationsgrenze ausdehnen"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Die approximale Gestaltung beeinflusst Abstützung, Erscheinungsbild und Reinigungsmöglichkeit.",
       "merksatz": "Kontakt mit anatomischem Freiraum.",
       "case": 0,
@@ -155,12 +155,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Welche zusätzliche Funktionskontrolle ist an Zahn 11 erforderlich?",
       "options": [
-        "Die Palatinalfläche unabhängig vom Gegenkiefer ausformen.",
-        "Statische und dynamische Kontakte nach der bestätigten Kieferrelation prüfen.",
-        "Jeden Frontzahnkontakt grundsätzlich entfernen.",
-        "Nur die Länge von Zahn 21 messen."
+        "Die Palatinalfläche unabhängig vom Gegenkiefer ausformen",
+        "Jeden Frontzahnkontakt grundsätzlich entfernen",
+        "Nur die Länge von Zahn 21 messen",
+        "Statische und dynamische Kontakte"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Die Palatinalkontur und Schneidekante können die Bewegungsführung beeinflussen; die individuelle Vorgabe entscheidet.",
       "merksatz": "Form und Funktion gehören zusammen.",
       "case": 0,
@@ -169,12 +169,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Welche Struktur bildet eine sinnvolle Grundlage der Kauflächenmodellierung?",
       "options": [
-        "Eine ebene Kaufläche ohne Relief aufbauen.",
-        "Höcker, Randleisten, Fissuren und zugehörige Kontaktbereiche auf die Situation abstimmen.",
-        "Alle Höcker gleich hoch modellieren, unabhängig vom Gegenkiefer.",
-        "Eine tiefe durchgehende Rinne als einzige Struktur anlegen."
+        "Eine ebene Kaufläche ohne Relief aufbauen",
+        "Eine tiefe durchgehende Rinne als einzige Struktur anlegen",
+        "Höcker, Randleisten, Fissuren und zugehörige Kontaktbereiche auf die Situation abstimmen",
+        "Alle Höcker gleich hoch modellieren, unabhängig vom Gegenkiefer"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Kauflächen brauchen eine auf die Zahnform und die Antagonisten abgestimmte Topografie.",
       "merksatz": "Anatomisches Relief funktionell aufbauen.",
       "case": 1,
@@ -183,12 +183,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Wie kontrollierst du den Wachsrand?",
       "options": [
-        "Den Wachsrand bewusst über die Grenze hinausziehen.",
-        "Nur die Okklusalfläche beurteilen.",
-        "Alle Randbereiche unabhängig vom Befund kürzen.",
-        "Unter geeigneter Vergrößerung Übergang und Verlauf an der festgelegten Präparationsgrenze prüfen."
+        "Randverlauf unter Vergrößerung prüfen",
+        "Nur die Okklusalfläche beurteilen",
+        "Den Wachsrand bewusst über die Grenze hinausziehen",
+        "Alle Randbereiche unabhängig vom Befund kürzen"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Der Rand soll der erfassten Präparationsgrenze entsprechen; Über- oder Unterkontur muss erkannt werden.",
       "merksatz": "Randverlauf präzise überprüfen.",
       "case": 1,
@@ -197,12 +197,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Wie vermeidest du unnötige Verformung der fertigen Wachsmodellation?",
       "options": [
-        "Die fertige Modellation ohne Prüfung stark abkühlen und erwärmen.",
-        "Temperatur und Handhabung nach Werkstoffvorgaben kontrollieren und zeitnah weiterarbeiten.",
-        "Die Modellation zur Aufbewahrung auf eine warme Platte legen.",
-        "Die Krone wiederholt unter Druck abheben."
+        "Die Modellation zur Aufbewahrung auf eine warme Platte legen",
+        "Die fertige Modellation ohne Prüfung stark abkühlen und erwärmen",
+        "Die Krone wiederholt unter Druck abheben",
+        "Temperatur und Handhabung nach Werkstoffvorgaben kontrollieren und zeitnah weiterarbeiten"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Wachs kann auf Temperatur, Spannungen und mechanische Beanspruchung mit Maßänderungen reagieren.",
       "merksatz": "Wachs möglichst spannungsarm handhaben.",
       "case": 1,
@@ -211,10 +211,10 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Was ist beim fehlenden Scanabschnitt der richtige erste Schritt?",
       "options": [
-        "Den Kronenrand weit über den unsicheren Bereich verlängern.",
-        "Die Datenlücke dokumentieren und eine verlässliche Ergänzung mit der Praxis abstimmen.",
-        "Den fehlenden Abschnitt durch den Nachbarzahn ersetzen.",
-        "Die Präparationsgrenze frei erfinden."
+        "Den Kronenrand weit über den unsicheren Bereich verlängern",
+        "Datenlücke nachvollziehbar dokumentiert ergänzen lassen",
+        "Die Präparationsgrenze frei erfinden",
+        "Den fehlenden Abschnitt durch den Nachbarzahn ersetzen"
       ],
       "correct": 1,
       "explanation": "Eine nicht erfasste Grenze lässt sich nicht zuverlässig durch bloßes Schätzen bestimmen.",
@@ -225,12 +225,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Wie gehst du mit dem zu geringen Platzangebot um?",
       "options": [
-        "Mindeststärken ohne Rücksprache unterschreiten.",
-        "Die Krone unabhängig vom Gegenkiefer vergrößern.",
-        "Die Abweichung anhand der Systemvorgaben prüfen und mit der Praxis klären.",
-        "Den Datensatz des Stumpfes eigenmächtig verkleinern."
+        "Abweichung nach System und Auftrag klären",
+        "Den Datensatz des Stumpfes eigenmächtig verkleinern",
+        "Die Krone unabhängig vom Gegenkiefer vergrößern",
+        "Mindeststärken ohne Rücksprache unterschreiten"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Materialanforderungen und der klinisch verfügbare Raum müssen zusammenpassen. Änderungen am Behandlungskonzept werden abgestimmt.",
       "merksatz": "Inkompatibilitäten kommunizieren.",
       "case": 2,
@@ -239,12 +239,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Was gehört zur digitalen Dokumentation nach der Klärung?",
       "options": [
-        "Freigegebener Datensatz, Werkstoffvorgaben, Randfestlegung und kontrollierter Entwurf.",
-        "Nur der Name des CAD-Programms.",
-        "Ausschließlich ein Foto der Bildschirmoberfläche.",
-        "Nur die Farbe des späteren Werkstoffs."
+        "Ausschließlich ein Foto der Bildschirmoberfläche",
+        "Freigabedaten, Material, Rand und Entwurf",
+        "Nur der Name des CAD-Programms",
+        "Nur die Farbe des späteren Werkstoffs"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Die Dokumentation muss die wesentlichen Eingaben, Entscheidungen und Kontrollen nachvollziehbar machen.",
       "merksatz": "Digitale Arbeit nachvollziehbar sichern.",
       "case": 2,
@@ -253,12 +253,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Was wird vor einer gezielten Korrektur unterschieden?",
       "options": [
-        "Kontakte bei Schlussbiss und Kontakte bei Unterkieferbewegung.",
-        "Zementspalt und Zahnfarbe.",
-        "Stumpfhöhe und Modellgewicht.",
-        "Modellscan und Dateigröße."
+        "Zementspalt und Zahnfarbe",
+        "Stumpfhöhe und Modellgewicht",
+        "Schlussbiss- und Bewegungskontakte",
+        "Modellscan und Dateigröße"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Statische und dynamische Okklusion beschreiben unterschiedliche Funktionssituationen und müssen getrennt beurteilt werden.",
       "merksatz": "Schlussbiss und Bewegung unterscheiden.",
       "case": 3,
@@ -267,12 +267,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Welche Korrektur ist für den Entwurf sinnvoll?",
       "options": [
-        "Die gesamte Kaufläche vergrößern.",
-        "Alle Höckerspitzen auf einer Ebene abtragen.",
-        "Den störenden Bereich gezielt anpassen und die anatomische Form sowie geplante Kontakte erhalten.",
-        "Den Zahnbogen unabhängig vom Gegenkiefer verbreitern."
+        "Alle Höckerspitzen auf einer Ebene abtragen",
+        "Den Zahnbogen unabhängig vom Gegenkiefer verbreitern",
+        "Die gesamte Kaufläche vergrößern",
+        "Störung korrigieren, Anatomie und Kontakte erhalten"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Gezielte Anpassung vermeidet den unnötigen Verlust funktionell wichtiger Strukturen.",
       "merksatz": "Gezielt korrigieren statt pauschal abtragen.",
       "case": 3,
@@ -281,10 +281,10 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Welche Aussage gehört in die Freigabedokumentation?",
       "options": [
-        "Nur melden, dass die Krone schön aussieht.",
-        "Geprüfte Relation, aktuelle Kontaktanalyse und vorgenommene Formänderungen festhalten.",
-        "Die simulierte Bewegung als klinisch bestätigte Kontrolle ausgeben.",
-        "Nur die Dateigröße vermerken."
+        "Nur die Dateigröße vermerken",
+        "Relation, Kontaktanalyse und Korrekturen",
+        "Die simulierte Bewegung als klinisch bestätigte Kontrolle ausgeben",
+        "Nur melden, dass die Krone schön aussieht"
       ],
       "correct": 1,
       "explanation": "Die Laborprüfung erfasst die modellierte oder simulierte Situation und ersetzt keine klinische Kontrolle.",
@@ -295,12 +295,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Was beurteilst du in Bezug auf die Hygienefähigkeit?",
       "options": [
-        "Ausschließlich die Höhe der Höckerspitze.",
-        "Kontur und Übergänge zur Zahnreihe sowie vorhandene Reinigungsräume.",
-        "Nur das Gewicht der Krone.",
-        "Nur die Farbe des Stumpfes."
+        "Nur die Farbe des Stumpfes",
+        "Nur das Gewicht der Krone",
+        "Kontur, Übergänge und Reinigungsräume",
+        "Ausschließlich die Höhe der Höckerspitze"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Überkontur und unzugängliche Übergänge können die Reinigung erschweren.",
       "merksatz": "Hygienefähige Gestaltung mitprüfen.",
       "case": 4,
@@ -309,12 +309,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Wie überarbeitest du den Entwurf?",
       "options": [
-        "Die gesamte Krone ohne neue Messung dünner machen.",
-        "Den Kontaktbereich vollständig entfernen.",
-        "Die Präparationsgrenze zur Vereinfachung verlegen.",
-        "Überkontur gezielt korrigieren, Rand, Kontakt und Materialstärke erneut kontrollieren."
+        "Überkontur korrigieren, Rand und Stärke prüfen",
+        "Die Präparationsgrenze zur Vereinfachung verlegen",
+        "Die gesamte Krone ohne neue Messung dünner machen",
+        "Den Kontaktbereich vollständig entfernen"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Konturänderungen können andere Qualitätsmerkmale beeinflussen; sie sind gemeinsam zu prüfen.",
       "merksatz": "Korrektur und erneute Gesamtkontrolle.",
       "case": 4,
@@ -323,12 +323,12 @@ window.TRAININGS["lf5-praxis"] = {
     {
       "question": "Welche Angaben übermittelst du mit dem freigegebenen Entwurf?",
       "options": [
-        "Auftragsbezug, kontrollierte Qualitätsmerkmale und offene klinisch zu prüfende Punkte.",
-        "Eine Garantie für den klinischen Sitz ohne Eingliederungskontrolle.",
-        "Den Entwurf ohne Bezug zum Auftrag.",
-        "Nur die Nummer der CAD-Software."
+        "Nur die Nummer der CAD-Software",
+        "Eine Garantie für den klinischen Sitz ohne Eingliederungskontrolle",
+        "Auftragsbezug, kontrollierte Qualitätsmerkmale und offene klinisch zu prüfende Punkte",
+        "Den Entwurf ohne Bezug zum Auftrag"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Klare Kommunikation macht die Laborleistung und die Grenzen der Modellprüfung nachvollziehbar.",
       "merksatz": "Qualität fachsprachlich übergeben.",
       "case": 4,

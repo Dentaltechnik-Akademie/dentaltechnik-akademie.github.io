@@ -5,12 +5,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Welcher Unterschied ist bei der Konstruktion einer vollverblendeten Krone gegenüber einer monolithischen Krone besonders relevant?",
       "options": [
-        "Der verfügbare Gesamtplatz muss auf tragendes Gerüst und vorgesehene Verblendung aufgeteilt werden.",
-        "Verblendkronen besitzen stets größere Wandstärken unabhängig vom Werkstoff.",
-        "Die Verblendkrone braucht grundsätzlich keinen definierten Randschluss.",
-        "Bei einer monolithischen Krone existiert immer eine separate Opakerschicht."
+        "Die Verblendkrone braucht grundsätzlich keinen definierten Randschluss",
+        "Bei einer monolithischen Krone existiert immer eine separate Opakerschicht",
+        "Gesamtplatz für Gerüst und Verblendung aufteilen",
+        "Verblendkronen besitzen stets größere Wandstärken unabhängig vom Werkstoff"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Bei zwei Werkstoffen sind ihre erforderlichen Schicht- und Gerüstmaße gemeinsam festzulegen.",
       "merksatz": "Gesamtplatz auf Funktionsschichten verteilen.",
       "category": "Fachwissen und Anwendung"
@@ -18,12 +18,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Eine Praxis gibt eine Metallkeramikkrone in Auftrag. Welche Information ist vor der Materialbestellung besonders wichtig?",
       "options": [
-        "Eine beliebige Legierung mit passender Metallfarbe.",
-        "Das geringste Gewicht der Legierung unabhängig von der Verarbeitung.",
-        "Die freigegebene Kombination von Aufbrennlegierung und Verblendkeramik für die Indikation.",
-        "Die Keramik mit höchster Transluzenz unabhängig von der Kompatibilität."
+        "Freigegebene Legierungs-Keramik-Kombination",
+        "Eine beliebige Legierung mit passender Metallfarbe",
+        "Das geringste Gewicht der Legierung unabhängig von der Verarbeitung",
+        "Die Keramik mit höchster Transluzenz unabhängig von der Kompatibilität"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Aufbrennfähigkeit und Eignung des Verbundsystems sind Voraussetzung für die Werkstoffwahl.",
       "merksatz": "Systemkompatibilität vor Bestellung.",
       "category": "Fachwissen und Anwendung"
@@ -31,12 +31,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Was bezeichnet die Einheit 10^-6 K^-1 in den Kenndaten einer Dentalkeramik?",
       "options": [
-        "Eine häufig verwendete Größenordnung des linearen Wärmeausdehnungskoeffizienten.",
-        "Eine Angabe des Elastizitätsmoduls.",
-        "Die Einheit der elektrischen Ofenleistung.",
-        "Die Einheit der Biegefestigkeit."
+        "Eine Angabe des Elastizitätsmoduls",
+        "Typische WAK-Größenordnung",
+        "Die Einheit der Biegefestigkeit",
+        "Die Einheit der elektrischen Ofenleistung"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Der lineare WAK verwendet die Einheit pro Kelvin und gibt relative Längenänderungen an.",
       "merksatz": "WAK in 1/K, Festigkeit in MPa.",
       "category": "Fachwissen und Anwendung"
@@ -44,12 +44,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Welche Spannungswirkung ist bei einer geeigneten Abstimmung vieler Metallkeramiksysteme beabsichtigt?",
       "options": [
-        "Eine vollständige Unabhängigkeit von der Abkühlrate.",
-        "Eine begrenzte günstige Druckbeanspruchung der Keramik nach Abkühlung.",
-        "Maximal mögliche Zugspannungen in der Keramik.",
-        "Eine möglichst große thermische Differenz unabhängig von der Geometrie."
+        "Eine vollständige Unabhängigkeit von der Abkühlrate",
+        "Eine möglichst große thermische Differenz unabhängig von der Geometrie",
+        "Maximal mögliche Zugspannungen in der Keramik",
+        "Eine begrenzte günstige Druckbeanspruchung der Keramik nach Abkühlung"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Abgestimmte thermische Eigenschaften und Prozessparameter begrenzen ungünstige Restspannungen.",
       "merksatz": "Thermische Abstimmung schützt den Verbund.",
       "category": "Fachwissen und Anwendung"
@@ -57,10 +57,10 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Warum ist die Bearbeitung einer Oxidkeramik nicht ohne Weiteres auf die von Metall übertragbar?",
       "options": [
-        "Die Materialien besitzen unterschiedliche Gefügestrukturen, Oberflächenmechanismen und Bearbeitungsanforderungen.",
-        "Weil alle Oxidkeramiken denselben Verbundprozess wie Edelstahl benötigen.",
-        "Weil Wärmeausdehnung bei Oxidkeramiken grundsätzlich fehlt.",
-        "Weil Zirkonoxid als Wachs vorliegt."
+        "Die Materialien besitzen unterschiedliche Gefügestrukturen, Oberflächenmechanismen und Bearbeitungsanforderungen",
+        "Weil Wärmeausdehnung bei Oxidkeramiken grundsätzlich fehlt",
+        "Weil alle Oxidkeramiken denselben Verbundprozess wie Edelstahl benötigen",
+        "Weil Zirkonoxid als Wachs vorliegt"
       ],
       "correct": 0,
       "explanation": "Die Konditionierung folgt den Empfehlungen für das jeweilige Material und Verblendsystem.",
@@ -70,12 +70,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Was unterscheidet den chemischen Beitrag zum Metall-Keramik-Verbund von der mikromechanischen Retention?",
       "options": [
-        "Chemische Wechselwirkungen können über geeignete Grenzschichten wirken; mikromechanische Retention beruht auf Oberflächenstrukturen.",
-        "Chemischer Verbund entsteht stets nur durch unkontrolliertes Aufrauen.",
-        "Mikromechanische Retention ist ausschließlich eine Farbwirkung.",
-        "Chemische und mechanische Beiträge sind identisch und nur von der Farbe abhängig."
+        "Mikromechanische Retention ist ausschließlich eine Farbwirkung",
+        "Chemischer Verbund entsteht stets nur durch unkontrolliertes Aufrauen",
+        "Chemische Wechselwirkungen können über geeignete Grenzschichten wirken; mikromechanische Retention beruht auf Oberflächenstrukturen",
+        "Chemische und mechanische Beiträge sind identisch und nur von der Farbe abhängig"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Mehrere Verbundmechanismen können je nach Werkstoffkombination zusammenwirken.",
       "merksatz": "Haftverbund ist ein Zusammenspiel.",
       "category": "Fachwissen und Anwendung"
@@ -83,10 +83,10 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Welcher Zweck steht bei der Opakerschicht im klassischen Metallkeramikaufbau im Vordergrund?",
       "options": [
-        "Ersatz der tragenden Gerüstwand.",
-        "Maximale Durchsichtigkeit am Inzisalrand.",
-        "Korrektur einer falschen Präparationsgrenze.",
-        "Abschirmung der Metalloptik und Herstellung der systemgerechten Grundlage für die Verblendung."
+        "Maximale Durchsichtigkeit am Inzisalrand",
+        "Ersatz der tragenden Gerüstwand",
+        "Korrektur einer falschen Präparationsgrenze",
+        "Metallabdeckung und Verblendgrundlage"
       ],
       "correct": 3,
       "explanation": "Der Opaquer ermöglicht die ästhetische Schichtung auf einem metallischen Unterbau.",
@@ -96,12 +96,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Welche Folge ist bei einem unzureichend abgestützten, ausladenden Keramikhöcker unter Belastung zu befürchten?",
       "options": [
-        "Automatische Erhöhung der Gerüstwandstärke nach Brand.",
-        "Pauschal größere Biegefestigkeit aufgrund der Keramikmenge.",
-        "Bessere Randpassung unabhängig von der Kontur.",
-        "Erhöhte Biege- und Zugbeanspruchung der spröden Keramik mit Bruchrisiko."
+        "Erhöhte Biege- und Zugbeanspruchung der spröden Keramik mit Bruchrisiko",
+        "Automatische Erhöhung der Gerüstwandstärke nach Brand",
+        "Pauschal größere Biegefestigkeit aufgrund der Keramikmenge",
+        "Bessere Randpassung unabhängig von der Kontur"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Eine anatomisch unterstützte Verblendung vermeidet unnötig freitragende Bereiche.",
       "merksatz": "Mechanisch günstige Keramikunterstützung.",
       "category": "Fachwissen und Anwendung"
@@ -109,12 +109,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Welcher optische Parameter bezeichnet die Intensität beziehungsweise Sättigung eines Farbtons?",
       "options": [
-        "WAK",
         "Hue",
-        "Chroma",
-        "Value"
+        "WAK",
+        "Value",
+        "Chroma"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Chroma beschreibt die Farbsättigung, Value die Helligkeit und Hue den Farbton.",
       "merksatz": "Chroma = Sättigung.",
       "category": "Fachwissen und Anwendung"
@@ -122,12 +122,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Welche Wirkung kann Austrocknung eines natürlichen Zahns bei der Farbbestimmung haben?",
       "options": [
-        "Weder Helligkeit noch Lichtdurchlässigkeit können sich ändern.",
-        "Sie legt den WAK der späteren Keramik fest.",
-        "Sie verändert nur die Kontur des Zahns irreversibel.",
-        "Die optische Erscheinung, insbesondere Helligkeit und Transluzenz, kann sich vorübergehend verändern."
+        "Vorübergehend veränderte Helligkeit und Transluzenz",
+        "Sie legt den WAK der späteren Keramik fest",
+        "Weder Helligkeit noch Lichtdurchlässigkeit können sich ändern",
+        "Sie verändert nur die Kontur des Zahns irreversibel"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Die hydrierte Ausgangssituation ist ein wichtiger Bezug für die Farbbestimmung.",
       "merksatz": "Farbe vor längerer Austrocknung bestimmen.",
       "category": "Fachwissen und Anwendung"
@@ -136,11 +136,11 @@ window.PRUEFUNGEN["lf09"] = {
       "question": "Welche Eigenschaft beschreibt die Fähigkeit eines Werkstoffs, kurzwellige Anregungsstrahlung aufzunehmen und Licht anderer Wellenlängen abzugeben?",
       "options": [
         "Härte",
-        "Fluoreszenz",
         "Wärmeausdehnung",
+        "Fluoreszenz",
         "Kohäsion"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Fluoreszenz ist eine Form der Lichtemission nach Anregung und kann die natürliche Zahnwirkung mitprägen.",
       "merksatz": "Fluoreszenz ist ein optischer Effekt.",
       "category": "Fachwissen und Anwendung"
@@ -148,12 +148,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Was wird durch die Nachbildung feiner Oberflächentexturen einer Frontzahnkrone optisch beeinflusst?",
       "options": [
-        "Der WAK des Materials wird dadurch verändert.",
-        "Die geforderte Brenntemperatur jedes Systems sinkt.",
-        "Die Biegefestigkeit des Gerüsts steigt grundsätzlich unabhängig von der Tiefe.",
-        "Lichtreflexion, Glanz und Wahrnehmung von Form und Helligkeit."
+        "Die Biegefestigkeit des Gerüsts steigt grundsätzlich unabhängig von der Tiefe",
+        "Lichtreflexion, Glanz und Wahrnehmung von Form und Helligkeit",
+        "Der WAK des Materials wird dadurch verändert",
+        "Die geforderte Brenntemperatur jedes Systems sinkt"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Oberflächenstruktur beeinflusst die sichtbare Lichtverteilung und Formwirkung.",
       "merksatz": "Textur beeinflusst Lichtwirkung.",
       "category": "Fachwissen und Anwendung"
@@ -161,10 +161,10 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Was ist bei einem Stiftaufbau und nachfolgender Verblendkrone hinsichtlich der Restzahnhartsubstanz zu beachten?",
       "options": [
-        "Klinisch erhaltbare Zahnanteile und geeignete Aufbau-/Kronengeometrie müssen bei der Gesamtplanung berücksichtigt werden.",
-        "Restzahnhartsubstanz ist unerheblich, wenn die Krone dick genug ist.",
-        "Die Planung richtet sich nur nach der Größe des künftigen Opaquers.",
-        "Ein Stift verstärkt jede Wurzel automatisch unabhängig von deren Zustand."
+        "Restzahnhartsubstanz und Aufbau-/Kronengeometrie",
+        "Restzahnhartsubstanz ist unerheblich, wenn die Krone dick genug ist",
+        "Die Planung richtet sich nur nach der Größe des künftigen Opaquers",
+        "Ein Stift verstärkt jede Wurzel automatisch unabhängig von deren Zustand"
       ],
       "correct": 0,
       "explanation": "Die Eignung und Retention des Aufbaus hängt von der klinisch beurteilten Ausgangssituation ab.",
@@ -174,12 +174,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Eine Krone zeigt vor Verblendung einen ungleichmäßigen offenen Gerüstrand. Welche Handlung ist geeignet?",
       "options": [
-        "Den Rand grundsätzlich mit Verblendkeramik schließen.",
-        "Die Modellpräparationsgrenze verändern.",
-        "Gerüstfehler klären und vor dem Verblenden korrigieren oder neu fertigen.",
-        "Erst den finalen Glanzbrand durchführen und den Rand ignorieren."
+        "Die Modellpräparationsgrenze verändern",
+        "Gerüstfehler vor Verblendung korrigieren",
+        "Den Rand grundsätzlich mit Verblendkeramik schließen",
+        "Erst den finalen Glanzbrand durchführen und den Rand ignorieren"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Ein geeigneter Gerüstsitz ist notwendig, bevor weitere Schichten aufgebracht werden.",
       "merksatz": "Grundfehler vor der Verblendung beheben.",
       "category": "Fachwissen und Anwendung"
@@ -187,12 +187,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Was ist beim Verblendkomposit besonders relevant, wenn eine opake Schicht sehr dick aufgetragen wird?",
       "options": [
-        "Die Dicke beeinflusst nur das Gesamtgewicht.",
-        "Die organische Matrix polymerisiert grundsätzlich schneller als bei dünnen Schichten.",
-        "Die Schicht führt unabhängig von der Aushärtung immer zu einem besseren Verbund.",
-        "Mögliche Abschwächung der Lichtdurchdringung und damit unzureichende Aushärtung; Vorgaben beachten."
+        "Die Dicke beeinflusst nur das Gesamtgewicht",
+        "Mögliche Abschwächung der Lichtdurchdringung und damit unzureichende Aushärtung; Vorgaben beachten",
+        "Die organische Matrix polymerisiert grundsätzlich schneller als bei dünnen Schichten",
+        "Die Schicht führt unabhängig von der Aushärtung immer zu einem besseren Verbund"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Optisch dichte Materialien können die Lichtdurchdringung begrenzen; zulässige Schichten und Aushärtung sind systemabhängig.",
       "merksatz": "Opake Kompositschichten systemgerecht dosieren.",
       "category": "Fachwissen und Anwendung"
@@ -200,10 +200,10 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Weshalb ist eine ausreichende und materialgerechte Endpolymerisation einer Kunststoffverblendung notwendig?",
       "options": [
-        "Sie wird durch jede Art von Politur vollständig ersetzt.",
-        "Sie hat ausschließlich Einfluss auf die Verpackungsfarbe.",
-        "Sie unterstützt die vorgesehenen mechanischen Eigenschaften und begrenzt unerwünschte nicht umgesetzte Bestandteile.",
-        "Sie ersetzt jede Prüfung der Gerüstoberfläche."
+        "Sie wird durch jede Art von Politur vollständig ersetzt",
+        "Sie ersetzt jede Prüfung der Gerüstoberfläche",
+        "Sie unterstützt die vorgesehenen mechanischen Eigenschaften und begrenzt unerwünschte nicht umgesetzte Bestandteile",
+        "Sie hat ausschließlich Einfluss auf die Verpackungsfarbe"
       ],
       "correct": 2,
       "explanation": "Verarbeitungsbedingungen beeinflussen den Aushärtungszustand und die Eignung der Verblendung.",
@@ -213,12 +213,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Warum dürfen sehr raue keramische Flächen nach einer Okklusionskorrektur nicht ungeprüft bleiben?",
       "options": [
-        "Sie verhindern jede Plaqueanlagerung.",
-        "Sie können Abrasion des Antagonisten und Oberflächenprobleme begünstigen.",
-        "Sie sind grundsätzlich glatter als polierte Keramik.",
-        "Sie verbessern immer den Randschluss."
+        "Antagonistenabrieb und Oberflächenschäden",
+        "Sie sind grundsätzlich glatter als polierte Keramik",
+        "Sie verbessern immer den Randschluss",
+        "Sie verhindern jede Plaqueanlagerung"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Werkstoffgerechtes Finish stellt geeignete Oberflächenqualität wieder her.",
       "merksatz": "Kontrolliertes Einschleifen erfordert Finish.",
       "category": "Fachwissen und Anwendung"
@@ -226,12 +226,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Welche Information kann ein Bruchbild mit Restkeramik auf dem Gerüst liefern?",
       "options": [
-        "Es beweist sicher, dass ausschließlich ein Fehler beim Oxidbrand vorliegt.",
-        "Es lässt unabhängig von der Lage keine technischen Rückschlüsse zu.",
-        "Es weist auf kohäsive oder gemischte Bruchanteile hin; die Ursache ist weiter zu prüfen.",
-        "Es beweist automatisch, dass der gesamte Verbund fehlerfrei war."
+        "Es beweist sicher, dass ausschließlich ein Fehler beim Oxidbrand vorliegt",
+        "Es lässt unabhängig von der Lage keine technischen Rückschlüsse zu",
+        "Es beweist automatisch, dass der gesamte Verbund fehlerfrei war",
+        "Es weist auf kohäsive oder gemischte Bruchanteile hin; die Ursache ist weiter zu prüfen"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Verbliebene Keramik ist ein Hinweis auf den Bruchverlauf, aber kein alleiniger Ursachennachweis.",
       "merksatz": "Bruchbild beurteilen, Ursachen nicht voreilig festlegen.",
       "category": "Fachwissen und Anwendung"
@@ -239,12 +239,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Wie ist bei sichtbarer Porosität in der Verblendkeramik im Funktionsbereich vorzugehen?",
       "options": [
-        "Alle Poren mit Malfarbe abdecken und als behoben bewerten.",
-        "Ausmaß, Tiefe, Lage und mögliche Ursache beurteilen; nur geeignete Korrektur oder Neufertigung freigeben.",
-        "Die Arbeit allein nach der Zahnfarbe freigeben.",
-        "Poren durch unkontrolliertes Abtragen der gesamten Keramik entfernen."
+        "Alle Poren mit Malfarbe abdecken und als behoben bewerten",
+        "Die Arbeit allein nach der Zahnfarbe freigeben",
+        "Schadensausmaß und Ursache prüfen, Korrektur abgleichen",
+        "Poren durch unkontrolliertes Abtragen der gesamten Keramik entfernen"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Porosität kann mechanische, hygienische oder ästhetische Auswirkungen haben.",
       "merksatz": "Defektbewertung vor Nacharbeit.",
       "category": "Fachwissen und Anwendung"
@@ -252,10 +252,10 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Ein Brennofen liefert wiederholt deutlich voneinander abweichende Brandergebnisse bei identischen Einstellungen. Was ist fachgerecht?",
       "options": [
-        "Alle Arbeiten ohne Prüfung glasieren.",
-        "Programm, Materialien, Beladung und Geräteprüfung nach Herstellervorgabe kontrollieren; betroffene Arbeiten nicht ungeprüft freigeben.",
-        "Sofort eine willkürlich höhere Temperatur für alle Programme speichern.",
-        "Die Abweichungen ausschließlich der Zahnfarbe zuschreiben."
+        "Alle Arbeiten ohne Prüfung glasieren",
+        "Programm, Material, Beladung, Geräteprüfung; Freigabe sperren",
+        "Sofort eine willkürlich höhere Temperatur für alle Programme speichern",
+        "Die Abweichungen ausschließlich der Zahnfarbe zuschreiben"
       ],
       "correct": 1,
       "explanation": "Prozessabweichungen verlangen eine kontrollierte Fehlersuche einschließlich des Gerätezustands.",
@@ -265,12 +265,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Eine Restauration soll an ihrer Metall-Keramik-Grenze einen starken zentrischen Kontakt erhalten. Was ist vor Fertigung sinnvoll?",
       "options": [
-        "Die Gerüstwand im Kontaktbereich ohne Prüfung ausdünnen.",
-        "Übergangsgeometrie und Kontaktposition prüfen und im Rahmen der Werkstoffvorgaben funktionell optimieren.",
-        "Die funktionelle Kontaktgestaltung erst nach Abgabe beurteilen.",
-        "Den Kontakt bewusst auf eine scharfe Grenzfläche konzentrieren."
+        "Die funktionelle Kontaktgestaltung erst nach Abgabe beurteilen",
+        "Den Kontakt bewusst auf eine scharfe Grenzfläche konzentrieren",
+        "Übergangsgeometrie und Kontaktposition prüfen und im Rahmen der Werkstoffvorgaben funktionell optimieren",
+        "Die Gerüstwand im Kontaktbereich ohne Prüfung ausdünnen"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Materialübergänge und Kraftangriffspunkte sollten keine ungünstigen Spannungskonzentrationen erzeugen.",
       "merksatz": "Kontaktposition und Werkstoffgrenzen abstimmen.",
       "category": "Fachwissen und Anwendung"
@@ -278,12 +278,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Was bedeutet eine geeignete materialbezogene Hygiene- und Arbeitsschutzplanung beim Beschleifen einer Verblendkrone?",
       "options": [
-        "Trockenes Schleifen ohne Absaugung als generelle Methode.",
-        "Nur Reinigung des Arbeitsmodells unabhängig von Staubentwicklung.",
-        "Geeignete Absaugung, Schutzmaßnahmen und werkstoffgerechte Bearbeitung gemäß Gefährdungsbeurteilung.",
-        "Ausschließlich Handschuhe, unabhängig von Art der Exposition."
+        "Ausschließlich Handschuhe, unabhängig von Art der Exposition",
+        "Nur Reinigung des Arbeitsmodells unabhängig von Staubentwicklung",
+        "Trockenes Schleifen ohne Absaugung als generelle Methode",
+        "Absaugung und risikogerechte Schutzmaßnahmen"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Schleifstaub und Bearbeitungsrisiken verlangen geeignete Schutzmaßnahmen; die konkrete Auswahl ist arbeitsplatzabhängig.",
       "merksatz": "Gefährdungen beim Bearbeiten berücksichtigen.",
       "category": "Fachwissen und Anwendung"
@@ -291,12 +291,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Welche Angabe ist für eine spätere Rekonstruktion des ästhetischen Schichtaufbaus besonders hilfreich?",
       "options": [
-        "Dokumentierte Gerüst- und Verblendmaterialien, Farbskizze, Schichtaufbau und abgeglichene Fotos.",
-        "Nur die Dauer der Arbeitszeit.",
-        "Nur die Modellwerkstoffcharge ohne Zahnfarbangaben.",
-        "Nur der Name des Brennofens."
+        "Nur die Dauer der Arbeitszeit",
+        "Nur die Modellwerkstoffcharge ohne Zahnfarbangaben",
+        "Nur der Name des Brennofens",
+        "Dokumentierte Gerüst- und Verblendmaterialien, Farbskizze, Schichtaufbau und abgeglichene Fotos"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Dokumentierte optische und materialbezogene Referenzen erleichtern eine reproduzierbare Herstellung.",
       "merksatz": "Ästhetik und Materialdaten dokumentieren.",
       "category": "Fachwissen und Anwendung"
@@ -304,12 +304,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Wie geht das Labor sinnvoll mit einer fachlich begründeten Reklamation zur Farbwirkung um?",
       "options": [
-        "Die Farbe ohne Rücksprache pauschal ändern.",
-        "Befund und Referenzen klären, eine werkstoffgerechte Maßnahme abstimmen und das Ergebnis erneut prüfen.",
-        "Die Rückmeldung ohne Prüfung grundsätzlich zurückweisen.",
-        "Nur die Rechnung korrigieren, ohne das Werkstück zu beurteilen."
+        "Die Farbe ohne Rücksprache pauschal ändern",
+        "Nur die Rechnung korrigieren, ohne das Werkstück zu beurteilen",
+        "Befund, Referenz, Korrektur und erneute Prüfung",
+        "Die Rückmeldung ohne Prüfung grundsätzlich zurückweisen"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Eine lösungsorientierte Kommunikation verbindet Kundenvorgaben und technische Möglichkeiten.",
       "merksatz": "Reklamation aufnehmen, klären, kontrollieren.",
       "category": "Fachwissen und Anwendung"
@@ -318,11 +318,11 @@ window.PRUEFUNGEN["lf09"] = {
       "question": "Um wie viel nimmt die Länge rechnerisch zu?",
       "options": [
         "1,500 mm",
+        "0,150 mm",
         "0,015 mm",
-        "0,600 mm",
-        "0,150 mm"
+        "0,600 mm"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Die idealisierte lineare thermische Ausdehnung entspricht dem Produkt aus WAK, Länge und Temperaturdifferenz.",
       "merksatz": "WAK-Wert mit Zehnerpotenz einsetzen.",
       "title": "WAK eines Prüfkörpers",
@@ -348,10 +348,10 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Welches rechnerische Maß bleibt der Verblendschicht?",
       "options": [
-        "2,40 mm",
+        "1,50 mm",
         "1,30 mm",
         "1,40 mm",
-        "1,50 mm"
+        "2,40 mm"
       ],
       "correct": 1,
       "explanation": "Beide vorgegebenen Maßanteile werden abgezogen.",
@@ -379,12 +379,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Welche relative lineare Maßabnahme bezogen auf das Ausgangsmaß ergibt sich?",
       "options": [
-        "1,5 %",
+        "10,0 %",
         "11,1 %",
-        "90,0 %",
-        "10,0 %"
+        "1,5 %",
+        "90,0 %"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Die Maßdifferenz wird durch das ursprüngliche Maß geteilt.",
       "merksatz": "Prozentuale Abnahme auf Ausgangswert beziehen.",
       "title": "Prozentuale Maßabnahme",
@@ -406,12 +406,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Wie viel Masse entfällt auf A und B?",
       "options": [
+        "2,50 g und 1,00 g",
         "1,00 g und 2,50 g",
         "2,80 g und 0,70 g",
-        "2,50 g und 1,00 g",
         "2,00 g und 1,50 g"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die Gesamtmasse wird entsprechend der Verhältnisanteile verteilt.",
       "merksatz": "Verhältnisanteile addieren und aufteilen.",
       "title": "Mengenverhältnis",
@@ -433,12 +433,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Wie viel elektrische Energie wird rechnerisch benötigt?",
       "options": [
+        "0,60 kWh",
         "1,00 kWh",
         "60,00 kWh",
-        "1,50 kWh",
-        "0,60 kWh"
+        "1,50 kWh"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Elektrische Energie ist Leistung multipliziert mit Dauer in Stunden.",
       "merksatz": "kW × h.",
       "title": "Energieverbrauch",
@@ -460,12 +460,12 @@ window.PRUEFUNGEN["lf09"] = {
     {
       "question": "Wie hoch ist der kalkulierte Arbeits- und Materialaufwand in Euro?",
       "options": [
-        "67,40 €",
         "55,00 €",
+        "78,40 €",
         "62,40 €",
-        "78,40 €"
+        "67,40 €"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Arbeitszeit in Stunden umrechnen und Materialkosten addieren.",
       "merksatz": "Kosten aus Zeit und Material addieren.",
       "title": "Zeit- und Materialkosten",

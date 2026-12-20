@@ -5,12 +5,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Modelloberfläche porös. Wahrscheinliche Ursache?",
       "options": [
-        "Sockelhöhe",
-        "Zahnnummer",
-        "Archivierung",
-        "Lufteinschlüsse beim Anmischen"
+        "Zu geringe Abbindeexpansion",
+        "Lufteinschlüsse beim Anmischen",
+        "Zu lange Entformungszeit",
+        "Zu hohe Oberflächenhärte"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Luft kann Poren verursachen.",
       "merksatz": "Unter Vakuum anmischen und kontrolliert ausgießen.",
       "case": 0,
@@ -20,12 +20,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Gipsoberfläche kreidig und weich. Ursache?",
       "options": [
-        "Wurzellänge",
+        "Zu hohe Verdichtung beim Ausgießen",
+        "Zu lange Gipslagerung nach der Erhärtung",
         "Zu viel Wasser oder Abbindestörung",
-        "Sockelbreite",
-        "Scannerauflösung"
+        "Zu niedrige Wasserdosierung"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Wasserüberschuss und Wechselwirkungen können Festigkeit reduzieren.",
       "merksatz": "Dosierung und Verträglichkeit prüfen.",
       "case": 0,
@@ -35,12 +35,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Alginat nach offener Lagerung verkleinert. Ursache?",
       "options": [
-        "Polymerisation",
-        "Imbibition",
+        "Imbibition durch Wasseraufnahme",
         "Synärese und Verdunstung",
-        "Expansion"
+        "Polymerisation der Kunststoffmatrix",
+        "Hydratation und Kristallwachstum"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Wasserverlust verändert Dimensionen.",
       "merksatz": "Nach Herstellerangaben lagern.",
       "case": 0,
@@ -50,12 +50,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Alginat nach Wasserlagerung aufgequollen. Ursache?",
       "options": [
-        "Korrosion",
-        "Kristallisation",
-        "Sublimation",
-        "Imbibition"
+        "Imbibition durch Wasseraufnahme",
+        "Synärese und Wasserabgabe",
+        "Thermische Kontraktion",
+        "Verdunstung aus der Gelstruktur"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Wasseraufnahme vergrößert das Volumen.",
       "merksatz": "Nicht unkontrolliert in Wasser lagern.",
       "case": 1,
@@ -65,12 +65,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Schneidezahn bricht beim Entformen. Ursache?",
       "options": [
-        "Zahnschema",
-        "Arbeitsplatzdesinfektion",
-        "Scannerauflösung",
-        "Zu früh oder gewaltsam entformt"
+        "Zu früh oder mit zu viel Kraft entformt",
+        "Zu langsames Ausgießen mit gleichmäßiger Vibration",
+        "Zu lange Aushärtung bei Raumtemperatur",
+        "Zu großzügige Freilegung der Sockelunterseite"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Geringe Festigkeit oder Überlastung führt zum Bruch.",
       "merksatz": "Entformzeit beachten.",
       "case": 1,
@@ -80,12 +80,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Positive Erhebungen auf Kauflächen. Ursache?",
       "options": [
-        "Sockelhöhe",
-        "Archivierung",
-        "Gipsmenge",
-        "Luftblasen im Abformmaterial"
+        "Zu geringe Expansion des Modellgipses",
+        "Zu starker Randbeschnitt am Modell",
+        "Luftblasen in der Abformung",
+        "Luftblasen im Gips beim Einfüllen"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Hohlräume werden mit Gips gefüllt.",
       "merksatz": "Abformung auf Defekte prüfen.",
       "case": 1,
@@ -95,12 +95,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Gips steift früh an, alte Reste im Becher. Ursache?",
       "options": [
-        "Zahnanzahl",
-        "Zusätzliche Kristallisationskeime",
-        "Scannerauflösung",
-        "Modellfläche"
+        "Zu geringer Pulveranteil",
+        "Sehr geringe Zahl an Kristallkeimen",
+        "Zu kaltes Anmischwasser",
+        "Kristallisationskeime aus Gipsresten"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Gipsreste können Abbinden beschleunigen.",
       "merksatz": "Geräte reinigen.",
       "case": 2,
@@ -110,10 +110,10 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "A-Silikon stellenweise klebrig. Ursache?",
       "options": [
-        "Gipsfestigkeit",
-        "Elastische Rückstellung",
+        "Zu hohe Abbindeexpansion",
+        "Falsche elastische Rückstellung",
         "Vernetzungshemmung",
-        "Modellhöhe"
+        "Zu starke Adhäsion am Löffel"
       ],
       "correct": 2,
       "explanation": "Verunreinigungen können Vernetzung hemmen.",
@@ -125,12 +125,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Abformmaterial vom Löffel gelöst. Ursache?",
       "options": [
-        "Archivierung",
-        "Zahnfarbe",
-        "Unzureichender Verbund",
-        "Gipsfestigkeit"
+        "Zu geringe Vibration beim Ausgießen",
+        "Übermäßige Expansion des Modells",
+        "Zu hohe Druckfestigkeit des Gipses",
+        "Unzureichende Haftung am Löffel"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Ablösung kann Verformung verursachen.",
       "merksatz": "Geeignetes Löffeladhäsiv verwenden.",
       "case": 2,
@@ -140,10 +140,10 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Unplausible Kontakte nach Montage. Ursache?",
       "options": [
-        "Modellfestigkeit",
-        "Gipsfarbe",
+        "Falsche Mischzeit trotz passender Modelle",
+        "Unzureichend polierter Modellsockel",
         "Fehlerhafte Registrierung oder Zuordnung",
-        "Mischzeit allein"
+        "Zu hohe Oberflächendichte des Gipses"
       ],
       "correct": 2,
       "explanation": "Falsche Zuordnung verfälscht Kontakte.",
@@ -155,12 +155,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Präparationsgrenze fehlt im Scan. Ursache?",
       "options": [
-        "Gipsmenge",
-        "Druckfestigkeit",
         "Unvollständige Oberflächenerfassung",
-        "Abbindeexpansion"
+        "Fehlende Textur bei intakter Geometrie",
+        "Zu hohe Auflösung der fertigen Netzdatei",
+        "Zu große Abbindeexpansion beim Sockeln"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Fehlende Daten gefährden Passung.",
       "merksatz": "Nachscan anfordern.",
       "case": 3,
@@ -170,12 +170,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Modell kippelt auf ebener Fläche. Ursache?",
       "options": [
+        "Fehlerhafte approximalen Kontakte",
         "Unebene Sockelunterseite",
-        "Zahnfarbe",
-        "Zahnanzahl",
-        "Digitale Archivierung"
+        "Unpassende Artikulatorbewegung",
+        "Zu geringe Gipsoberflächenhärte"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Unebene Standfläche erschwert Positionierung.",
       "merksatz": "Sockel plan bearbeiten.",
       "case": 3,
@@ -185,12 +185,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Zwei Modelle mit gleicher Kennzeichnung. Ursache?",
       "options": [
-        "Fehlerhafte Auftragszuordnung",
-        "Festigkeit",
-        "Mischzeit",
-        "Expansion"
+        "Mischfehler bei der Gipsverarbeitung",
+        "Maßfehler beim Abformvorgang",
+        "Beschädigung beim Trimmen der Modelle",
+        "Auftrags- oder Kennzeichnungsfehler"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Uneindeutige Kennzeichnung gefährdet Patientenzuordnung.",
       "merksatz": "Stoppen und Identität klären.",
       "case": 4,
@@ -200,12 +200,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Nicht aufbereitete Abformung im sauberen Bereich. Risiko?",
       "options": [
-        "Zahnnummerierung",
         "Kreuzkontamination",
-        "Modellfestigkeit",
-        "Viskosität"
+        "Fehlerhafte Kieferrelation",
+        "Verminderte Gipsfestigkeit",
+        "Dimensionsänderung durch Expansion"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Keime können verschleppt werden.",
       "merksatz": "Hygieneplan einhalten.",
       "case": 4,
@@ -215,12 +215,12 @@ window.TRAININGS["lf1-fehleranalyse"] = {
     {
       "question": "Maßabweichungen nach Gipsproduktwechsel. Ursache?",
       "options": [
-        "Archivierung",
-        "Patientenkennzeichnung",
-        "Zahnfarbe",
-        "Nicht angepasste Verarbeitungsparameter"
+        "Abweichender Sockel trotz maßhaltiger Arbeitsfläche",
+        "Unangepasste Verarbeitungsparameter",
+        "Gleiche Maßkompensation bei unterschiedlicher Scannerauflösung",
+        "Geänderte Zahnkennzeichnung der Modelldaten"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Gipsprodukte unterscheiden sich in Dosierung und Expansion.",
       "merksatz": "Herstellerangaben prüfen.",
       "case": 4,

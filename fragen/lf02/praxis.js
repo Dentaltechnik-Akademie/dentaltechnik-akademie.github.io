@@ -5,10 +5,10 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Welche Kontrolle führst du vor Beginn der Modellmontage durch?",
       "options": [
+        "Zahnachsen, Kontaktflächen und Modellsymmetrie prüfen",
         "Modellhöhe, Gelenkbahnneigung und Inzisalführung prüfen",
-        "Sockelbreite, Kondylendistanz und Höckerneigung prüfen",
         "Arbeitsauftrag, Modellqualität und Registratsitz prüfen",
-        "Zahnachsen, Kontaktflächen und Modellsymmetrie prüfen"
+        "Sockelbreite, Kondylendistanz und Höckerneigung prüfen"
       ],
       "correct": 2,
       "explanation": "Arbeitsauftrag, Modelle und eindeutige Registratpassung müssen vor der Montage kontrolliert werden.",
@@ -20,8 +20,8 @@ window.TRAININGS["lf2-praxis"] = {
       "question": "Wie positionierst du das Oberkiefermodell bei der mittelwertigen Montage?",
       "options": [
         "Nach den Referenzpunkten der vorgesehenen Montagehilfe",
-        "Nach den höchsten Höckern der vorhandenen Seitenzähne",
         "Nach den parallelen Außenflächen des vorhandenen Modellsockels",
+        "Nach den höchsten Höckern der vorhandenen Seitenzähne",
         "Nach den tiefsten Fissuren der vorhandenen Seitenzähne"
       ],
       "correct": 0,
@@ -33,12 +33,12 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Wodurch wird die räumliche Zuordnung des Unterkiefermodells festgelegt?",
       "options": [
-        "Durch die parallele Ausrichtung der beiden Modellsockel",
         "Durch die symmetrische Verteilung der vorhandenen Zahnkontakte",
+        "Durch den eindeutigen Sitz des Bissregistrats",
         "Durch die gleichmäßige Ausrichtung der beiden Zahnreihen",
-        "Durch den eindeutigen Sitz des Bissregistrats"
+        "Durch die parallele Ausrichtung der beiden Modellsockel"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Das Registrat überträgt die erfasste Kieferrelation und darf nicht unbeabsichtigt verformt werden.",
       "merksatz": "Das Registrat bestimmt die Zuordnung der Kiefermodelle.",
       "case": 0,
@@ -47,12 +47,12 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Welche Werkstoffeigenschaften sind für die Basis des Registrierbehelfs besonders wichtig?",
       "options": [
-        "Hohe Elastizität und geringe Biegesteifigkeit",
         "Hohe Formstabilität und ausreichende Festigkeit",
+        "Hohe Elastizität und geringe Biegesteifigkeit",
         "Hohe Verformbarkeit und geringe Oberflächenhärte",
         "Hohe Wärmeausdehnung und ausreichende Flexibilität"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Verformungen der Basis können die erfasste Kieferrelation verfälschen.",
       "merksatz": "Eine stabile Basis unterstützt eine zuverlässige Registrierung.",
       "case": 1,
@@ -61,12 +61,12 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Der Registrierbehelf kippt auf dem Modell. Welche Maßnahme ist fachgerecht?",
       "options": [
-        "Die Registrierfläche durch zusätzlichen Wachsauftrag erhöhen",
         "Die Basis durch gleichmäßige Erwärmung flexibel machen",
         "Die Auflage durch zusätzlichen Anpressdruck stabilisieren",
-        "Die Basispassung und vorhandene Störstellen kontrollieren"
+        "Die Basispassung und vorhandene Störstellen kontrollieren",
+        "Die Registrierfläche durch zusätzlichen Wachsauftrag erhöhen"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Die Ursache der instabilen Auflage muss vor der Weiterverarbeitung festgestellt und behoben werden.",
       "merksatz": "Ein Registrierbehelf darf nicht kippen oder schaukeln.",
       "case": 1,
@@ -75,12 +75,12 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Welche Eigenschaften kontrollierst du vor der Übergabe des Registrierbehelfs?",
       "options": [
-        "Passgenauigkeit, Randgestaltung und Formstabilität",
         "Modellbreite, Sockelhöhe und Zahnachsenneigung",
         "Gelenkbahnwinkel, Kondylendistanz und Inzisalführung",
-        "Höckerneigung, Fissurentiefe und Kontaktverteilung"
+        "Höckerneigung, Fissurentiefe und Kontaktverteilung",
+        "Passgenauigkeit, Randgestaltung und Formstabilität"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Der Behelf muss sicher sitzen, stabil sein und darf keine scharfen Kanten oder störenden Überstände aufweisen.",
       "merksatz": "Passung, Stabilität und Randgestaltung sichern die Qualität.",
       "case": 1,
@@ -89,10 +89,10 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Welche Gelenkbahnwerte verwendest du für die mittelwertige Simulation?",
       "options": [
-        "Die aus der vorhandenen Höckerneigung abgeleiteten Werte",
+        "Die aus der vorhandenen Frontzahnstellung abgeleiteten Werte",
         "Die aus der vorhandenen Registratdicke abgeleiteten Werte",
         "Die vom Artikulatorhersteller vorgesehenen Standardwerte",
-        "Die aus der vorhandenen Frontzahnstellung abgeleiteten Werte"
+        "Die aus der vorhandenen Höckerneigung abgeleiteten Werte"
       ],
       "correct": 2,
       "explanation": "Die Standardparameter richten sich nach dem Artikulatorsystem; individuelle Werte lassen sich nicht allein aus Zahnformen ableiten.",
@@ -103,10 +103,10 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Welche Funktion besitzt der Inzisalstift während der Modellmontage?",
       "options": [
-        "Sicherung der eingestellten horizontalen Kondylendistanz",
-        "Kontrolle der eingestellten vertikalen Artikulatorposition",
         "Sicherung der eingestellten sagittalen Gelenkbahnneigung",
-        "Kontrolle der eingestellten horizontalen Gelenkbahnführung"
+        "Kontrolle der eingestellten vertikalen Artikulatorposition",
+        "Kontrolle der eingestellten horizontalen Gelenkbahnführung",
+        "Sicherung der eingestellten horizontalen Kondylendistanz"
       ],
       "correct": 1,
       "explanation": "Inzisalstift und Führungsteller dienen als vertikale Referenz. Veränderungen können auf Montageabweichungen hinweisen.",
@@ -117,12 +117,12 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Welche Kontrolle führst du nach der Einstellung des Artikulators durch?",
       "options": [
-        "Sockelhöhen, Modellbreiten und Zahnreihenlängen vergleichen",
-        "Gipsoberflächen, Modellgewichte und Zahnfarben vergleichen",
         "Höckerhöhen, Fissurentiefen und Kronenbreiten überprüfen",
-        "Gelenkführungen, Zentrikverriegelung und Bewegungen prüfen"
+        "Gelenkführungen, Zentrikverriegelung und Bewegungen prüfen",
+        "Sockelhöhen, Modellbreiten und Zahnreihenlängen vergleichen",
+        "Gipsoberflächen, Modellgewichte und Zahnfarben vergleichen"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Die Führungen müssen entsprechend den Gerätevorgaben ohne unbeabsichtigtes Spiel oder Blockierungen funktionieren.",
       "merksatz": "Nur ein funktionsfähiger Artikulator ermöglicht reproduzierbare Bewegungen.",
       "case": 2,
@@ -131,12 +131,12 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Wie führst du die statische Kontaktprüfung durch?",
       "options": [
-        "Modelle bei seitlicher Bewegung zusammenführen und markieren",
         "Modelle bei sagittaler Bewegung zusammenführen und markieren",
-        "Modelle in Schlussposition zusammenführen und markieren",
-        "Modelle in vorgeschobener Position zusammenführen und markieren"
+        "Modelle in vorgeschobener Position zusammenführen und markieren",
+        "Modelle bei seitlicher Bewegung zusammenführen und markieren",
+        "Modelle in Schlussposition zusammenführen und markieren"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Statische Okklusion beschreibt Zahnkontakte ohne Unterkieferbewegung.",
       "merksatz": "Statische Kontakte entstehen in einer ruhenden Kieferposition.",
       "case": 3,
@@ -146,9 +146,9 @@ window.TRAININGS["lf2-praxis"] = {
       "question": "Du simulierst eine Unterkieferbewegung nach rechts. Wie werden die Seiten bezeichnet?",
       "options": [
         "Rechts Laterotrusionsseite, links Mediotrusionsseite",
-        "Rechts Mediotrusionsseite, links Laterotrusionsseite",
         "Rechts Protrusionsseite, links Retrusionsseite",
-        "Rechts Retrusionsseite, links Protrusionsseite"
+        "Rechts Retrusionsseite, links Protrusionsseite",
+        "Rechts Mediotrusionsseite, links Laterotrusionsseite"
       ],
       "correct": 0,
       "explanation": "Rechts ist die Arbeitsseite, links die Nichtarbeitsseite.",
@@ -159,10 +159,10 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Wie unterscheidest du statische und dynamische Kontaktmarkierungen eindeutig?",
       "options": [
-        "Oberkieferkontakte und Unterkieferkontakte unterschiedlich einfärben",
-        "Statische Kontakte und Bewegungskontakte unterschiedlich einfärben",
         "Frontzahnkontakte und Seitenzahnkontakte unterschiedlich einfärben",
-        "Rechtsseitige Kontakte und linksseitige Kontakte unterschiedlich einfärben"
+        "Statische Kontakte und Bewegungskontakte unterschiedlich einfärben",
+        "Rechtsseitige Kontakte und linksseitige Kontakte unterschiedlich einfärben",
+        "Oberkieferkontakte und Unterkieferkontakte unterschiedlich einfärben"
       ],
       "correct": 1,
       "explanation": "Unterschiedliche Farben ermöglichen die getrennte Beurteilung. Die Farbzuordnung sollte dokumentiert werden.",
@@ -187,12 +187,12 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Nach automatischer Zuordnung durchdringen sich Zahnflächen deutlich. Was prüfst du zuerst?",
       "options": [
-        "Die virtuelle Gelenkbahnneigung und Kondylendistanz verändern",
-        "Die betroffenen Zahnoberflächen und Höckerspitzen reduzieren",
         "Die digitale Bissregistrierung und Modellausrichtung überprüfen",
-        "Die virtuelle Inzisalführung und Öffnungsposition verändern"
+        "Die virtuelle Gelenkbahnneigung und Kondylendistanz verändern",
+        "Die virtuelle Inzisalführung und Öffnungsposition verändern",
+        "Die betroffenen Zahnoberflächen und Höckerspitzen reduzieren"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Unplausible Durchdringungen können auf eine fehlerhafte Zuordnung hinweisen. Vor Änderungen der Zahnoberflächen ist die Registrierung zu prüfen.",
       "merksatz": "Erst die digitale Kieferrelation prüfen, dann die Kontakte beurteilen.",
       "case": 4,
@@ -201,12 +201,12 @@ window.TRAININGS["lf2-praxis"] = {
     {
       "question": "Welche Informationen dokumentierst du nach erfolgreicher virtueller Artikulation?",
       "options": [
-        "Kieferzuordnung, Bewegungsparameter und Kontrollergebnisse",
-        "Modellvolumen, Darstellungsfarben und digitale Oberflächentexturen",
+        "Kronenbreiten, Zahnfarben und digitale Darstellungsmaßstäbe",
         "Zahnreihenlängen, Dateigrößen und virtuelle Sockelabmessungen",
-        "Kronenbreiten, Zahnfarben und digitale Darstellungsmaßstäbe"
+        "Kieferzuordnung, Bewegungsparameter und Kontrollergebnisse",
+        "Modellvolumen, Darstellungsfarben und digitale Oberflächentexturen"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Kieferrelation, Einstellungen und Kontrollergebnisse müssen nachvollziehbar sein. Mittelwertige Parameter sind als solche zu kennzeichnen.",
       "merksatz": "Eine nachvollziehbare Dokumentation sichert die Prozessqualität.",
       "case": 4,

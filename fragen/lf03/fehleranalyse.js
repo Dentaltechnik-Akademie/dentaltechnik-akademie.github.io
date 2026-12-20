@@ -158,12 +158,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Welche Ursache erklärt die erhöhte Einsetz- und Entnahmekraft?",
       "options": [
-        "Ungeeignete Nutzung anatomischer Unterschnitte",
         "Zu geringe Neigung der Führungsflächen",
+        "Zu geringe Ausdehnung der Kauflächen",
         "Ungeeignete Verteilung statischer Kontakte",
-        "Zu geringe Ausdehnung der Kauflächen"
+        "Ungeeignete Nutzung anatomischer Unterschnitte"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Ausgeprägte Unterschnitte können bei starren Schienen mechanische Blockierungen erzeugen.",
       "merksatz": "Übermäßige Retention kann ein Passungsfehler sein.",
       "case": 0,
@@ -173,12 +173,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Welche Korrektur ist fachgerecht?",
       "options": [
-        "Schienenränder ohne Innenprüfung kürzen",
+        "Störstellen bei erhaltener Mindeststärke und Retention korrigieren",
         "Gesamte Innenfläche gleichmäßig erweitern",
         "Funktionelle Kauflächen reduzieren",
-        "Störende Innenbereiche gezielt korrigieren, wenn Stärke und Retention erhalten bleiben"
+        "Schienenränder ohne Innenprüfung kürzen"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Lokale Korrekturen können helfen; bei nicht sicher korrigierbarer Geometrie ist eine Neuanfertigung nötig.",
       "merksatz": "Passungsfehler ursachenbezogen korrigieren.",
       "case": 0,
@@ -188,12 +188,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Welche Maßnahme verhindert Wiederholungsfehler?",
       "options": [
-        "Individuelle Einschubrichtungs- und Unterschnittanalyse",
-        "Standardisierte Erhöhung der Schienenstärke",
+        "Standardisierte Kürzung aller Ränder",
         "Standardisierte Erweiterung aller Innenflächen",
-        "Standardisierte Kürzung aller Ränder"
+        "Einschubweg und Unterschnitte analysieren",
+        "Standardisierte Erhöhung der Schienenstärke"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Anatomische Unterschiede erfordern individuelle Parameter.",
       "merksatz": "Individuelle Anatomie individuell berücksichtigen.",
       "case": 0,
@@ -203,12 +203,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Welche Kombination begünstigt den Riss?",
       "options": [
-        "Hohe Materialstärke und gleichmäßige Spannungsverteilung",
-        "Geringe Materialstärke und ausgeprägte Kerbwirkung",
+        "Geringe Materialstärke und großflächige Abstützung",
         "Hohe Materialstärke und gerundete Übergänge",
-        "Geringe Materialstärke und großflächige Abstützung"
+        "Geringe Materialstärke und ausgeprägte Kerbwirkung",
+        "Hohe Materialstärke und gleichmäßige Spannungsverteilung"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Ein dünner Querschnitt und Kerben begünstigen Spannungsspitzen und Ermüdung.",
       "merksatz": "Kerbwirkung und Mindeststärke beachten.",
       "case": 1,
@@ -218,12 +218,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Welche Schadensbehebung ist sinnvoll?",
       "options": [
-        "Neuanfertigung mit ausreichender Stärke und gerundeten Übergängen",
-        "Rand kürzen und übrige Konstruktion beibehalten",
         "Riss oberflächlich glätten und polieren",
+        "erneute Fertigung mit Stärke und Rundungen",
+        "Rand kürzen und übrige Konstruktion beibehalten",
         "Riss verschließen und Geometrie beibehalten"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Eine oberflächliche Reparatur beseitigt die konstruktive Schwächung nicht zuverlässig.",
       "merksatz": "Schadensursache mit beseitigen.",
       "case": 1,
@@ -233,12 +233,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Welche Kontrolle hätte das Risiko vermindert?",
       "options": [
-        "Kontrolle des gesamten Schienengewichts",
         "Kontrolle der mittleren Stärke vor Endbearbeitung",
         "Lokale Wandstärkenkontrolle nach Endbearbeitung",
-        "Kontrolle der ursprünglichen Rohlingstärke"
+        "Kontrolle der ursprünglichen Rohlingstärke",
+        "Kontrolle des gesamten Schienengewichts"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Mittlere Stärken schließen lokale Schwachstellen nicht aus.",
       "merksatz": "Endstärke lokal prüfen.",
       "case": 1,
@@ -248,12 +248,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Was erklärt die statischen Abweichungen unmittelbar?",
       "options": [
-        "Vollständige Einzelkieferpassung",
-        "Fehlerhafte Modellzuordnung durch verformtes Registrat",
+        "Registratverformung",
         "Vollständige Abdeckung der Zahnreihe",
-        "Seitenverkehrte Gelenkbahnneigungen"
+        "Seitenverkehrte Gelenkbahnneigungen",
+        "Vollständige Einzelkieferpassung"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Ein verformtes Registrat verfälscht die räumliche Zuordnung.",
       "merksatz": "Einzelkieferpassung garantiert keine Okklusion.",
       "case": 2,
@@ -263,12 +263,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Welche Folge haben vertauschte Gelenkbahnwerte?",
       "options": [
-        "Fehlerhafte Wiedergabe anatomischer Zahnbreiten",
-        "Fehlerhafte Simulation der Polymerisationsschrumpfung",
+        "Fehlerhafte Simulation individueller Bewegungsbahnen",
         "Fehlerhafte Wiedergabe der Innenflächen",
-        "Fehlerhafte Simulation individueller Bewegungsbahnen"
+        "Fehlerhafte Wiedergabe anatomischer Zahnbreiten",
+        "Fehlerhafte Simulation der Polymerisationsschrumpfung"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Vertauschte Werte verändern die simulierten Bewegungsabläufe.",
       "merksatz": "Parameter seitenrichtig übertragen.",
       "case": 2,
@@ -278,12 +278,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Welche Reihenfolge ist sinnvoll?",
       "options": [
-        "Werte einstellen, Führung korrigieren, montieren",
-        "Dynamik korrigieren, montieren, Statik prüfen",
         "Statik korrigieren, Werte einstellen, Registrat prüfen",
-        "Relation sichern, montieren, Artikulator einstellen, Kontakte prüfen"
+        "Relation, Montage, Einstellung, Kontaktprüfung",
+        "Werte einstellen, Führung korrigieren, montieren",
+        "Dynamik korrigieren, montieren, Statik prüfen"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Erst eine korrekte Arbeitsgrundlage ermöglicht eine sichere Werkstückkorrektur.",
       "merksatz": "Erst Grundlage, dann Werkstück.",
       "case": 2,
@@ -294,11 +294,11 @@ window.TRAININGS["lf3-fehleranalyse"] = {
       "question": "Welches Versagen wird durch die glatte Trennfläche gestützt?",
       "options": [
         "Kohäsives Versagen im Tiefziehmaterial",
+        "Kohäsives Versagen im Aufbaukunststoff",
         "Mechanisches Versagen durch Modellmontage",
-        "Adhäsives Versagen an der Grenzfläche",
-        "Kohäsives Versagen im Aufbaukunststoff"
+        "Adhäsives Versagen an der Grenzfläche"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Adhäsives Versagen liegt an der Grenzfläche, kohäsives im Material.",
       "merksatz": "Adhäsion und Kohäsion unterscheiden.",
       "case": 3,
@@ -308,12 +308,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Welche Folge kann der erhöhte Flüssigkeitsanteil haben?",
       "options": [
-        "Veränderte Polymerisation und erhöhter Restmonomergehalt",
         "Zuverlässig höhere Vernetzungsdichte",
-        "Veränderte Artikulatorparameter",
-        "Zuverlässig geringere Schrumpfung"
+        "Zuverlässig geringere Schrumpfung",
+        "Polymerisationsfehler und Restmonomer",
+        "Veränderte Artikulatorparameter"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Abweichende Mischungsverhältnisse können Materialeigenschaften beeinträchtigen.",
       "merksatz": "Mischungsverhältnis einhalten.",
       "case": 3,
@@ -325,7 +325,7 @@ window.TRAININGS["lf3-fehleranalyse"] = {
       "options": [
         "Verlängerte Nachhärtung ohne Vorbehandlung",
         "Randverstärkung bei unverändertem Aufbau",
-        "Systemkonforme Neuanfertigung mit Vorbehandlung und korrekter Dosierung",
+        "Systemgerechte erneute Fertigung",
         "Erneute Befestigung bei unveränderter Dosierung"
       ],
       "correct": 2,
@@ -338,12 +338,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Welche gemeinsame Ursache ist vorrangig zu untersuchen?",
       "options": [
-        "Individuelle Zahnstellungsabweichung je Patient",
         "Systematische Maßabweichung durch ungeeignete Druckparameter",
-        "Individuelle Einschubrichtungsabweichung je Konstruktion",
-        "Individuelle Kieferrelationsabweichung je Patient"
+        "Individuelle Zahnstellungsabweichung je Patient",
+        "Individuelle Kieferrelationsabweichung je Patient",
+        "Individuelle Einschubrichtungsabweichung je Konstruktion"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Wiederkehrende Fehler derselben Charge sprechen für eine gemeinsame Prozessursache.",
       "merksatz": "Systematische Fehler systematisch untersuchen.",
       "case": 4,
@@ -354,9 +354,9 @@ window.TRAININGS["lf3-fehleranalyse"] = {
       "question": "Wie ist mit der Charge umzugehen?",
       "options": [
         "Außenflächen verstärken und nach Sichtprüfung freigeben",
-        "Gesperrt halten, Prozessabweichung klären und systemkonform neu fertigen",
-        "Nachbelichtung verlängern und nach Oberflächenprüfung freigeben",
-        "Innenflächen ausschleifen und nach Passungsprüfung freigeben"
+        "Sperren, Ursache abklären, eine Neufertigung vornehmen",
+        "Innenflächen ausschleifen und nach Passungsprüfung freigeben",
+        "Nachbelichtung verlängern und nach Oberflächenprüfung freigeben"
       ],
       "correct": 1,
       "explanation": "Ein ungeeignetes Profil kann auch weitere Werkstoffeigenschaften beeinträchtigen.",
@@ -368,12 +368,12 @@ window.TRAININGS["lf3-fehleranalyse"] = {
     {
       "question": "Welche Maßnahme verhindert Fehler nach Updates?",
       "options": [
-        "Nachbelichtungszeiten nach jedem Update verlängern",
         "Wandstärken nach jedem Update erhöhen",
-        "Freigegebene Profile prüfen und Prozess vor Produktion verifizieren",
-        "Innenabstände nach jedem Update vergrößern"
+        "Nachbelichtungszeiten nach jedem Update verlängern",
+        "Innenabstände nach jedem Update vergrößern",
+        "Profilfreigabe und Prozessprüfung"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Updates können Profile und Parameter verändern. Änderungen müssen dokumentiert geprüft werden.",
       "merksatz": "Prozessänderungen verifizieren.",
       "case": 4,

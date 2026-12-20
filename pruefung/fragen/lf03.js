@@ -5,12 +5,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Schienenart und Führungskonzept fehlen im Auftrag. Was ist vor Konstruktion erforderlich?",
       "options": [
-        "Schiene nach natürlicher Okklusion konstruieren",
-        "Schienenart anhand der Schlifffacetten festlegen",
         "Fehlende therapeutische und konstruktive Vorgaben klären",
-        "Stabilisierungsschiene mit mittelwertiger Führung konstruieren"
+        "Schienenart anhand der Schlifffacetten festlegen",
+        "Stabilisierungsschiene mit mittelwertiger Führung konstruieren",
+        "Schiene nach natürlicher Okklusion konstruieren"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die therapeutischen Vorgaben sind mit der Praxis abzustimmen.",
       "merksatz": "Vollständiger Auftrag zuerst.",
       "category": "Fachwissen und Anwendung"
@@ -18,9 +18,9 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Welche Muskelgruppe unterstützt hauptsächlich die Elevation?",
       "options": [
-        "Digastricus, Masseter und Geniohyoideus",
         "Mylohyoideus, Temporalis und Geniohyoideus",
-        "Masseter, Temporalis und Pterygoideus medialis",
+        "Digastricus, Masseter und Geniohyoideus",
+        "Masseter, Temporalis, Pterygoideus medialis",
         "Digastricus, Mylohyoideus und Geniohyoideus"
       ],
       "correct": 2,
@@ -31,9 +31,9 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Welche Aufgabe erfüllt das Kieferrelationsregistrat bei Gesichtsbogenmontage?",
       "options": [
-        "Bestimmung der Oberkieferorientierung zur Achse",
-        "Bestimmung der sagittalen Kondylenbahnneigung",
         "Bestimmung der transversalen Kondylenbewegung",
+        "Bestimmung der sagittalen Kondylenbahnneigung",
+        "Bestimmung der Oberkieferorientierung zur Achse",
         "Zuordnung des Unterkiefermodells zum Oberkiefermodell"
       ],
       "correct": 3,
@@ -44,12 +44,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Wie viel Flüssigkeit wird benötigt?",
       "options": [
-        "14,5 ml",
-        "10,5 ml",
+        "15,0 ml",
         "12,5 ml",
-        "15,0 ml"
+        "10,5 ml",
+        "14,5 ml"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "30 × 5 ÷ 12 = 12,5 ml.",
       "merksatz": "Proportional dosieren.",
       "category": "Fachrechnen",
@@ -75,9 +75,9 @@ window.PRUEFUNGEN["lf03"] = {
       "question": "Welche Funktion erfüllen sensorische Rückmeldungen des Kauapparats?",
       "options": [
         "Steuerung und Anpassung der Muskelaktivität unterstützen",
-        "Individuelle Kondylendistanz unmittelbar bestimmen",
+        "Anatomische Form der Gelenkflächen unmittelbar bestimmen",
         "Mechanische Stabilität der Zahnhartsubstanz erzeugen",
-        "Anatomische Form der Gelenkflächen unmittelbar bestimmen"
+        "Individuelle Kondylendistanz unmittelbar bestimmen"
       ],
       "correct": 0,
       "explanation": "Sensorik unterstützt die Regulation von Bewegungen und Kräften.",
@@ -88,11 +88,11 @@ window.PRUEFUNGEN["lf03"] = {
       "question": "Eine Schiene hebt bei geringer Zugbelastung ab. Was ist vorrangig zu prüfen?",
       "options": [
         "Neigung protrusiver Führungsflächen",
-        "Innenpassung und Retentionsbereiche",
         "Verteilung statischer Kontakte",
+        "Innenpassung und Retention",
         "Okklusale Materialstärke"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Halt hängt von Innengeometrie und Unterschnitten ab.",
       "merksatz": "Retention gezielt prüfen.",
       "category": "Fachwissen und Anwendung"
@@ -100,12 +100,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Welches Kontaktbild entspricht rechtslateraler Eckzahnführung mit Seitenzahndisklusion?",
       "options": [
-        "Linker Eckzahnkontakt und rechtsseitige Seitenzahndisklusion",
-        "Rechter Eckzahnkontakt und beidseitige Seitenzahndisklusion",
         "Rechtsseitige Seitenzahnführung und linksseitige Disklusion",
-        "Beidseitige Seitenzahnführung und Frontzahndisklusion"
+        "Beidseitige Seitenzahnführung und Frontzahndisklusion",
+        "Rechter Eckzahnkontakt und beidseitige Seitenzahndisklusion",
+        "Linker Eckzahnkontakt und rechtsseitige Seitenzahndisklusion"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Die rechte Eckzahnregion führt entsprechend der Vorgabe.",
       "merksatz": "Führung nach Verordnung.",
       "category": "Fachwissen und Anwendung"
@@ -113,12 +113,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Was beschreibt Bruchdehnung?",
       "options": [
-        "Relative Volumenänderung bei Aushärtung",
-        "Relative Längenänderung bis zum Bruch",
         "Widerstand gegen oberflächlichen Abrieb",
-        "Widerstand gegen elastische Verformung"
+        "Relative Volumenänderung bei Aushärtung",
+        "Widerstand gegen elastische Verformung",
+        "Bruchdehnung"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Bruchdehnung ist die relative Dehnung bis zum Bruch.",
       "merksatz": "Kennwerte unterscheiden.",
       "category": "Fachwissen und Anwendung"
@@ -126,12 +126,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Wie groß ist die prozentuale Materialverdünnung?",
       "options": [
-        "24,0 %",
-        "26,0 %",
+        "28,0 %",
         "35,1 %",
-        "28,0 %"
+        "24,0 %",
+        "26,0 %"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "(2,50 − 1,85) ÷ 2,50 × 100 = 26,0 %.",
       "merksatz": "Verlust auf Ausgangswert beziehen.",
       "category": "Fachrechnen",
@@ -152,12 +152,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Die CAM-Vorschau zeigt starken lokalen Abtrag durch Werkzeugkompensation. Was ist erforderlich?",
       "options": [
+        "Geometrie kontrollieren, CAD/CAM anpassen",
         "Strategie beibehalten und erst nach Politur prüfen",
         "Innenfläche glätten und Kompensation übernehmen",
-        "Resultierende Geometrie prüfen und Konstruktion oder Strategie anpassen",
         "Fräsgeschwindigkeit erhöhen und Stärke übernehmen"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die gefertigte Geometrie muss die Anforderungen erfüllen.",
       "merksatz": "CAD und CAM gemeinsam prüfen.",
       "category": "Fachwissen und Anwendung"
@@ -165,10 +165,10 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Was lässt sich aus Schlifffacetten allein schließen?",
       "options": [
-        "Mechanische Beanspruchung ist erkennbar, Ursache bleibt abzuklären",
-        "Aktuelle maximale Muskelkraft ist bestimmbar",
+        "Belastung erkennbar, Ursache offen",
         "Aktuelle nächtliche Bruxismusdauer ist bestimmbar",
-        "Therapeutische Schienenhöhe ist bestimmbar"
+        "Therapeutische Schienenhöhe ist bestimmbar",
+        "Aktuelle maximale Muskelkraft ist bestimmbar"
       ],
       "correct": 0,
       "explanation": "Verschleißbefunde erlauben keine sichere Aussage zur aktuellen Aktivität.",
@@ -178,12 +178,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Wie bewegt sich der mediotrusive Kondylus typischerweise?",
       "options": [
-        "Nach hinten, oben und lateral",
-        "Nach hinten, unten und medial",
         "Nach vorne, unten und medial",
-        "Nach vorne, oben und lateral"
+        "Nach vorne, oben und lateral",
+        "Nach hinten, oben und lateral",
+        "Nach hinten, unten und medial"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die typische Bewegung besitzt eine anteriore, inferiore und mediale Komponente.",
       "merksatz": "Mediotrusion zur Medianebene.",
       "category": "Fachwissen und Anwendung"
@@ -191,12 +191,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Ein nicht freigegebenes Reinigungsmittel wurde verwendet. Die Schiene sieht einwandfrei aus. Was folgt?",
       "options": [
+        "Sperren und Prozess kontrollieren",
         "Nach Modellpassung freigeben",
         "Nach verlängerter Nachbelichtung freigeben",
-        "Nach zusätzlicher Politur freigeben",
-        "Schiene sperren und Prozessabweichung klären"
+        "Nach zusätzlicher Politur freigeben"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Optik allein belegt keine Material- oder Prozessqualität.",
       "merksatz": "Abweichungen vor Freigabe klären.",
       "category": "Fachwissen und Anwendung"
@@ -204,12 +204,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Wie groß ist die vertikale Öffnungsstrecke am Seitenzahnreferenzpunkt?",
       "options": [
-        "4,0 mm",
-        "3,2 mm",
         "3,6 mm",
-        "7,2 mm"
+        "7,2 mm",
+        "4,0 mm",
+        "3,2 mm"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "4,8 × 64 ÷ 96 = 3,2 mm.",
       "merksatz": "Achsnahe Punkte bewegen sich weniger.",
       "category": "Fachrechnen",
@@ -234,9 +234,9 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Eine dünne Prüffolie lässt sich ohne Widerstand herausziehen. Was ist nachweisbar?",
       "options": [
-        "Besonders lange Kontaktdauer",
-        "Kein ausreichend klemmender Kontakt unter diesen Prüfbedingungen",
         "Fehlerhafte sagittale Gelenkbahnneigung",
+        "Kein Klemmkontakt unter Prüfbedingungen",
+        "Besonders lange Kontaktdauer",
         "Besonders hohe Kontaktkraft"
       ],
       "correct": 1,
@@ -260,12 +260,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Eine gefräste Schiene passt nicht auf ein nachträglich rekonstruiertes Modell. Was zuerst prüfen?",
       "options": [
+        "Außenflächen anhand des veränderten Modells korrigieren",
         "Rekonstruierte Modelloberfläche mit Referenzdaten vergleichen",
         "Schieneninnenfläche an der rekonstruierten Stelle ausschleifen",
-        "Außenflächen anhand des veränderten Modells korrigieren",
         "Einschubrichtung anhand des veränderten Modells festlegen"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Die Maßhaltigkeit der Referenz ist zuerst zu klären.",
       "merksatz": "Referenz vor Korrektur prüfen.",
       "category": "Fachwissen und Anwendung"
@@ -273,10 +273,10 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Was unterscheidet eine Repositionsschiene grundsätzlich von einer Stabilisierungsschiene?",
       "options": [
-        "Grundsätzliche Begrenzung auf Frontzähne",
         "Grundsätzliche Verwendung weicherer Kunststoffe",
-        "Gezielte Führung in eine therapeutisch vorgegebene Unterkieferposition",
-        "Grundsätzliche Herstellung ohne Artikulator"
+        "Grundsätzliche Herstellung ohne Artikulator",
+        "Therapeutische Unterkieferführung",
+        "Grundsätzliche Begrenzung auf Frontzähne"
       ],
       "correct": 2,
       "explanation": "Die therapeutische Position wird klinisch vorgegeben.",
@@ -287,11 +287,11 @@ window.PRUEFUNGEN["lf03"] = {
       "question": "Wie groß ist die lineare Schrumpfung?",
       "options": [
         "1,20 %",
-        "0,48 %",
         "0,60 %",
-        "0,80 %"
+        "0,80 %",
+        "0,48 %"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "(80,00 − 79,52) ÷ 80 × 100 = 0,60 %.",
       "merksatz": "Schrumpfung relativ berechnen.",
       "category": "Fachrechnen",
@@ -312,12 +312,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Welche Folge kann Politur mit hohem Druck und schlechter Wärmeabfuhr haben?",
       "options": [
-        "Vollständige Beseitigung innerer Spannungen",
-        "Lokale thermische Schädigung oder Formveränderung",
         "Gleichmäßige Erhöhung der Vernetzungsdichte",
-        "Gleichmäßige Verbesserung der Dauerfestigkeit"
+        "Vollständige Beseitigung innerer Spannungen",
+        "Gleichmäßige Verbesserung der Dauerfestigkeit",
+        "Lokale thermische Schädigung oder Formveränderung"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Übermäßige Wärme kann Kunststoff schädigen.",
       "merksatz": "Wärmeentwicklung kontrollieren.",
       "category": "Fachwissen und Anwendung"
@@ -325,12 +325,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Verordnete Schienenhöhe und Mindeststärke sind nicht gleichzeitig erreichbar. Was tun?",
       "options": [
-        "Höhe eigenständig erhöhen",
-        "Werkstoffwahl und Konstruktion prüfen und Vorgaben abstimmen",
+        "Konstruktion beibehalten und Stärke durch Politur verbessern",
         "Materialstärke reduzieren und Höhe beibehalten",
-        "Konstruktion beibehalten und Stärke durch Politur verbessern"
+        "Höhe eigenständig erhöhen",
+        "Werkstoff und Entwurf abklären"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Klinische und werkstoffbezogene Anforderungen müssen gemeinsam erfüllt werden.",
       "merksatz": "Vorgaben abstimmen.",
       "category": "Fachwissen und Anwendung"
@@ -339,11 +339,11 @@ window.PRUEFUNGEN["lf03"] = {
       "question": "Warum Stützstrukturen nicht in passungskritischen Bereichen platzieren?",
       "options": [
         "Position verändert individuelle Kieferrelation",
+        "Entfernung kann lokale Maß- und Oberflächenabweichungen verursachen",
         "Position verändert chemische Materialzusammensetzung",
-        "Entfernung verlängert grundsätzlich Polymerisationsdauer",
-        "Entfernung kann lokale Maß- und Oberflächenabweichungen verursachen"
+        "Entfernung verlängert grundsätzlich Polymerisationsdauer"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Stützstrukturentfernung kann Materialüberschüsse oder Vertiefungen hinterlassen.",
       "merksatz": "Stützstrukturen funktionell planen.",
       "category": "Fachwissen und Anwendung"
@@ -351,12 +351,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Welche Ursache kommt bei bleibender Formänderung nach anhaltender Belastung infrage?",
       "options": [
+        "Zeitabhängiges Kriechen",
         "Vollständige Spannungsfreiheit",
-        "Reversible thermische Ausdehnung",
         "Rein elastische Verformung mit Rückstellung",
-        "Zeitabhängiges Kriechen"
+        "Reversible thermische Ausdehnung"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Kunststoffe können sich zeitabhängig verformen.",
       "merksatz": "Zeitabhängige Eigenschaften beachten.",
       "category": "Fachwissen und Anwendung"
@@ -364,12 +364,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Wie hoch sind die gesamten kalkulierten Netto-Harzkosten?",
       "options": [
-        "5,88 €",
         "5,04 €",
-        "6,30 €",
-        "6,72 €"
+        "5,88 €",
+        "6,72 €",
+        "6,30 €"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "(9,5 + 2,5 + 2,0) × 420 ÷ 1000 = 5,88 €.",
       "merksatz": "Gesamtverbrauch kalkulieren.",
       "category": "Fachrechnen",
@@ -402,12 +402,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Warum begründet eine asymmetrische Gelenkbahnneigung allein keine CMD-Diagnose?",
       "options": [
-        "Einzelwerte begründen keine klinische Diagnose",
         "Asymmetrien entstehen ausschließlich durch Modellfehler",
+        "Asymmetrien besitzen grundsätzlich keine funktionelle Bedeutung",
         "Einzelwerte müssen durch Mittelwertbildung korrigiert werden",
-        "Asymmetrien besitzen grundsätzlich keine funktionelle Bedeutung"
+        "Einzelwerte begründen keine klinische Diagnose"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Individuelle Asymmetrien können auch ohne Beschwerden auftreten.",
       "merksatz": "Abweichung ist nicht automatisch Krankheit.",
       "category": "Fachwissen und Anwendung"
@@ -415,12 +415,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Der Bruch verläuft im Aufbaukunststoff, Reste haften an der Tiefziehbasis. Welches Versagen liegt vor?",
       "options": [
-        "Kohäsives Versagen im Aufbaukunststoff",
+        "Adhäsives Versagen zwischen Modell und Basis",
         "Adhäsives Versagen zwischen Werkstoffen",
-        "Kohäsives Versagen im Tiefziehmaterial",
-        "Adhäsives Versagen zwischen Modell und Basis"
+        "Kohäsives Versagen im Aufbaukunststoff",
+        "Kohäsives Versagen im Tiefziehmaterial"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Der Bruch liegt innerhalb des Aufbauwerkstoffs.",
       "merksatz": "Bruchlage analysieren.",
       "category": "Fachwissen und Anwendung"
@@ -429,11 +429,11 @@ window.PRUEFUNGEN["lf03"] = {
       "question": "Eine zurückgesandte Schiene soll bearbeitet werden. Was ist vorher erforderlich?",
       "options": [
         "Mit beliebigem alkoholischem Reiniger behandeln",
-        "Unter Wasser abspülen und sofort bearbeiten",
+        "Hygienestatus klären und materialverträglich aufbereiten",
         "Mit Poliermittel oberflächlich reinigen",
-        "Hygienestatus klären und materialverträglich aufbereiten"
+        "Unter Wasser abspülen und sofort bearbeiten"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Zurückgesandte Werkstücke können kontaminiert sein; Hygieneplan beachten.",
       "merksatz": "Hygiene vor Bearbeitung.",
       "category": "Fachwissen und Anwendung"
@@ -441,12 +441,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Wie viel Material darf rechnerisch beim Einschleifen maximal abgetragen werden?",
       "options": [
-        "0,60 mm",
         "0,70 mm",
         "0,75 mm",
+        "0,60 mm",
         "0,85 mm"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "2,65 − 1,80 − 0,15 − 0,10 = 0,60 mm.",
       "merksatz": "Nachbearbeitung und Reserve einplanen.",
       "category": "Fachrechnen",
@@ -475,12 +475,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Welche Angaben unterstützen die Rückverfolgbarkeit besonders?",
       "options": [
-        "Modellhöhe, Dateiname, Materialpreis und Stützanzahl",
-        "Modellgewicht, Bildschirmauflösung, Arbeitsplatz und Verpackungsfarbe",
         "Schienenfarbe, Polierdauer, Dateigröße und Zahnzahl",
-        "Materialcharge, Druckprofil, Prozessparameter und Auftragszuordnung"
+        "Materialcharge, Druckprofil, Prozessparameter und Auftragszuordnung",
+        "Modellgewicht, Bildschirmauflösung, Arbeitsplatz und Verpackungsfarbe",
+        "Modellhöhe, Dateiname, Materialpreis und Stützanzahl"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Dokumentierte Prozessdaten ermöglichen gezielte Fehleruntersuchung.",
       "merksatz": "Werkstück und Prozess zuordnen.",
       "category": "Fachwissen und Anwendung"
@@ -488,12 +488,12 @@ window.PRUEFUNGEN["lf03"] = {
     {
       "question": "Eine Schiene erfüllt Passung und Stärke, zeigt aber einen nicht vorgesehenen Bewegungskontakt. Was tun?",
       "options": [
-        "Wegen ausreichender Stärke zur klinischen Korrektur freigeben",
-        "Wegen vollständiger Passung mit Fehlerhinweis freigeben",
         "Wegen erfüllter Werkstoffanforderungen freigeben",
-        "Kontakt prüfen, gegebenenfalls korrigieren und Funktion erneut kontrollieren"
+        "Wegen ausreichender Stärke zur klinischen Korrektur freigeben",
+        "Kontakt korrigieren und nachprüfen",
+        "Wegen vollständiger Passung mit Fehlerhinweis freigeben"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Auch funktionelle Anforderungen müssen erfüllt sein.",
       "merksatz": "Alle relevanten Qualitätskriterien erfüllen.",
       "category": "Fachwissen und Anwendung"

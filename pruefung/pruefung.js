@@ -1,7 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id), shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const key=new URLSearchParams(location.search).get('lf')||'lf08', data=window.PRUEFUNGEN[key];let questions=[],answers=[],marked=new Set(),current=0,deadline=0,startedAt=0,timer,active=false;
-const examField=Number(key.slice(2)), validField=[1,2,3,4,5,6,7,8,9,10,11,12].includes(examField);
+const examField=Number(key.slice(2)), validField=[1,2,3,4,5,6,7,8,9,10,11,12,13].includes(examField);
 for(const id of ['exam-back-top','exam-back']){
  const link=$(id);
  link.href=validField?'../index.html#lf'+examField:'../index.html';
@@ -11,6 +11,10 @@ for(const id of ['exam-back-top','exam-back']){
 const el=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e};
 // Kompakte, lernfeldbezogene Orientierung vor dem Start (keine Lösungshinweise).
 const examTopics={
+ lf13:{
+  intro:'Du überprüfst dein Wissen zur Herstellung therapeutischer Geräte – von Dentition und Dysgnathien über kieferorthopädische Konstruktionen bis zu Defektverschlüssen, Instandsetzung und Qualitätssicherung.',
+  topics:['Dentition, Eugnathie, Dysgnathie und therapeutische Zahnbewegungen','KFO-Geräte, Halte-, Stütz- und Bewegungselemente','Intra- und extraorale Defekte, Werkstoffe, Reparatur und Qualitätskontrolle','Fachrechnen: Platzbilanz, Messabweichungen, Mechanik, Material und Kosten']
+ },
  lf01:{
   intro:'Du zeigst, wie du analoge und digitale Arbeitsunterlagen für die zahntechnische Fertigung zuverlässig erstellst und kontrollierst.',
   topics:['Zahnanatomie und Zahnschema','Abformwerkstoffe, Gips und Modellherstellung','Digitale Daten, Hygiene, Arbeitsschutz und Qualität','Fachrechnen: Materialbedarf, Maßänderungen und Kosten']

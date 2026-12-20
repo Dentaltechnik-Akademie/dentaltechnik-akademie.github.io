@@ -17,96 +17,96 @@ window.TRAININGS["lf8-vertiefung"] = {
     {
       "question": "Für eine monolithische Molarenkrone bei hoher Kaubelastung stehen 3Y-TZP und 5Y-Zirkonoxid zur Verfügung. Welcher werkstoffkundliche Aspekt spricht für die Verwendung von 3Y-TZP?",
       "options": [
-        "Die ausgeprägtere Umwandlungsverstärkung bei Rissbildung",
-        "Der höhere Anteil der kubischen Kristallphase",
         "Die geringere Lichtstreuung an den Korngrenzen",
-        "Die höhere Transluzenz bei gleicher Materialstärke"
+        "Die höhere Transluzenz bei gleicher Materialstärke",
+        "Der höhere Anteil der kubischen Kristallphase",
+        "Die ausgeprägtere Umwandlungsverstärkung bei Rissbildung"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "3Y-TZP besitzt einen hohen Anteil metastabiler tetragonaler Kristalle. An einer Rissspitze können diese in die monokline Phase umwandeln. Die Volumenzunahme erzeugt lokale Druckspannungen, welche die Rissausbreitung erschweren. Bei 5Y-Zirkonoxid ist dieser Effekt weniger ausgeprägt. Herstellerfreigaben und klinische Situation beachten.",
       "merksatz": "Umwandlungsverstärkung hemmt die Rissausbreitung und erhöht die Bruchzähigkeit von Zirkonoxid."
     },
     {
       "question": "Bei der CAD-Konstruktion einer monolithischen Teilkrone wird im Bereich eines tragenden Höckers die werkstoffspezifische Mindestschichtstärke unterschritten. Gleichzeitig ist der Abstand zum Antagonisten ausgeschöpft. Welche Vorgehensweise ist fachlich richtig?",
       "options": [
-        "Den internen Zementspalt zur Materialgewinnung reduzieren",
         "Die Unterschreitung durch einen zusätzlichen Glanzbrand ausgleichen",
-        "Die Mindestschichtstärke zugunsten der Okklusion unterschreiten",
-        "Die Präparationssituation mit dem Zahnarzt abstimmen"
+        "Die Präparationssituation mit dem Zahnarzt abstimmen",
+        "Den internen Zementspalt zur Materialgewinnung reduzieren",
+        "Die Mindestschichtstärke zugunsten der Okklusion unterschreiten"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Zu geringe Materialstärke kann besonders an tragenden Höckern kritische Spannungen und Frakturen verursachen. Wenn der Platz nicht ausreicht, muss mit dem Zahnarzt eine Anpassung der Präparation oder eine geeignete alternative Werkstoffversorgung geprüft werden.",
       "merksatz": "Fehlender Restaurationsraum erfordert eine fachliche Abstimmung – keinen Kompromiss bei der Materialstärke."
     },
     {
       "question": "Warum kann die bei Lithiumdisilikat übliche Oberflächenkonditionierung mit Flusssäure und Silan nicht unverändert auf eine Zirkonoxidrestauration übertragen werden?",
       "options": [
-        "Weil Zirkonoxid eine höhere thermische Ausdehnung besitzt",
         "Weil Zirkonoxid keine ätzbare silikatische Glasphase besitzt",
-        "Weil Zirkonoxid eine geringere Oberflächenhärte aufweist",
-        "Weil Zirkonoxid eine höhere Lichtdurchlässigkeit besitzt"
+        "Weil Zirkonoxid eine höhere thermische Ausdehnung besitzt",
+        "Weil Zirkonoxid eine höhere Lichtdurchlässigkeit besitzt",
+        "Weil Zirkonoxid eine geringere Oberflächenhärte aufweist"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Bei Lithiumdisilikat wird durch Flusssäureätzung ein Teil der Glasphase herausgelöst. Silan unterstützt den chemischen Verbund. Zirkonoxid ist eine polykristalline Oxidkeramik ohne ätzbare silikatische Glasphase. Geeignete Alternativen sind kontrolliertes Abstrahlen und MDP-haltige Haftvermittler nach Herstellervorgaben.",
       "merksatz": "Glaskeramik und Oxidkeramik benötigen unterschiedliche Konditionierungsverfahren – die Werkstoffstruktur bestimmt die Befestigungstechnik."
     },
     {
       "question": "Eine hochtransluzente monolithische Keramikkrone erscheint bei der Einprobe auf einem stark verfärbten Zahnstumpf deutlich dunkler als vorgesehen. Welche Maßnahme ist bei einer Neuanfertigung am sinnvollsten?",
       "options": [
-        "Einen Werkstoff mit höherer Transluzenz auswählen",
-        "Die äußere Oberfläche intensiver polieren",
         "Einen Werkstoff mit höherer Opazität auswählen",
-        "Die Kristallisationstemperatur des Werkstoffs erhöhen"
+        "Die äußere Oberfläche intensiver polieren",
+        "Die Kristallisationstemperatur des Werkstoffs erhöhen",
+        "Einen Werkstoff mit höherer Transluzenz auswählen"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Hochtransluzente Keramiken lassen mehr Licht hindurch. Die Stumpffarbe beeinflusst deshalb das Gesamtergebnis. Höhere Opazität verbessert die Maskierung dunkler Untergründe. Auch Restaurationsstärke und Befestigungsmaterial sind zu berücksichtigen.",
       "merksatz": "Transluzenz schafft natürliche Lichtwirkung – Opazität maskiert störende Untergrundfarben."
     },
     {
       "question": "Ein keramisches Inlay lässt sich trotz korrekter Scandaten und freier Approximalkontakte nicht vollständig einsetzen. Bei der Passungskontrolle werden Störstellen in engen Innenwinkeln festgestellt. Welche fertigungsbedingte Ursache ist am wahrscheinlichsten?",
       "options": [
-        "Eine fehlerhafte Positionierung im Multilayer-Rohling",
         "Eine zu starke Ausprägung der okklusalen Kontaktflächen",
-        "Eine ungleichmäßige Verteilung der äußeren Glasurschicht",
-        "Ein zu großer Werkzeugradius für die Innengeometrie"
+        "Ein zu großer Werkzeugradius für die Innengeometrie",
+        "Eine fehlerhafte Positionierung im Multilayer-Rohling",
+        "Eine ungleichmäßige Verteilung der äußeren Glasurschicht"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Der Werkzeugradius begrenzt die Herstellbarkeit enger Innengeometrien. Je nach CAM-Strategie können Materialreste oder übermäßig ausgefräste Bereiche entstehen. Fertigungsgerechte Präparation, geeignete Werkzeuge und abgestimmte CAM-Parameter sichern die Passung.",
       "merksatz": "Digital konstruierbar bedeutet nicht automatisch technisch herstellbar – der Werkzeugradius begrenzt die Fertigungsgeometrie."
     },
     {
       "question": "Eine monolithische Molarenkrone weist in maximaler Interkuspidation korrekte Kontakte auf. Bei der Laterotrusion entsteht jedoch ein unerwünschter Kontakt auf der Nichtarbeitsseite. Welche funktionelle Folge kann daraus entstehen?",
       "options": [
-        "Eine gleichmäßigere Verteilung der axialen Kaukräfte",
-        "Eine ungünstige seitliche Belastung der beteiligten Zähne",
         "Eine Verbesserung der physiologischen Eckzahnführung",
-        "Eine Entlastung der beteiligten Zahnhalteapparate"
+        "Eine Entlastung der beteiligten Zahnhalteapparate",
+        "Eine ungünstige seitliche Belastung der beteiligten Zähne",
+        "Eine gleichmäßigere Verteilung der axialen Kaukräfte"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Die Seite der Unterkieferbewegung ist die Arbeitsseite, die gegenüberliegende Seite die Nichtarbeitsseite. Unerwünschte Kontakte dort können horizontale Kraftkomponenten erzeugen und Restauration sowie Zahnhalteapparat zusätzlich belasten. Statische und dynamische Okklusion sind zu prüfen.",
       "merksatz": "Statisch korrekt bedeutet nicht automatisch funktionell korrekt – auch die dynamische Okklusion muss stimmen."
     },
     {
       "question": "Welcher werkstoffkundliche Vorgang kann bei der hydrothermalen Alterung von tetragonalem Zirkonoxid zu einer Schädigung der Werkstoffoberfläche führen?",
       "options": [
-        "Die Umwandlung tetragonaler in monokline Kristallphasen",
-        "Die Auflösung der silikatischen Glasphase durch Feuchtigkeit",
         "Die Umwandlung monokliner in kubische Kristallphasen",
-        "Die fortschreitende Verdichtung des keramischen Kristallgefüges"
+        "Die Umwandlung tetragonaler in monokline Kristallphasen",
+        "Die fortschreitende Verdichtung des keramischen Kristallgefüges",
+        "Die Auflösung der silikatischen Glasphase durch Feuchtigkeit"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Feuchtigkeit kann bei bestimmten Zirkonoxidwerkstoffen eine spontane tetragonal-monokline Phasenumwandlung auslösen (Low Temperature Degradation). Die Volumenzunahme kann Mikrorisse und Oberflächenaufrauungen verursachen. Die Anfälligkeit hängt von Zusammensetzung und Gefüge ab.",
       "merksatz": "Umwandlung an der Rissspitze kann verstärken – unkontrollierte Phasenumwandlung durch Feuchtigkeit kann den Werkstoff schädigen."
     },
     {
       "question": "Bei der Qualitätskontrolle einer keramischen Teilkrone wird trotz vollständigen Aufsetzens ein überstehender Restaurationsrand festgestellt. Welche biologische Folge kann bei einer unveränderten Eingliederung entstehen?",
       "options": [
-        "Eine erhöhte Druckbelastung im Bereich der Wurzelspitze",
-        "Eine verstärkte Abrasion der antagonistischen Kaufläche",
         "Eine erhöhte Plaqueanlagerung mit gingivaler Entzündungsreaktion",
-        "Eine verminderte Belastbarkeit des benachbarten Zahnschmelzes"
+        "Eine verminderte Belastbarkeit des benachbarten Zahnschmelzes",
+        "Eine verstärkte Abrasion der antagonistischen Kaufläche",
+        "Eine erhöhte Druckbelastung im Bereich der Wurzelspitze"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Überstehende Ränder erschweren die Reinigung und begünstigen Plaque, gingivale Entzündungen und Sekundärkaries. Randüberstände müssen vor der Freigabe fachgerecht korrigiert werden. Ist dies ohne Beeinträchtigung von Passung oder Materialstärke unmöglich, ist eine Neuanfertigung erforderlich.",
       "merksatz": "Präzise Restaurationsränder sichern nicht nur die Passung, sondern schützen auch die biologischen Strukturen."
     },
@@ -125,24 +125,24 @@ window.TRAININGS["lf8-vertiefung"] = {
     {
       "question": "Bei der Versorgung eines Molaren mit einer ausgedehnten MOD-Kavität sind die verbliebenen Höcker stark geschwächt. Welcher biomechanische Vorteil ergibt sich durch die Versorgung mit einer höckerüberkuppelnden Teilkrone gegenüber einem Inlay?",
       "options": [
-        "Eine Vergrößerung der elastischen Verformbarkeit der Höcker",
         "Eine Verringerung der Frakturgefahr durch Höckerstabilisierung",
+        "Eine Verstärkung der seitlichen Auslenkung der Resthöcker",
         "Eine Erhöhung der punktuellen Belastung der Kavitätenwände",
-        "Eine Verstärkung der seitlichen Auslenkung der Resthöcker"
+        "Eine Vergrößerung der elastischen Verformbarkeit der Höcker"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Eine MOD-Kavität (mesial-okklusal-distal) vermindert die stabilisierende Zahnhartsubstanz. Verbliebene Höcker können sich unter Belastung stärker verformen. Gezielte Höckerüberkuppelung stabilisiert geschwächte Bereiche und verteilt Kräfte günstiger. Der klinische Befund bestimmt den Umfang.",
       "merksatz": "Geschwächte Höcker gezielt überkuppeln – Verformung reduzieren, Kaukräfte verteilen und Frakturen vorbeugen."
     },
     {
       "question": "Eine hochglanzpolierte Zirkonoxidkrone kann trotz ihrer hohen Werkstoffhärte einen geringeren Antagonistenverschleiß verursachen als eine raue Glaskeramikrestauration. Welche Eigenschaft erklärt diesen Zusammenhang?",
       "options": [
-        "Die Oberflächenrauigkeit beeinflusst das abrasive Verschleißverhalten",
-        "Die Biegefestigkeit bestimmt die Reibung der Kontaktflächen",
         "Die Transluzenz beeinflusst den Widerstand gegen Abrasion",
-        "Die Wärmeleitfähigkeit bestimmt den Verschleiß des Zahnschmelzes"
+        "Die Wärmeleitfähigkeit bestimmt den Verschleiß des Zahnschmelzes",
+        "Die Oberflächenrauigkeit beeinflusst das abrasive Verschleißverhalten",
+        "Die Biegefestigkeit bestimmt die Reibung der Kontaktflächen"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Tribologie untersucht Reibung, Verschleiß und Schmierung. Neben der Härte beeinflussen Rauigkeit, Kontaktbelastung und Bewegungsverhältnisse den Antagonistenverschleiß. Hochglanzpoliertes Zirkonoxid kann daher günstiger sein als raue Keramik. Nach Einschleifkorrekturen ist eine Nachpolitur wichtig.",
       "merksatz": "Nicht die Werkstoffhärte allein entscheidet über den Antagonistenverschleiß – auch die Oberflächenqualität ist entscheidend."
     },
@@ -150,9 +150,9 @@ window.TRAININGS["lf8-vertiefung"] = {
       "question": "Bei der mechanischen Nachbearbeitung einer keramischen Teilkrone entstehen tiefe Schleifriefen auf der Restaurationsoberfläche. Warum können diese trotz ausreichender Materialstärke die Belastbarkeit der Restauration vermindern?",
       "options": [
         "Weil sie die thermische Ausdehnung des Werkstoffs erhöhen",
-        "Weil sie die elastische Verformbarkeit der Keramik erhöhen",
+        "Weil sie die kristalline Gefügedichte des Werkstoffs erhöhen",
         "Weil sie lokale Spannungsspitzen durch Kerbwirkung erzeugen",
-        "Weil sie die kristalline Gefügedichte des Werkstoffs erhöhen"
+        "Weil sie die elastische Verformbarkeit der Keramik erhöhen"
       ],
       "correct": 2,
       "explanation": "Keramik ist empfindlich gegenüber Zugspannungen und Oberflächendefekten. Tiefe Schleifriefen wirken als Kerben und konzentrieren mechanische Spannungen. Dadurch werden Rissentstehung und Rissausbreitung begünstigt. Bei tiefgreifenden Schäden ist eine Neuanfertigung zu prüfen.",
@@ -174,8 +174,8 @@ window.TRAININGS["lf8-vertiefung"] = {
       "question": "Eine monolithische Lithiumdisilikatkrone weist vor dem Kristallisationsbrand eine einwandfreie Passung auf. Nach dem Brand werden Passungsabweichungen festgestellt. Welche Maßnahme ist im Rahmen einer systematischen Fehleranalyse zuerst sinnvoll?",
       "options": [
         "Den Zementspalt bei der nächsten Konstruktion vergrößern",
-        "Die Innenfläche der Restauration großflächig ausschleifen",
         "Einen zusätzlichen Kristallisationsbrand durchführen",
+        "Die Innenfläche der Restauration großflächig ausschleifen",
         "Die Brennparameter und Brennunterstützung überprüfen"
       ],
       "correct": 3,

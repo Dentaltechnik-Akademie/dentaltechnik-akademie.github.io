@@ -154,12 +154,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Welches Fehlerbild passt am besten zu den Befunden?",
       "options": [
+        "Ausschließlich eine falsche Zahnfarbe",
         "Unzureichende okklusale Kontakte bei vollständigem Sitz",
-        "Mechanische Blockierung des starren Basisanteils im störenden Unterschnitt",
         "Zu geringe Retention der elastischen Klammerenden",
-        "Ausschließlich eine falsche Zahnfarbe"
+        "Mechanische Blockierung des starren Basisanteils im störenden Unterschnitt"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Der starre Anteil stößt am nachgewiesenen Hindernis an. Das ist von der erwünschten elastischen Klammerretention zu unterscheiden.",
       "merksatz": "Starre Anteile brauchen einen freien Einschubweg.",
       "case": 0,
@@ -169,12 +169,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Welche Korrekturentscheidung ist fachgerecht?",
       "options": [
-        "Die gesamte Basisinnenfläche gleichmäßig reduzieren.",
-        "Den Zahnstumpf am Arbeitsmodell verändern, bis die Prothese sitzt.",
-        "Alle retentiven Klammerzonen ausschleifen, ohne den starren Anteil zu prüfen.",
-        "Störstelle und Einschubweg beurteilen; nur gezielt korrigieren, wenn Passung und Mindeststärke erhalten bleiben, andernfalls neu fertigen."
+        "Einschub prüfen, zulässig korrigieren oder eine Neufertigung vornehmen",
+        "Die gesamte Basisinnenfläche gleichmäßig reduzieren",
+        "Alle retentiven Klammerzonen ausschleifen, ohne den starren Anteil zu prüfen",
+        "Den Zahnstumpf am Arbeitsmodell verändern, bis die Prothese sitzt"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Das identifizierte Hindernis wird ursachenbezogen behandelt. Die Passung muss nach jeder zulässigen Korrektur erneut geprüft werden.",
       "merksatz": "Lokal korrigieren statt ungezielt ausschleifen.",
       "case": 0,
@@ -184,12 +184,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Welche vorbeugende Maßnahme ist sinnvoll?",
       "options": [
-        "Vermessung und Ausblockung dokumentieren und den Einschubweg vor der Fertigung überprüfen.",
-        "Die Basis stets stärker ausdehnen.",
-        "Bei jeder Prothese sämtliche Unterschnitte ohne Unterscheidung ausblocken.",
-        "Die Klammern unabhängig von der Einschubrichtung bukkal positionieren."
+        "Die Basis stets stärker ausdehnen",
+        "Vermessung und Ausblockung dokumentieren und den Einschubweg vor der Fertigung überprüfen",
+        "Die Klammern unabhängig von der Einschubrichtung bukkal positionieren",
+        "Bei jeder Prothese sämtliche Unterschnitte ohne Unterscheidung ausblocken"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Eine planmäßige Analyse unterscheidet gewünschte Retention und störende Unterschnitte und beugt Blockierungen vor.",
       "merksatz": "Einschubweg vor der Fertigung kontrollieren.",
       "case": 0,
@@ -199,12 +199,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Welche Ursache ist aufgrund des Fehlerbildes besonders plausibel?",
       "options": [
+        "Kerbspannung und Ermüdungsbelastung",
         "Eine ungeeignete Farbe der Ersatzzähne",
-        "Lokale Spannungsspitzen durch engen Querschnitt, Kerbwirkung und wiederkehrende Belastungen",
-        "Ein zu breiter Interdentalraum als alleinige Ursache",
-        "Ausschließlich eine zu geringe Klammerretention an einem unbeteiligten Zahn"
+        "Ausschließlich eine zu geringe Klammerretention an einem unbeteiligten Zahn",
+        "Ein zu breiter Interdentalraum als alleinige Ursache"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die örtlich geschwächte und gekerbte Geometrie kann Spannungsspitzen begünstigen. Wiederholte Lastwechsel können zur Rissentwicklung beitragen.",
       "merksatz": "Schmale Querschnitte und Kerben gezielt beurteilen.",
       "case": 1,
@@ -214,12 +214,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Wie gehst du mit dem Riss um?",
       "options": [
-        "Freigabe unterbrechen, Passung und Belastung prüfen und eine tragfähige Reparatur oder Neuanfertigung nach Abstimmung planen.",
-        "Nur das Halteelement an einem anderen Zahn austauschen.",
-        "Den Übergang weiter verjüngen, um die Risskante zu entfernen.",
-        "Den Riss ausschließlich mit Polierpaste glätten."
+        "Den Übergang weiter verjüngen, um die Risskante zu entfernen",
+        "Den Riss ausschließlich mit Polierpaste glätten",
+        "Sperren, Belastung prüfen, Reparatur oder erneute Fertigung klären",
+        "Nur das Halteelement an einem anderen Zahn austauschen"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Eine rein kosmetische Behandlung beseitigt die mechanische Ursache nicht. Die Maßnahme muss Aufbau, Werkstoff und Belastung berücksichtigen.",
       "merksatz": "Rissursache klären, nicht nur den Riss verdecken.",
       "case": 1,
@@ -229,12 +229,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Wie kann dieser Fehler konstruktiv vermieden werden?",
       "options": [
-        "Werkstoffgerechte Querschnitte und abgerundete Übergänge vorsehen und nach der Ausarbeitung kontrollieren.",
-        "Den Querschnitt an jedem Übergang unabhängig von der Last verkleinern.",
-        "Nur den Außenglanz nach der Fertigung dokumentieren.",
-        "Den gesamten Verbinder mit tiefen Rillen versehen."
+        "Den gesamten Verbinder mit tiefen Rillen versehen",
+        "Nur den Außenglanz nach der Fertigung dokumentieren",
+        "Den Querschnitt an jedem Übergang unabhängig von der Last verkleinern",
+        "Querschnitte und Rundungen kontrollieren"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Geeignete Geometrie und kontrollierte Ausarbeitung können Kerbwirkung und lokale Schwächung begrenzen.",
       "merksatz": "Querschnitt, Übergänge und Oberfläche gemeinsam prüfen.",
       "case": 1,
@@ -244,10 +244,10 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Welches Versagensbild liegt nahe?",
       "options": [
+        "Ausschließlich kohäsiver Bruch mitten im Zahnmaterial",
         "Ermüdungsbruch des Klammerdrahts",
-        "Reiner Oberflächenfarbfehler",
-        "Adhäsives Versagen im Bereich der Verbundgrenze zwischen Zahn und Basis",
-        "Ausschließlich kohäsiver Bruch mitten im Zahnmaterial"
+        "Adhäsionsversagen an Zahn/Basis",
+        "Reiner Oberflächenfarbfehler"
       ],
       "correct": 2,
       "explanation": "Eine weitgehend saubere Trennung an der Grenzfläche deutet auf mangelnden Verbund hin. Trennmittel können die Haftung beeinträchtigen.",
@@ -259,12 +259,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Welche Maßnahme ist geeignet?",
       "options": [
-        "Ausschließlich die Außenfläche der Basis polieren.",
-        "Materialkompatibilität und Vorbehandlung prüfen; geeignete Verbundflächen nach Systemvorgabe vorbereiten und sicher wiederherstellen.",
-        "Den Zahn ohne Prüfung nur mechanisch in den vorhandenen Hohlraum drücken.",
-        "Die Ablösung mit erneutem Trennmittel behandeln."
+        "Die Ablösung mit erneutem Trennmittel behandeln",
+        "Ausschließlich die Außenfläche der Basis polieren",
+        "Den Zahn ohne Prüfung nur mechanisch in den vorhandenen Hohlraum drücken",
+        "Kompatibilität und Verbundflächen nach Systemvorgabe prüfen"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Ein belastbarer Verbund ist von kompatiblen Materialien und geeigneten, sauberen Flächen abhängig.",
       "merksatz": "Verbund braucht eine vorbereitete Grenzfläche.",
       "case": 2,
@@ -274,12 +274,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Welche dokumentierte Kontrolle beugt Wiederholungen vor?",
       "options": [
-        "Nur den Druckwert ohne Kontrolle der übrigen Prozessschritte dokumentieren.",
-        "Alle Zahnflächen grundsätzlich mit einem beliebigen Lösungsmittel behandeln.",
-        "Nur die Zahnfarbe vor dem Einbetten schriftlich erfassen.",
-        "Zahnmaterial, Basissystem, Sauberkeit und werkstoffgerechte Flächenvorbereitung kontrollieren und erfassen."
+        "Alle Zahnflächen grundsätzlich mit einem beliebigen Lösungsmittel behandeln",
+        "Zahnmaterial, Basissystem, Sauberkeit und werkstoffgerechte Flächenvorbereitung kontrollieren und erfassen",
+        "Nur den Druckwert ohne Kontrolle der übrigen Prozessschritte dokumentieren",
+        "Nur die Zahnfarbe vor dem Einbetten schriftlich erfassen"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Die Überwachung der tatsächlichen Verbundvorbereitung ist ein entscheidender Schritt zur Fehlervermeidung.",
       "merksatz": "Sauberkeit, Systemvorgaben und Verbundvorbereitung kontrollieren.",
       "case": 2,
@@ -289,12 +289,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Welche Ursache ist vorrangig zu untersuchen?",
       "options": [
-        "Eine Änderung der Kennedy-Klassifikation",
-        "Ausschließlich die Anatomie des Restgebisses",
         "Nur die Form der Drahtklammerenden",
-        "Abweichungen von der vorgesehenen Dosierung und Prozessführung"
+        "Abweichungen von der vorgesehenen Dosierung und Prozessführung",
+        "Ausschließlich die Anatomie des Restgebisses",
+        "Eine Änderung der Kennedy-Klassifikation"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Die festgestellten Prozessabweichungen können Porenbildung und weitere Materialeigenschaften beeinflussen. Sie müssen untersucht werden.",
       "merksatz": "Poren können ein Hinweis auf Verarbeitungsfehler sein.",
       "case": 3,
@@ -304,12 +304,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Wie behandelst du das Werkstück?",
       "options": [
-        "Nur den Klammerdraht neu biegen.",
-        "Die Basis ohne Verfahrensprüfung mit einem anderen Kunststoff überziehen.",
-        "Sperrung beibehalten, Prozessabweichungen klären und bei nicht sicher behebbaren Mängeln systemkonform neu fertigen.",
-        "Alle Poren ausschließlich durch Polieren entfernen und sofort freigeben."
+        "Sperren, Ursache klären, nötigenfalls neu fertigen",
+        "Nur den Klammerdraht neu biegen",
+        "Die Basis ohne Verfahrensprüfung mit einem anderen Kunststoff überziehen",
+        "Alle Poren ausschließlich durch Polieren entfernen und sofort freigeben"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Poren im Material und nicht eingehaltene Prozessparameter lassen sich nicht zwangsläufig durch Oberflächenbearbeitung beheben. Eine fachgerechte Entscheidung erfordert eine Prozessbewertung.",
       "merksatz": "Sichtbarer Glanz ersetzt keine Materialqualität.",
       "case": 3,
@@ -319,10 +319,10 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Welche Maßnahme verbessert zukünftige Prozesssicherheit?",
       "options": [
-        "Mischungsanteile stets nach optischem Eindruck verändern.",
-        "Bei sichtbarer Porosität grundsätzlich nur längere Polierzeiten ansetzen.",
-        "Mischungsverhältnis, Druck, Temperatur und Zeit nach Produktvorgaben festlegen, kontrollieren und dokumentieren.",
-        "Für alle Basiskunststoffe unabhängig vom System dieselben Verarbeitungswerte übernehmen."
+        "Bei sichtbarer Porosität grundsätzlich nur längere Polierzeiten ansetzen",
+        "Mischungsanteile stets nach optischem Eindruck verändern",
+        "Dosierung, Druck, Temperatur, Zeit nachvollziehbar dokumentiert kontrollieren",
+        "Für alle Basiskunststoffe unabhängig vom System dieselben Verarbeitungswerte übernehmen"
       ],
       "correct": 2,
       "explanation": "Eine nachvollziehbare Kontrolle der materialspezifischen Parameter hilft, Abweichungen früh zu erkennen. Betriebliche Vorgaben sind einzuhalten.",
@@ -334,12 +334,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Welche Ursache erklärt die Abweichung am ehesten?",
       "options": [
-        "Die falsche Auswahl des Klammermaterials als alleinige Ursache",
-        "Fehlerhafte Übertragung der Kieferrelation und dadurch unzutreffende Kontaktgestaltung",
         "Eine generell zu große Auflagefläche trotz vollständigem Sitz",
+        "Die falsche Auswahl des Klammermaterials als alleinige Ursache",
+        "Fehlerhafte Zuordnung der Kiefer",
         "Eine übermäßig glänzende Außenfläche"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Das verformte Registrat kann die Modellzuordnung und damit die simulierten Kontakte verfälschen.",
       "merksatz": "Zahnkontakte brauchen eine verlässliche Kieferrelation.",
       "case": 4,
@@ -349,12 +349,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Was ist die richtige weitere Vorgehensweise?",
       "options": [
-        "Nur die Halteklammern enger biegen.",
-        "Alle Ersatzzähne gleichmäßig abschleifen, ohne die Zuordnung zu prüfen.",
-        "Zuverlässige Kieferrelationsdaten mit der Praxis klären, Modelle korrekt zuordnen und Kontaktgestaltung kontrolliert überprüfen.",
-        "Die Basisinnenfläche zur Veränderung der Okklusionshöhe ausschleifen."
+        "Relation klären, Modelle neu zuordnen",
+        "Nur die Halteklammern enger biegen",
+        "Die Basisinnenfläche zur Veränderung der Okklusionshöhe ausschleifen",
+        "Alle Ersatzzähne gleichmäßig abschleifen, ohne die Zuordnung zu prüfen"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die Ursache liegt möglicherweise in der Modellzuordnung. Eine ungezielte Korrektur kann funktionelle Fehler verstärken.",
       "merksatz": "Erst Relation sichern, dann Kontakte korrigieren.",
       "case": 4,
@@ -364,12 +364,12 @@ window.TRAININGS["lf4-fehleranalyse"] = {
     {
       "question": "Was muss vor der abschließenden Freigabe geschehen?",
       "options": [
-        "Passung und Funktionskontakte erneut prüfen, Abweichungen und Maßnahmen dokumentieren und die klinische Kontrolle abstimmen.",
-        "Nur den frühzeitigen Kontakt polieren und alle anderen Kriterien weglassen.",
-        "Ausschließlich das Registrat archivieren, ohne die neue Zahnstellung zu prüfen.",
-        "Die Freigabe allein anhand der Farbübereinstimmung erteilen."
+        "Nur den frühzeitigen Kontakt polieren und alle anderen Kriterien weglassen",
+        "Passung, Kontakte und Dokumentation; klinische Kontrolle",
+        "Ausschließlich das Registrat archivieren, ohne die neue Zahnstellung zu prüfen",
+        "Die Freigabe allein anhand der Farbübereinstimmung erteilen"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Qualitätsprüfung umfasst Verankerung, Sitz, Kaufunktion und Oberflächen. Nichtkonformitäten und Korrekturen müssen nachvollziehbar sein.",
       "merksatz": "Abweichung dokumentieren, Funktion erneut prüfen.",
       "case": 4,

@@ -5,20 +5,20 @@ window.PRUEFUNGEN["lf02"] = {
     {
       "question": "Welche Struktur trägt den Gelenkkopf des Unterkiefers?",
       "options": [
-        "Processus coronoideus",
-        "Processus condylaris",
+        "Processus styloideus",
         "Processus alveolaris",
-        "Processus styloideus"
+        "Processus condylaris",
+        "Processus coronoideus"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Der Processus condylaris trägt den Gelenkkopf.",
       "category": "Anatomie und Kieferbewegungen"
     },
     {
       "question": "Welche Funktion erfüllt der Discus articularis?",
       "options": [
-        "Begrenzung der seitlichen Muskelbewegung",
         "Befestigung der Kaumuskulatur am Gelenk",
+        "Begrenzung der seitlichen Muskelbewegung",
         "Stabilisierung der knöchernen Unterkieferachse",
         "Anpassung der Gelenkflächen und Lastverteilung"
       ],
@@ -30,9 +30,9 @@ window.PRUEFUNGEN["lf02"] = {
       "question": "Welcher Muskel unterstützt besonders die beidseitige Protrusion?",
       "options": [
         "Musculus pterygoideus lateralis",
+        "Musculus mylohyoideus",
         "Musculus temporalis",
-        "Musculus digastricus",
-        "Musculus mylohyoideus"
+        "Musculus digastricus"
       ],
       "correct": 0,
       "explanation": "Der laterale Flügelmuskel unterstützt den Vorschub.",
@@ -41,34 +41,34 @@ window.PRUEFUNGEN["lf02"] = {
     {
       "question": "Welche Struktur beeinflusst durch ihre Neigung die knöcherne Kondylenbahn?",
       "options": [
-        "Processus coronoideus",
-        "Processus alveolaris",
         "Tuberculum articulare",
-        "Angulus mandibulae"
+        "Processus alveolaris",
+        "Angulus mandibulae",
+        "Processus coronoideus"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Der Gelenkhöcker beeinflusst die Kondylenführung.",
       "category": "Anatomie und Kieferbewegungen"
     },
     {
       "question": "Welche Bewegung heißt Elevation?",
       "options": [
-        "Vorschieben des Unterkiefers",
-        "Anheben des Unterkiefers",
         "Absenken des Unterkiefers",
-        "Zurückziehen des Unterkiefers"
+        "Vorschieben des Unterkiefers",
+        "Zurückziehen des Unterkiefers",
+        "Anheben des Unterkiefers"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Elevation bedeutet Anheben.",
       "category": "Anatomie und Kieferbewegungen"
     },
     {
       "question": "Wo liegt die bilaminäre Zone?",
       "options": [
-        "Vor dem Discus articularis",
         "Unter dem Discus articularis",
+        "Über dem Discus articularis",
         "Hinter dem Discus articularis",
-        "Über dem Discus articularis"
+        "Vor dem Discus articularis"
       ],
       "correct": 2,
       "explanation": "Sie liegt hinter dem Diskus.",
@@ -77,57 +77,57 @@ window.PRUEFUNGEN["lf02"] = {
     {
       "question": "Wie bewegen sich beide Kondylen bei symmetrischer Protrusion typischerweise?",
       "options": [
-        "Nach vorne und unten",
-        "Nach hinten und oben",
         "Nach vorne und oben",
-        "Nach hinten und unten"
+        "Nach vorne und unten",
+        "Nach hinten und unten",
+        "Nach hinten und oben"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Die Kondylen gleiten vorwärts und abwärts.",
       "category": "Anatomie und Kieferbewegungen"
     },
     {
       "question": "Was beschreibt die Bennett-Bewegung?",
       "options": [
-        "Sagittale Verschiebung während der Protrusion",
-        "Vertikale Verschiebung während der Depression",
+        "Seitliche Verschiebung während der Laterotrusion",
         "Sagittale Verschiebung während der Retrusion",
-        "Seitliche Verschiebung während der Laterotrusion"
+        "Vertikale Verschiebung während der Depression",
+        "Sagittale Verschiebung während der Protrusion"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Bennett-Bewegung bezeichnet die seitliche Verschiebung.",
       "category": "Anatomie und Kieferbewegungen"
     },
     {
       "question": "Unterkieferbewegung nach links: Welche Seite ist rechts?",
       "options": [
+        "Retrusionsseite",
         "Laterotrusionsseite",
         "Protrusionsseite",
-        "Mediotrusionsseite",
-        "Retrusionsseite"
+        "Mediotrusionsseite"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Rechts liegt die Nichtarbeitsseite.",
       "category": "Geometrie und Funktion"
     },
     {
       "question": "Welche Punkte bilden das Bonwill-Dreieck?",
       "options": [
-        "Beide Eckzahnspitzen und der Inzisalpunkt",
         "Beide Kondylenmittelpunkte und der Inzisalpunkt",
         "Beide Kondylenmittelpunkte und der Nasenpunkt",
-        "Beide Molarenmittelpunkte und der Inzisalpunkt"
+        "Beide Molarenmittelpunkte und der Inzisalpunkt",
+        "Beide Eckzahnspitzen und der Inzisalpunkt"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Zwei Kondylenmittelpunkte und der untere Inzisalpunkt.",
       "category": "Geometrie und Funktion"
     },
     {
       "question": "Um welche Achse erfolgt eine reine Scharnierbewegung?",
       "options": [
-        "Vertikale Gelenkachse",
         "Sagittale Gelenkachse",
         "Longitudinale Körperachse",
+        "Vertikale Gelenkachse",
         "Transversale Gelenkachse"
       ],
       "correct": 3,
@@ -137,44 +137,44 @@ window.PRUEFUNGEN["lf02"] = {
     {
       "question": "Was kennzeichnet reine Eckzahnführung bei Laterotrusion?",
       "options": [
-        "Arbeitsseitiger Eckzahnkontakt ohne Seitenzahnkontakte",
-        "Nichtarbeitsseitiger Eckzahnkontakt ohne Seitenzahnkontakte",
         "Arbeitsseitiger Seitenzahnkontakt ohne Eckzahnkontakte",
-        "Nichtarbeitsseitiger Seitenzahnkontakt ohne Eckzahnkontakte"
+        "Arbeitsseitiger Eckzahnkontakt ohne Seitenzahnkontakte",
+        "Nichtarbeitsseitiger Seitenzahnkontakt ohne Eckzahnkontakte",
+        "Nichtarbeitsseitiger Eckzahnkontakt ohne Seitenzahnkontakte"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Der arbeitsseitige Eckzahnkontakt trennt die Seitenzähne.",
       "category": "Geometrie und Funktion"
     },
     {
       "question": "Welche Anordnung kennzeichnet Non-Arcon?",
       "options": [
-        "Kondylenelemente unten, Gelenkführungen oben",
-        "Kondylenelemente oben, Gelenkführungen unten",
+        "Kondylenelemente unten, Gelenkführungen unten",
         "Kondylenelemente oben, Gelenkführungen oben",
-        "Kondylenelemente unten, Gelenkführungen unten"
+        "Kondylenelemente oben, Gelenkführungen unten",
+        "Kondylenelemente unten, Gelenkführungen oben"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Die anatomische Gelenkanordnung ist umgekehrt.",
       "category": "Geometrie und Funktion"
     },
     {
       "question": "Welche Aufgabe erfüllt eine mittelwertige Montagehilfe?",
       "options": [
+        "Orientierung des Modells zur simulierten Gelenkachse",
         "Bestimmung der individuellen Gelenkbahnneigung",
         "Bestimmung der individuellen vertikalen Kieferrelation",
-        "Orientierung des Modells zur simulierten Gelenkachse",
         "Orientierung der Kondylen zur individuellen Bewegungsbahn"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Sie unterstützt die mittelwertige Modellorientierung.",
       "category": "Geometrie und Funktion"
     },
     {
       "question": "Welche Funktion besitzt die Zentrikverriegelung?",
       "options": [
-        "Einstellung der sagittalen Gelenkbahnneigung",
         "Einstellung der horizontalen Kondylendistanz",
+        "Einstellung der sagittalen Gelenkbahnneigung",
         "Sicherung der eingestellten Inzisalführung",
         "Sicherung der zentrischen Geräteposition"
       ],
@@ -185,70 +185,70 @@ window.PRUEFUNGEN["lf02"] = {
     {
       "question": "Welche Information überträgt ein Gesichtsbogen?",
       "options": [
-        "Oberkieferorientierung zur gewählten Achsreferenz",
         "Unterkieferorientierung zum vorhandenen Oberkiefer",
-        "Individuelle Neigung der sagittalen Kondylenbahn",
-        "Individuelle Neigung der horizontalen Kondylenbahn"
+        "Oberkieferorientierung zur gewählten Achsreferenz",
+        "Individuelle Neigung der horizontalen Kondylenbahn",
+        "Individuelle Neigung der sagittalen Kondylenbahn"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Er überträgt die räumliche Oberkieferorientierung.",
       "category": "Modellmontage"
     },
     {
       "question": "Welche Einschränkung besitzt ein einfacher Okkludator?",
       "options": [
-        "Eingeschränkte Darstellung anatomischer Modelloberflächen",
         "Eingeschränkte Wiedergabe vorhandener Modellabmessungen",
         "Eingeschränkte Simulation verschiedener Unterkieferbewegungen",
-        "Eingeschränkte Darstellung vorhandener statischer Zahnkontakte"
+        "Eingeschränkte Darstellung vorhandener statischer Zahnkontakte",
+        "Eingeschränkte Darstellung anatomischer Modelloberflächen"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Er besitzt weniger Bewegungsmöglichkeiten.",
       "category": "Modellmontage"
     },
     {
       "question": "Was unterstützt die reproduzierbare Wiederbefestigung eines Modells?",
       "options": [
+        "Parallele Zahnachsen und gleichmäßige Höckerneigungen",
         "Gleichmäßige Sockelhöhen und parallele Modellflächen",
-        "Saubere Referenzflächen und passgenaue Montageelemente",
         "Gleichmäßige Zahnkontakte und symmetrische Zahnreihen",
-        "Parallele Zahnachsen und gleichmäßige Höckerneigungen"
+        "Saubere Referenzflächen und passgenaue Montageelemente"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Saubere Referenzflächen sichern die Position.",
       "category": "Modellmontage"
     },
     {
       "question": "240 g Montagegips, 28 ml Wasser je 100 g. Wassermenge?",
       "options": [
-        "62,4 ml",
-        "64,8 ml",
         "65,2 ml",
-        "67,2 ml"
+        "64,8 ml",
+        "67,2 ml",
+        "62,4 ml"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "240 × 28 / 100 = 67,2 ml.",
       "category": "Fachrechnen"
     },
     {
       "question": "Freie Gipsprobe 80 mm, Expansion 0,12 %. Längenzunahme?",
       "options": [
+        "0,116 mm",
         "0,096 mm",
         "0,086 mm",
-        "0,106 mm",
-        "0,116 mm"
+        "0,106 mm"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "80 × 0,12 / 100 = 0,096 mm.",
       "category": "Fachrechnen"
     },
     {
       "question": "Geradlinige Gelenkbahn 30°, horizontal 8 mm. Vertikale Komponente? tan(30°)=0,57735.",
       "options": [
-        "4,00 mm",
+        "6,93 mm",
         "4,62 mm",
         "5,33 mm",
-        "6,93 mm"
+        "4,00 mm"
       ],
       "correct": 1,
       "explanation": "8 × 0,57735 ≈ 4,62 mm.",
@@ -257,24 +257,24 @@ window.PRUEFUNGEN["lf02"] = {
     {
       "question": "Gelenkbahnwinkel 28°, 32°, 34°, 42° zur selben Bezugsebene. Mittelwert?",
       "options": [
-        "32°",
-        "33°",
         "34°",
-        "35°"
+        "35°",
+        "32°",
+        "33°"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "(28 + 32 + 34 + 42) / 4 = 34°.",
       "category": "Fachrechnen"
     },
     {
       "question": "Gleichseitiges Bonwill-Dreieck, Seitenlänge 104 mm. Umfang?",
       "options": [
-        "312 mm",
         "304 mm",
         "308 mm",
+        "312 mm",
         "316 mm"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "3 × 104 = 312 mm.",
       "category": "Fachrechnen"
     },
@@ -293,10 +293,10 @@ window.PRUEFUNGEN["lf02"] = {
     {
       "question": "Artikulatorbahn flacher als Patientenbahn. Welche Abweichung ist sonst bei gleichen Bedingungen möglich?",
       "options": [
-        "Überschätzung der Seitenzahntrennung beim Vorschub",
-        "Unterschätzung der Seitenzahntrennung beim Vorschub",
         "Überschätzung der Modellbreite beim Vorschub",
-        "Unterschätzung der Modellbreite beim Vorschub"
+        "Unterschätzung der Seitenzahntrennung beim Vorschub",
+        "Unterschätzung der Modellbreite beim Vorschub",
+        "Überschätzung der Seitenzahntrennung beim Vorschub"
       ],
       "correct": 1,
       "explanation": "Eine flachere Bahn kann die simulierte Trennung vermindern.",
@@ -305,36 +305,36 @@ window.PRUEFUNGEN["lf02"] = {
     {
       "question": "Unerwarteter Nichtarbeitskontakt bei Laterotrusion. Was zuerst tun?",
       "options": [
-        "Höckerneigungen und Fissurenverläufe verändern",
         "Kontaktflächen und Führungsflächen beschleifen",
         "Inzisalführung und vertikale Sperrung verändern",
-        "Modellmontage und Artikulatorparameter überprüfen"
+        "Modellmontage und Artikulatorparameter überprüfen",
+        "Höckerneigungen und Fissurenverläufe verändern"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Vor Zahnveränderungen Montage und Einstellungen prüfen.",
       "category": "Fehleranalyse"
     },
     {
       "question": "Keine individuellen Bewegungsdaten, mittelwertige virtuelle Simulation verlangt. Welche Daten verwenden?",
       "options": [
-        "Vorgesehene standardisierte Bewegungsparameter",
-        "Aus Zahnoberflächen berechnete Individualparameter",
+        "Aus Zahnfarben ermittelte Individualparameter",
         "Aus Modellvolumen abgeleitete Bewegungsparameter",
-        "Aus Zahnfarben ermittelte Individualparameter"
+        "Aus Zahnoberflächen berechnete Individualparameter",
+        "Vorgesehene standardisierte Bewegungsparameter"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Mittelwertige Simulation nutzt definierte Standardparameter.",
       "category": "Fehleranalyse"
     },
     {
       "question": "Nach Abbindebeginn wird Gips mit Wasser erneut angerührt. Mögliche Folge?",
       "options": [
-        "Verbesserte Gefügestruktur und höhere Festigkeit",
-        "Verbesserte Formstabilität und geringere Porosität",
         "Gestörte Gefügestruktur und geringere Festigkeit",
-        "Gestörte Oberflächenstruktur und höhere Festigkeit"
+        "Verbesserte Formstabilität und geringere Porosität",
+        "Gestörte Oberflächenstruktur und höhere Festigkeit",
+        "Verbesserte Gefügestruktur und höhere Festigkeit"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Nachträgliches Rühren kann das Kristallgefüge stören.",
       "category": "Fehleranalyse"
     },
@@ -353,12 +353,12 @@ window.PRUEFUNGEN["lf02"] = {
     {
       "question": "Welche Kontrollen sind vor Freigabe besonders wichtig?",
       "options": [
+        "Kieferzuordnung, Geräteeinstellungen und funktionelle Kontakte",
         "Modellabmessungen, Sockelgestaltung und Oberflächenstruktur",
-        "Zahnachsenneigungen, Kronenbreiten und Zahnreihenlängen",
         "Modellgewichte, Materialeigenschaften und Sockelabmessungen",
-        "Kieferzuordnung, Geräteeinstellungen und funktionelle Kontakte"
+        "Zahnachsenneigungen, Kronenbreiten und Zahnreihenlängen"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Die funktionelle Kontrolle umfasst Relation, Einstellungen und Kontakte.",
       "category": "Fehleranalyse"
     }

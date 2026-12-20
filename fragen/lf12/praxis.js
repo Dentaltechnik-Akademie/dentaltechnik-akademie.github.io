@@ -127,12 +127,12 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Welche Arbeitsgrundlage erstellst du zunächst für die prothetische Abstimmung?",
       "options": [
-        "Ein Zielsetup mit anatomischer Zahnform, Kontaktbezügen und ästhetischer Lage.",
-        "Eine endgültige Bohrschablone ohne Zielkonstruktion.",
-        "Eine beliebige Einzelkrone ohne Bezug zum Gegenkiefer.",
-        "Ein Implantatmodell ohne Auftragsdaten."
+        "Eine beliebige Einzelkrone ohne Bezug zum Gegenkiefer",
+        "Ein Implantatmodell ohne Auftragsdaten",
+        "Ein Zielsetup mit anatomischer Zahnform, Kontaktbezügen und ästhetischer Lage",
+        "Eine endgültige Bohrschablone ohne Zielkonstruktion"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Der prothetische Zielentwurf unterstützt die gemeinsame Planung vor einer Schablonenfertigung.",
       "merksatz": "Ziel zuerst festlegen.",
       "case": 0,
@@ -141,10 +141,10 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Wie gehen die vorhandenen Datensätze in die gemeinsame Planung ein?",
       "options": [
-        "Nur die Aufnahme mit der größten Dateigröße nutzen.",
-        "Oberflächenbilder und Volumenaufnahmen unabhängig voneinander frei skalieren.",
-        "Geeignete Referenzen registrieren, Übereinstimmung prüfen und die Datenbasis mit der Praxis abstimmen.",
-        "Die Fotos statt einer Volumenaufnahme als knöcherne Messung verwenden."
+        "Oberflächenbilder und Volumenaufnahmen unabhängig voneinander frei skalieren",
+        "Die Fotos statt einer Volumenaufnahme als knöcherne Messung verwenden",
+        "Referenzen registrieren, abgleichen und abstimmen",
+        "Nur die Aufnahme mit der größten Dateigröße nutzen"
       ],
       "correct": 2,
       "explanation": "Übereinstimmende räumliche Bezüge sind für einen plausiblen Planungsvorschlag erforderlich.",
@@ -155,12 +155,12 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Welche Voraussetzung ist vor Fertigung der Schablone wesentlich?",
       "options": [
-        "Günstigstes Harz ohne Anwendungsfreigabe.",
-        "Klinisch freigegebener Plan sowie geklärtes Führungssystem und geeigneter Fertigungsprozess.",
-        "Allein die gewünschte Zahnfarbe.",
-        "Der Wunsch des Labors nach einem bestimmten Implantat ohne Abstimmung."
+        "Günstigstes Harz ohne Anwendungsfreigabe",
+        "Der Wunsch des Labors nach einem bestimmten Implantat ohne Abstimmung",
+        "Allein die gewünschte Zahnfarbe",
+        "Freigegebener Plan, Führungssystem und Fertigungsprozess"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Der Laborauftrag zur Schablone beruht auf eindeutigen Planungsvorgaben und einem geeigneten Prozess.",
       "merksatz": "Plan abgleichen und freigeben lassen.",
       "case": 0,
@@ -169,12 +169,12 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Welche Unterlage ergänzt die digitale Aufnahme zur sicheren Anschlusszuordnung?",
       "options": [
-        "Eine Messung der sichtbaren Kronenbreite.",
-        "Nur die Bezeichnung der Zahnfarbe.",
-        "Eindeutige System- und Plattformdaten sowie die passende Scanbody-Bibliothek.",
-        "Eine Bibliothek für ähnlich aussehende Scanbodies."
+        "Eine Messung der sichtbaren Kronenbreite",
+        "System, Plattform und passende Scanbody-Bibliothek",
+        "Nur die Bezeichnung der Zahnfarbe",
+        "Eine Bibliothek für ähnlich aussehende Scanbodies"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Digitale Positionsdaten benötigen eine korrekt zugeordnete Referenzkomponente.",
       "merksatz": "Bibliothek und Plattform prüfen.",
       "case": 1,
@@ -183,12 +183,12 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Wie gestaltest du den Kronenentwurf bei einem vorgegebenen Schraubenzugang?",
       "options": [
-        "Materialstärken im Bereich des Schraubenzugangs pauschal verringern.",
-        "Den Kanal unabhängig von den Freigaben zur Seite verschieben.",
-        "Zugang, Materialstärken, Kontaktflächen und Anatomie gemeinsam überprüfen.",
-        "Nur die Kauflächenfarbe ändern."
+        "Den Kanal unabhängig von den Freigaben zur Seite verschieben",
+        "Zugang, Stärke, Kontakte und Anatomie",
+        "Materialstärken im Bereich des Schraubenzugangs pauschal verringern",
+        "Nur die Kauflächenfarbe ändern"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Die Kanalgeometrie beeinflusst die Funktion und den Restquerschnitt.",
       "merksatz": "Schraubenkanal in die Planung integrieren.",
       "case": 1,
@@ -197,12 +197,12 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Welche Kontrolle ist vor Übergabe an die Praxis wichtig?",
       "options": [
-        "Nur die Herstellungszeit dokumentieren.",
-        "Sitz, Anschluss, zugänglicher Kanal, Kontaktbezüge, Haftverbund und Oberflächen prüfen.",
-        "Ausschließlich eine Polierkontrolle am sichtbaren Höcker.",
-        "Die Schraube mit beliebigem Werkzeug anziehen um Fehlpassungen auszugleichen."
+        "Sitz, Anschluss, Kanal, Kontakte, Verbund und Oberfläche",
+        "Ausschließlich eine Polierkontrolle am sichtbaren Höcker",
+        "Nur die Herstellungszeit dokumentieren",
+        "Die Schraube mit beliebigem Werkzeug anziehen um Fehlpassungen auszugleichen"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die Hybridkrone benötigt geometrische und materialbezogene Qualitätskontrollen.",
       "merksatz": "Konstruktion als Gesamtsystem prüfen.",
       "case": 1,
@@ -211,12 +211,12 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Welche Aspekte sind bei der individuellen Aufbaukontur zuerst zu bewerten?",
       "options": [
-        "Nur die maximale Breite des Aufbaus.",
-        "Ausschließlich die Höhe des Implantatkörpers ohne Zielkontur.",
-        "Eine Standardform ohne Berücksichtigung der Auftragsdaten.",
-        "Weichgewebsprofil, verfügbare Schichtstärke, Anschluss und geplante Kronenform."
+        "Eine Standardform ohne Berücksichtigung der Auftragsdaten",
+        "Nur die maximale Breite des Aufbaus",
+        "Gewebeprofil, Schichtstärke, Anschluss, Kronenform",
+        "Ausschließlich die Höhe des Implantatkörpers ohne Zielkontur"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Die individuelle Kontur benötigt Bezug zur anatomischen und prothetischen Situation.",
       "merksatz": "Aufbaukontur auf Auftrag abstimmen.",
       "case": 2,
@@ -225,10 +225,10 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Wie kann das Labor die Kontrolle möglicher Zementreste unterstützen?",
       "options": [
-        "Eine mit der Praxis abgestimmte und möglichst zugängliche Randgestaltung vorsehen.",
-        "Einen großen Zementüberschuss im Entwurf vorsehen.",
-        "Den Rand grundsätzlich möglichst tief verlegen.",
-        "Die Randlage ohne Weichgewebedaten festlegen."
+        "Klinisch abgestimmter zugänglicher Kronenrand",
+        "Den Rand grundsätzlich möglichst tief verlegen",
+        "Die Randlage ohne Weichgewebedaten festlegen",
+        "Einen großen Zementüberschuss im Entwurf vorsehen"
       ],
       "correct": 0,
       "explanation": "Zugänglichkeit und Gestaltung erleichtern die klinische Überschusskontrolle.",
@@ -239,10 +239,10 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Was ist bei der technischen Abschlusskontrolle zu prüfen?",
       "options": [
-        "Die Einheilsituation allein aus dem Modell beurteilen.",
-        "Passung zum Abutment, Rand, Kontur, Kontaktbezüge und geeignete Materialoberflächen.",
-        "Nur die Abutmentfarbe.",
-        "Ausschließlich die exakte Helligkeit des Zahns."
+        "Nur die Abutmentfarbe",
+        "Abutmentpassung, Rand, Kontur, Kontakte, Oberfläche",
+        "Die Einheilsituation allein aus dem Modell beurteilen",
+        "Ausschließlich die exakte Helligkeit des Zahns"
       ],
       "correct": 1,
       "explanation": "Technische Qualitätskontrollen unterstützen die klinische Anprobe, ersetzen sie aber nicht.",
@@ -253,10 +253,10 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Welche räumlichen Informationen sind für das Gerüst besonders wichtig?",
       "options": [
-        "Relative Positionen, Achsen und Anschlussgeometrien aller vorgesehenen Verankerungen.",
-        "Nur die Gesamtbreite des Rohlings.",
-        "Nur die durchschnittliche Höhe der Aufbauten.",
-        "Lediglich die Anzahl der Ersatzzähne."
+        "Relative Lagen, Achsen und Anschlussgeometrien",
+        "Lediglich die Anzahl der Ersatzzähne",
+        "Nur die durchschnittliche Höhe der Aufbauten",
+        "Nur die Gesamtbreite des Rohlings"
       ],
       "correct": 0,
       "explanation": "Mehrere Anschlüsse müssen in der Gesamtkonstruktion zueinander passen.",
@@ -267,12 +267,12 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Wie beurteilst du einen geplanten langen distalen Gerüstanteil?",
       "options": [
-        "Die Länge ohne statischen Bezug nach maximalem Zahnersatzumfang wählen.",
-        "Den Hebelarm durch zusätzliche Politur ausgleichen.",
-        "Die Gerüststatik wegen der Verschraubung ignorieren.",
-        "Lastangriff, Hebelwirkung, Materialquerschnitte und Auftrag mit der Praxis abstimmen."
+        "Lastangriff, Hebelwirkung, Materialquerschnitte und Auftrag mit der Praxis abstimmen",
+        "Die Gerüststatik wegen der Verschraubung ignorieren",
+        "Den Hebelarm durch zusätzliche Politur ausgleichen",
+        "Die Länge ohne statischen Bezug nach maximalem Zahnersatzumfang wählen"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Hebelwirkung und tragender Querschnitt beeinflussen die Beanspruchung.",
       "merksatz": "Statik vor Fertigung berücksichtigen.",
       "case": 3,
@@ -281,12 +281,12 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Das Gerüst wippt bei der Zwischenkontrolle auf dem verifizierten Modell. Welche Handlung folgt?",
       "options": [
-        "Nur die Verblendung dicker anlegen.",
-        "Nicht weiterfertigen; Lageübertragung, Anschluss und Gerüstgeometrie systematisch überprüfen.",
-        "Durch stärkeres Anziehen der Schrauben in die Endlage zwingen.",
-        "Das Modell ohne Nachweis auf die Brücke anpassen."
+        "Durch stärkeres Anziehen der Schrauben in die Endlage zwingen",
+        "Nur die Verblendung dicker anlegen",
+        "Fertigung stoppen; Lagedaten, Anschluss, Gerüst prüfen",
+        "Das Modell ohne Nachweis auf die Brücke anpassen"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Wippen kann eine Fehlpassung anzeigen, die vor Endfertigung geklärt werden muss.",
       "merksatz": "Erzwungener Sitz ist kein Passungsnachweis.",
       "case": 3,
@@ -295,12 +295,12 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Was muss vor Auswahl der Matrizen geklärt sein?",
       "options": [
-        "Nur der optische Farbton des Einsatzes.",
-        "Ausschließlich die größte verfügbare Haltekraft.",
-        "Ankersystem, vorgesehene Funktion, Platz und geeignete kompatible Einsätze.",
-        "Jede Matrize desselben Durchmessers ohne Systemprüfung."
+        "Jede Matrize desselben Durchmessers ohne Systemprüfung",
+        "Nur der optische Farbton des Einsatzes",
+        "Ausschließlich die größte verfügbare Haltekraft",
+        "Ankersystem, vorgesehene Funktion, Platz und geeignete kompatible Einsätze"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Die Retentionselemente müssen zum vorgesehenen Konzept passen.",
       "merksatz": "Matrizen systembezogen auswählen.",
       "case": 4,
@@ -309,12 +309,12 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Welche konstruktive Anforderung betrifft den Prothesenkunststoff um die Gehäuse?",
       "options": [
-        "Ausreichende, vorgesehene Materialquerschnitte und funktionelle Integration ohne blockierte Anschlüsse.",
-        "Kunststoff in sämtlichen Funktionsräumen der Matrize.",
-        "Eine starre Verbindung des gesamten herausnehmbaren Anteils mit den Implantaten.",
-        "Ein besonders dünner Rand unabhängig von Belastung."
+        "Ein besonders dünner Rand unabhängig von Belastung",
+        "Eine starre Verbindung des gesamten herausnehmbaren Anteils mit den Implantaten",
+        "Kunststoff in sämtlichen Funktionsräumen der Matrize",
+        "Tragfähige Querschnitte mit freien Anschlüssen"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Platz und Werkstoffquerschnitte müssen mit den Systemteilen abgestimmt werden.",
       "merksatz": "Gehäuseumgebung auf Stabilität und Funktion prüfen.",
       "case": 4,
@@ -323,12 +323,12 @@ window.TRAININGS["lf12-praxis"] = {
     {
       "question": "Welche Prüfung ist nach Fertigstellung für die geplante Wartbarkeit besonders nützlich?",
       "options": [
-        "Dauerhaftes Verkleben aller Retentionseinsätze.",
-        "Nur die Farbübereinstimmung der Prothesenzähne.",
-        "Verzicht auf Dokumentation bei konfektionierten Komponenten.",
-        "Reproduzierbare Entnahme, vorgesehener Halt, zugängliche Bauteile und dokumentierte Systemdaten."
+        "Dauerhaftes Verkleben aller Retentionseinsätze",
+        "Entnahme, Sollhalt, Bauteilzugang und Systemdaten",
+        "Verzicht auf Dokumentation bei konfektionierten Komponenten",
+        "Nur die Farbübereinstimmung der Prothesenzähne"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Die technische Dokumentation unterstützt späteren Austausch und Pflege.",
       "merksatz": "Wartbarkeit bei Abgabe sichern.",
       "case": 4,

@@ -1,5 +1,5 @@
-window.PRUEFUNGEN=window.PRUEFUNGEN||{};
-window.PRUEFUNGEN.lf01={
+window.PRUEFUNGEN = window.PRUEFUNGEN || {};
+window.PRUEFUNGEN["lf01"] = {
   "title": "LF 1 – Arbeitsunterlagen erstellen",
   "questions": [
     {
@@ -7,11 +7,11 @@ window.PRUEFUNGEN.lf01={
       "question": "Was bedeckt die anatomische Zahnwurzel?",
       "options": [
         "Schmelz",
-        "Wurzelzement",
+        "Gingiva",
         "Pulpa",
-        "Gingiva"
+        "Wurzelzement"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Wurzelzement bedeckt das Wurzeldentin."
     },
     {
@@ -19,47 +19,47 @@ window.PRUEFUNGEN.lf01={
       "question": "Welcher bleibende Zahn ist 47?",
       "options": [
         "Unterer linker zweiter Molar",
-        "Oberer rechter zweiter Molar",
         "Unterer rechter erster Molar",
-        "Unterer rechter zweiter Molar"
+        "UK rechts, zweiter Molar",
+        "Oberer rechter zweiter Molar"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Quadrant 4, Zahn 7."
     },
     {
       "category": "Anatomie",
       "question": "Welche Fläche zeigt zur Mitte des Zahnbogens?",
       "options": [
-        "Mesial",
-        "Distal",
         "Vestibulär",
+        "Distal",
+        "Mesial",
         "Lingual"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Mesial ist zur Mitte gerichtet."
     },
     {
       "category": "Anatomie",
       "question": "Welche Struktur enthält Gefäße und Nerven?",
       "options": [
-        "Schmelz",
         "Zement",
         "Pulpa",
-        "Schmelzoberhäutchen"
+        "Schmelzoberhäutchen",
+        "Schmelz"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Die Pulpa ist das gefäß- und nervenführende Weichgewebe."
     },
     {
       "category": "Anatomie",
       "question": "Erster oberer rechter Milchmolar im FDI-Schema?",
       "options": [
+        "64",
         "14",
         "54",
-        "64",
         "55"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Quadrant 5, Zahn 4."
     },
     {
@@ -67,47 +67,47 @@ window.PRUEFUNGEN.lf01={
       "question": "Welcher Gips ist Hartgips?",
       "options": [
         "Typ I",
+        "Typ III",
         "Typ II",
-        "Typ IV",
-        "Typ III"
+        "Typ IV"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Typ III ist Dentalhartgips."
     },
     {
       "category": "Werkstoffkunde",
       "question": "Welche Reaktion findet beim Gipsabbinden statt?",
       "options": [
-        "Exotherme Hydratation",
         "Metalloxidation",
-        "Lichtpolymerisation",
-        "Endotherme Verdampfung"
+        "Exotherme Hydratation",
+        "Endotherme Verdampfung",
+        "Lichtpolymerisation"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Dihydrat entsteht unter Wärmefreisetzung."
     },
     {
       "category": "Werkstoffkunde",
       "question": "Typ V gegenüber Typ IV: welche Eigenschaft?",
       "options": [
-        "Geringere Festigkeit",
+        "Keine Wasseraufnahme",
+        "Stärkere Abbindeexpansion",
         "Keine Expansion",
-        "Höhere Abbindeexpansion",
-        "Keine Wasseraufnahme"
+        "Geringere Festigkeit"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Typ V ist Superhartgips mit erhöhter Expansion."
     },
     {
       "category": "Werkstoffkunde",
       "question": "Zu welcher Gruppe gehört Alginat?",
       "options": [
+        "Irreversibles Hydrokolloid",
         "Reversible Hydrocolloide",
-        "Irreversible Hydrocolloide",
-        "Thermoplastische Wachse",
-        "Metalle"
+        "Metalle",
+        "Thermoplastische Wachse"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Alginat bildet ein irreversibles Gel."
     },
     {
@@ -115,23 +115,23 @@ window.PRUEFUNGEN.lf01={
       "question": "Was ermöglicht Entnahme aus Unterschnitten?",
       "options": [
         "Sprödigkeit",
-        "Wärmeleitfähigkeit",
         "Elektrische Leitfähigkeit",
-        "Elastische Verformbarkeit"
+        "Elastizität",
+        "Wärmeleitfähigkeit"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Das Material verformt sich und stellt sich zurück."
     },
     {
       "category": "Modellherstellung",
       "question": "Funktion des Modellsockels?",
       "options": [
-        "Stabile Aufstellung und Handhabung",
-        "Zahnstellung ändern",
         "Farbe bestimmen",
-        "Bisslage erhöhen"
+        "Zahnstellung ändern",
+        "Bisslage erhöhen",
+        "Stabiler Stand"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Der Sockel stabilisiert das Modell."
     },
     {
@@ -140,22 +140,22 @@ window.PRUEFUNGEN.lf01={
       "options": [
         "Farbe einstellen",
         "Desinfektion ersetzen",
-        "Reproduzierbare Eigenschaften",
-        "Abbindezeit aufheben"
+        "Abbindezeit aufheben",
+        "Reproduzierbarkeit"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Dosierung beeinflusst Festigkeit, Fließen und Expansion."
     },
     {
       "category": "Modellherstellung",
       "question": "Aufgabe eines Sägemodells?",
       "options": [
-        "Registrat ersetzen",
-        "Einzelne Segmente entnehmen",
         "Grenze verändern",
+        "Registrat ersetzen",
+        "Entnehmbare Einzelsegmente",
         "Farbe bestimmen"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Segmente ermöglichen Zugang zu präparierten Zähnen."
     },
     {
@@ -165,7 +165,7 @@ window.PRUEFUNGEN.lf01={
         "Große Beweglichkeit",
         "Unkontrollierte Drehbarkeit",
         "Weicher Gips",
-        "Reproduzierbare Positionierung"
+        "Wiederholgenaue Lage"
       ],
       "correct": 3,
       "explanation": "Der Stumpf muss wiederholt gleich positioniert werden."
@@ -174,72 +174,72 @@ window.PRUEFUNGEN.lf01={
       "category": "Modellherstellung",
       "question": "Wann darf entformt werden?",
       "options": [
-        "Nach ausreichender Erhärtung gemäß Hersteller",
-        "Sofort",
         "Bei glänzender Oberfläche",
-        "Immer nach zwei Minuten"
+        "Nach Erhärtung laut Vorgabe",
+        "Immer nach zwei Minuten",
+        "Sofort"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Erhärtung vermindert Bruchgefahr."
     },
     {
       "category": "Kieferfunktion",
       "question": "Wie heißt Unterkiefervorschub?",
       "options": [
+        "Protrusion",
         "Retrusion",
         "Laterotrusion",
-        "Protrusion",
         "Intrusion"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Protrusion ist Bewegung nach vorne."
     },
     {
       "category": "Kieferfunktion",
       "question": "Aufgabe eines Gesichtsbogens?",
       "options": [
+        "OK-Lage zur Referenzachse",
+        "Wurzellänge messen",
         "Gipsfestigkeit bestimmen",
-        "Oberkieferrelation zu Referenzachse übertragen",
-        "Farbe bestimmen",
-        "Wurzellänge messen"
+        "Farbe bestimmen"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Er unterstützt schädelbezogene Modellmontage."
     },
     {
       "category": "Kieferfunktion",
       "question": "Zahnkontakte bei Unterkieferbewegung?",
       "options": [
-        "Statische Okklusion",
-        "Approximalrelation",
+        "Dynamische Okklusion",
         "Vertikale Dimension",
-        "Dynamische Okklusion"
+        "Statische Okklusion",
+        "Approximalrelation"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Dynamische Okklusion beschreibt Bewegungskontakte."
     },
     {
       "category": "Hygiene",
       "question": "Was bei Desinfektionsmittelauswahl prüfen?",
       "options": [
-        "Materialverträglichkeit und Wirkungsspektrum",
         "Geruch",
         "Verpackungsgröße",
-        "Modellfarbe"
+        "Modellfarbe",
+        "Verträglichkeit und Wirkspektrum"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Das Mittel muss wirksam und verträglich sein."
     },
     {
       "category": "Hygiene",
       "question": "Warum saubere und kontaminierte Bereiche trennen?",
       "options": [
-        "Abbindezeit ändern",
         "Festigkeit erhöhen",
-        "Keimverschleppung vermeiden",
-        "Farbe verbessern"
+        "Keimverschleppung verhindern",
+        "Farbe verbessern",
+        "Abbindezeit ändern"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Trennung vermindert Kreuzkontamination."
     },
     {
@@ -247,33 +247,33 @@ window.PRUEFUNGEN.lf01={
       "question": "Was hat Vorrang vor ausschließlich persönlichem Atemschutz?",
       "options": [
         "Verpackung öffnen",
-        "Technische Stauberfassung",
+        "Druckluft",
         "Drehzahl erhöhen",
-        "Druckluft"
+        "Staubabsaugung"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Technische Maßnahmen haben nach TOP Vorrang."
     },
     {
       "category": "Qualitätssicherung",
       "question": "Warum Chargennummer dokumentieren?",
       "options": [
-        "Zahnnummer bestimmen",
+        "Rückverfolgbarkeit",
         "Bisshöhe berechnen",
         "Material ändern",
-        "Rückverfolgbarkeit"
+        "Zahnnummer bestimmen"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Chargen ermöglichen Rückverfolgung."
     },
     {
       "category": "Digitale Arbeitsunterlagen",
       "question": "Was bedeutet Richtigkeit einer Messung?",
       "options": [
-        "Nähe des mittleren Messwerts zum Referenzwert",
+        "Messmittelwert nahe Referenzwert",
         "Dateigröße",
-        "Kopienzahl",
-        "Bildschirmfarbe"
+        "Bildschirmfarbe",
+        "Kopienzahl"
       ],
       "correct": 0,
       "explanation": "Richtigkeit beschreibt Übereinstimmung mit Referenzwert."
@@ -282,84 +282,84 @@ window.PRUEFUNGEN.lf01={
       "category": "Digitale Arbeitsunterlagen",
       "question": "Welche Formate können Farbinformationen enthalten?",
       "options": [
-        "TXT und CSV",
         "Nur STL",
-        "PLY und OBJ mit geeigneten Zusatzinformationen",
-        "MP3 und WAV"
+        "MP3 und WAV",
+        "TXT und CSV",
+        "PLY/OBJ mit Zusatzdaten"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "PLY kann Farben speichern, OBJ kann Material- und Texturdateien nutzen."
     },
     {
       "category": "Fachrechnen",
       "question": "24 ml Wasser pro 100 g Gips. Wasser für 350 g?",
       "options": [
-        "72 ml",
         "84 ml",
         "96 ml",
-        "108 ml"
+        "108 ml",
+        "72 ml"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "350 × 24 / 100 = 84 ml."
     },
     {
       "category": "Fachrechnen",
       "question": "75 mm Modell, Expansion 0,08 %. Zunahme?",
       "options": [
-        "0,006 mm",
         "0,08 mm",
-        "0,60 mm",
-        "0,06 mm"
+        "0,006 mm",
+        "0,06 mm",
+        "0,60 mm"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "75 × 0,08 / 100 = 0,06 mm."
     },
     {
       "category": "Fachrechnen",
       "question": "10 kg Gips kosten 68 €. Kosten für 250 g?",
       "options": [
-        "1,70 €",
-        "2,50 €",
+        "6,80 €",
         "3,40 €",
-        "6,80 €"
+        "1,70 €",
+        "2,50 €"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "68 / 10000 × 250 = 1,70 €."
     },
     {
       "category": "Fehleranalyse",
       "question": "Hohlraum an Modellhöcker. Ursache?",
       "options": [
-        "Zahnanzahl",
         "Patientenkennzeichnung",
-        "Luft zwischen Gips und Abformung",
-        "Archivierung"
+        "Lufteinschlüsse",
+        "Archivierung",
+        "Zahnanzahl"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Luft verhindert vollständiges Ausfüllen."
     },
     {
       "category": "Fehleranalyse",
       "question": "Stumpf erreicht ursprüngliche Position nicht. Was prüfen?",
       "options": [
+        "Verschmutzte oder beschädigte Positionierflächen",
         "Auftragsfarbe",
-        "Verschmutzung und Schäden an Positionierungsflächen",
         "Beleuchtung",
         "Gegenkieferzahnnummer"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Reste oder Schäden behindern Positionierung."
     },
     {
       "category": "Qualitätssicherung",
       "question": "Relevante Modellstruktur nicht zuverlässig rekonstruierbar. Was tun?",
       "options": [
-        "Verschweigen",
         "Nach Gefühl ergänzen",
+        "Fertigung stoppen und Arbeitsgrundlage klären",
         "Freigeben",
-        "Stoppen und neue zuverlässige Arbeitsgrundlage anfordern"
+        "Verschweigen"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Fehlerhafte Unterlagen dürfen nicht als korrekt freigegeben werden."
     }
   ]

@@ -5,12 +5,12 @@ window.TRAININGS["lf2-fehleranalyse"] = {
     {
       "question": "Welche Ursache kommt besonders infrage?",
       "options": [
-        "Veränderung der sagittalen Gelenkbahnneigung",
+        "Veränderung der eingestellten Bennett-Führung",
         "Veränderung der horizontalen Kondylendistanz",
-        "Veränderung der Modellposition beim Abbinden",
-        "Veränderung der eingestellten Bennett-Führung"
+        "Veränderung der sagittalen Gelenkbahnneigung",
+        "Veränderung der Modellposition beim Abbinden"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Expansion oder unzureichende Fixierung können die Modellposition verändern.",
       "merksatz": "Stiftposition kontrollieren.",
       "case": 0,
@@ -21,8 +21,8 @@ window.TRAININGS["lf2-fehleranalyse"] = {
       "question": "Welche Maßnahme ist bei bestätigtem Montagefehler fachgerecht?",
       "options": [
         "Modellmontage anhand des Registrats erneuern",
-        "Inzisalstiftposition an den Abstand anpassen",
         "Gelenkbahnneigung an die Modellposition anpassen",
+        "Inzisalstiftposition an den Abstand anpassen",
         "Führungstellerposition entsprechend verändern"
       ],
       "correct": 0,
@@ -35,12 +35,12 @@ window.TRAININGS["lf2-fehleranalyse"] = {
     {
       "question": "Welche Maßnahmen vermindern das Risiko?",
       "options": [
-        "Fließfähiger Gips und erhöhter Schließdruck",
-        "Schnell abbindender Gips und frühe Registratentnahme",
+        "Expansionsarmer Gips und stabile Modellfixierung",
         "Wasserreicher Gips und bewegliche Modellfixierung",
-        "Expansionsarmer Gips und stabile Modellfixierung"
+        "Schnell abbindender Gips und frühe Registratentnahme",
+        "Fließfähiger Gips und erhöhter Schließdruck"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Expansionsarmer Gips und spannungsarme Fixierung vermindern Lageänderungen.",
       "merksatz": "Geringe Expansion und sichere Fixierung.",
       "case": 0,
@@ -50,12 +50,12 @@ window.TRAININGS["lf2-fehleranalyse"] = {
     {
       "question": "Welche Voraussetzung ist nicht erfüllt?",
       "options": [
-        "Reproduzierbarkeit der mechanischen Gelenkführung",
-        "Reproduzierbarkeit der räumlichen Kieferzuordnung",
+        "Reproduzierbarkeit der horizontalen Kondylenbewegung",
         "Reproduzierbarkeit der eingestellten Inzisalführung",
-        "Reproduzierbarkeit der horizontalen Kondylenbewegung"
+        "Reproduzierbarkeit der räumlichen Kieferzuordnung",
+        "Reproduzierbarkeit der mechanischen Gelenkführung"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Unterschiedliche Sitzpositionen verhindern die eindeutige Zuordnung.",
       "merksatz": "Registrate müssen eindeutig sitzen.",
       "case": 1,
@@ -66,11 +66,11 @@ window.TRAININGS["lf2-fehleranalyse"] = {
       "question": "Wie gehst du vor?",
       "options": [
         "Registrat erwärmen und an die Modelle anformen",
-        "Registrat durch zusätzlichen Schließdruck positionieren",
         "Registratsitz prüfen und Unstimmigkeiten fachlich klären",
+        "Registrat durch zusätzlichen Schließdruck positionieren",
         "Registrat anhand der Zahnkontakte beschleifen"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Passung und Schäden prüfen, bei Unklarheit die Praxis einbeziehen.",
       "merksatz": "Kieferrelation nicht eigenmächtig verändern.",
       "case": 1,
@@ -80,12 +80,12 @@ window.TRAININGS["lf2-fehleranalyse"] = {
     {
       "question": "Welche Kontrolle erfolgt vor der Montage?",
       "options": [
-        "Registratpassung durch wiederholtes Aufsetzen kontrollieren",
-        "Registratstärke durch wiederholtes Zusammendrücken kontrollieren",
         "Registratform durch wiederholtes Erwärmen kontrollieren",
-        "Registratelastizität durch wiederholtes Verbiegen kontrollieren"
+        "Registratelastizität durch wiederholtes Verbiegen kontrollieren",
+        "Registratstärke durch wiederholtes Zusammendrücken kontrollieren",
+        "Registratpassung durch wiederholtes Aufsetzen kontrollieren"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Spannungsfreies Aufsetzen prüft die Reproduzierbarkeit.",
       "merksatz": "Wiederholbare Passung schafft Sicherheit.",
       "case": 1,
@@ -95,12 +95,12 @@ window.TRAININGS["lf2-fehleranalyse"] = {
     {
       "question": "Welche Auswirkung kann die zu steile Einstellung haben?",
       "options": [
-        "Geringere Seitenzahntrennung während der Protrusion",
+        "Größere Seitenzahntrennung während der Protrusion",
         "Geringere Frontzahnhöhe in der Schlussposition",
-        "Größere Modellbreite während der Protrusion",
-        "Größere Seitenzahntrennung während der Protrusion"
+        "Geringere Seitenzahntrennung während der Protrusion",
+        "Größere Modellbreite während der Protrusion"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Bei gleicher horizontaler Bewegung nimmt die vertikale Komponente zu.",
       "merksatz": "Steilere Bahn verstärkt die Abwärtsführung.",
       "case": 2,
@@ -110,10 +110,10 @@ window.TRAININGS["lf2-fehleranalyse"] = {
     {
       "question": "Welche Korrektur ist erforderlich?",
       "options": [
-        "Inzisalführung an die Gelenkbahnwerte anpassen",
-        "Gelenkbahnwerte auf die Systemwerte einstellen",
         "Modellposition an die Gelenkbahnwerte anpassen",
-        "Höckerneigungen auf die Bewegungsbahnen abstimmen"
+        "Gelenkbahnwerte auf die Systemwerte einstellen",
+        "Höckerneigungen auf die Bewegungsbahnen abstimmen",
+        "Inzisalführung an die Gelenkbahnwerte anpassen"
       ],
       "correct": 1,
       "explanation": "Auf 30° korrigieren und dynamische Kontakte erneut prüfen.",
@@ -126,9 +126,9 @@ window.TRAININGS["lf2-fehleranalyse"] = {
       "question": "Wie verhinderst du Einstellungsfehler?",
       "options": [
         "Gelenkbahnwerte anhand der Zahnformen ableiten",
-        "Gelenkbahnwerte anhand der Modellkontakte verändern",
+        "Gelenkbahnwerte anhand der Registratstärke bestimmen",
         "Gelenkbahnwerte anhand der Systemvorgaben kontrollieren",
-        "Gelenkbahnwerte anhand der Registratstärke bestimmen"
+        "Gelenkbahnwerte anhand der Modellkontakte verändern"
       ],
       "correct": 2,
       "explanation": "Systematische Parameterkontrolle verhindert falsche Einstellungen.",
@@ -156,11 +156,11 @@ window.TRAININGS["lf2-fehleranalyse"] = {
       "question": "Wie wiederholst du die Prüfung?",
       "options": [
         "Markierungen mit stärkerem Schließdruck ergänzen",
-        "Markierungen mit dickerer Folie ergänzen",
         "Markierungen durch zusätzliche Bewegungen erweitern",
-        "Markierungen entfernen und getrennt neu erfassen"
+        "Markierungen entfernen und getrennt neu erfassen",
+        "Markierungen mit dickerer Folie ergänzen"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Statische und dynamische Kontakte getrennt mit unterschiedlichen Farben erfassen.",
       "merksatz": "Markierungen nachvollziehbar halten.",
       "case": 3,
@@ -170,10 +170,10 @@ window.TRAININGS["lf2-fehleranalyse"] = {
     {
       "question": "Welche Farbzuordnung ist sinnvoll?",
       "options": [
-        "Nach Oberkiefer und Unterkiefer",
+        "Nach rechten und linken Zahnreihen",
         "Nach statischer und dynamischer Okklusion",
         "Nach Frontzähnen und Seitenzähnen",
-        "Nach rechten und linken Zahnreihen"
+        "Nach Oberkiefer und Unterkiefer"
       ],
       "correct": 1,
       "explanation": "Dokumentierte Farben erleichtern die getrennte Beurteilung.",
@@ -185,12 +185,12 @@ window.TRAININGS["lf2-fehleranalyse"] = {
     {
       "question": "Welche Ursache ist vorrangig zu untersuchen?",
       "options": [
-        "Fehlerhafte virtuelle Kondylendistanz",
         "Fehlerhafte virtuelle Inzisalführung",
-        "Fehlerhafte räumliche Kieferzuordnung",
-        "Fehlerhafte virtuelle Gelenkbahnneigung"
+        "Fehlerhafte virtuelle Kondylendistanz",
+        "Fehlerhafte virtuelle Gelenkbahnneigung",
+        "Fehlerhafte räumliche Kieferzuordnung"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Auch korrekte Einzelmodelle können falsch zugeordnet sein.",
       "merksatz": "Einzelmodelle und Biss getrennt prüfen.",
       "case": 4,
@@ -200,12 +200,12 @@ window.TRAININGS["lf2-fehleranalyse"] = {
     {
       "question": "Welche Maßnahme ist sinnvoll?",
       "options": [
-        "Bissscandaten prüfen und Kieferzuordnung erneuern",
         "Zahnoberflächen reduzieren und Kontaktflächen anpassen",
         "Gelenkbahnwerte verändern und Bewegungsparameter korrigieren",
+        "Bissscandaten prüfen und Kieferzuordnung erneuern",
         "Inzisalführung verändern und virtuelle Bisshöhe vergrößern"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Bei unzureichenden Daten kann eine erneute Erfassung erforderlich sein.",
       "merksatz": "Ausgangsdaten statt Zahnformen korrigieren.",
       "case": 4,
@@ -215,12 +215,12 @@ window.TRAININGS["lf2-fehleranalyse"] = {
     {
       "question": "Welche Qualitätskontrolle erfolgt vor der Simulation?",
       "options": [
-        "Darstellungsfarben, Dateigrößen und Oberflächentexturen",
-        "Modellvolumen, Sockelhöhen und Zahnreihenlängen",
         "Kronenbreiten, Zahnfarben und Darstellungsmaßstäbe",
-        "Scanqualität, Kieferzuordnung und statische Kontakte"
+        "Scanqualität, Kieferzuordnung und statische Kontakte",
+        "Modellvolumen, Sockelhöhen und Zahnreihenlängen",
+        "Darstellungsfarben, Dateigrößen und Oberflächentexturen"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Erst plausible Ausgangsdaten erlauben eine sinnvolle dynamische Beurteilung.",
       "merksatz": "Digitale Ausgangsdaten kontrollieren.",
       "case": 4,

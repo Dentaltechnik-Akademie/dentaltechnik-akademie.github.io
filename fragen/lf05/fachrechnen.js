@@ -43,11 +43,11 @@ window.TRAININGS["lf5-rechnen"] = {
       "question": "Wie groß ist die geometrische Reserve?",
       "options": [
         "1,50 mm",
-        "0,40 mm",
         "0,60 mm",
-        "3,00 mm"
+        "3,00 mm",
+        "0,40 mm"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Die Differenz ergibt die rechnerische Reserve. Weitere Anforderungen sind separat zu prüfen.",
       "merksatz": "Reserve = verfügbarer Raum minus Vorgabe.",
       "title": "Platzreserve",
@@ -70,12 +70,12 @@ window.TRAININGS["lf5-rechnen"] = {
     {
       "question": "Welche Materialstärke und Reserve verbleiben?",
       "options": [
-        "1,43 mm; Reserve 0,43 mm",
-        "0,97 mm; Unterschreitung 0,03 mm",
         "1,17 mm; Reserve 0,17 mm",
-        "1,07 mm; Reserve 0,07 mm"
+        "1,43 mm; Reserve 0,43 mm",
+        "1,07 mm; Reserve 0,07 mm",
+        "0,97 mm; Unterschreitung 0,03 mm"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Die berechnete Stelle liegt noch 0,07 mm über der beispielhaften Mindeststärke.",
       "merksatz": "Nach Korrektur erneut messen.",
       "title": "Materialstärke nach Korrektur",
@@ -102,12 +102,12 @@ window.TRAININGS["lf5-rechnen"] = {
     {
       "question": "Welche Länge ergibt sich rechnerisch?",
       "options": [
-        "10,05 mm",
         "9,50 mm",
         "9,95 mm",
-        "9,995 mm"
+        "9,995 mm",
+        "10,05 mm"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Eine Schrumpfung verringert das Ausgangsmaß um 0,05 mm.",
       "merksatz": "Endmaß = Anfangsmaß × Schrumpfungsfaktor.",
       "title": "Lineare Schrumpfung",
@@ -130,12 +130,12 @@ window.TRAININGS["lf5-rechnen"] = {
     {
       "question": "Wie groß muss das Ausgangsmaß sein?",
       "options": [
-        "10,10 mm",
         "9,90 mm",
+        "11,00 mm",
         "10,01 mm",
-        "11,00 mm"
+        "10,10 mm"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Zur Rückrechnung wird das gewünschte Endmaß durch den Restfaktor geteilt.",
       "merksatz": "Rückrechnung: Zielmaß durch Restfaktor.",
       "title": "Kompensiertes Ausgangsmaß",
@@ -158,12 +158,12 @@ window.TRAININGS["lf5-rechnen"] = {
     {
       "question": "Welche Masse ergibt sich?",
       "options": [
-        "0,533 g",
+        "0,432 g",
         "1,380 g",
         "0,900 g",
-        "0,432 g"
+        "0,533 g"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Masse ist das Produkt aus Volumen und Dichte.",
       "merksatz": "Masse = Dichte mal Volumen.",
       "title": "Modellierwachsmasse",
@@ -186,10 +186,10 @@ window.TRAININGS["lf5-rechnen"] = {
     {
       "question": "Wie viel Wachs wird eingeplant?",
       "options": [
-        "1,20 g",
         "0,68 g",
+        "0,95 g",
         "0,92 g",
-        "0,95 g"
+        "1,20 g"
       ],
       "correct": 2,
       "explanation": "Der Zuschlag bezieht sich auf den angegebenen Nettobedarf.",
@@ -214,12 +214,12 @@ window.TRAININGS["lf5-rechnen"] = {
     {
       "question": "Wie groß ist der Abstand in Millimetern?",
       "options": [
-        "0,008 mm",
-        "0,08 mm",
         "0,80 mm",
-        "8,00 mm"
+        "0,008 mm",
+        "8,00 mm",
+        "0,08 mm"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Beim Umrechnen von Mikrometern in Millimeter wird durch 1000 geteilt.",
       "merksatz": "µm in mm: durch 1000.",
       "title": "Umrechnung des Abstands",
@@ -243,9 +243,9 @@ window.TRAININGS["lf5-rechnen"] = {
       "question": "Um wie viel liegt der Prüfwert über dem Vergleichswert?",
       "options": [
         "50 µm",
+        "58 µm",
         "70 µm",
-        "190 µm",
-        "58 µm"
+        "190 µm"
       ],
       "correct": 0,
       "explanation": "Nur Werte mit derselben Einheit lassen sich direkt subtrahieren.",
@@ -270,9 +270,9 @@ window.TRAININGS["lf5-rechnen"] = {
     {
       "question": "Wie hoch sind die Verbrauchskosten?",
       "options": [
-        "5,40 €",
-        "1,08 €",
         "12,00 €",
+        "1,08 €",
+        "5,40 €",
         "0,90 €"
       ],
       "correct": 1,
@@ -303,9 +303,9 @@ window.TRAININGS["lf5-rechnen"] = {
       "question": "Wie hoch sind Arbeits- und Materialkosten zusammen?",
       "options": [
         "36,40 €",
-        "41,90 €",
         "54,40 €",
-        "30,00 €"
+        "30,00 €",
+        "41,90 €"
       ],
       "correct": 0,
       "explanation": "Minuten müssen für die Multiplikation mit einem Stundensatz in Stunden umgerechnet werden.",

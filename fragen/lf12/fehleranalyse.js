@@ -127,12 +127,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Welche Ursache muss zuerst untersucht werden?",
       "options": [
-        "Die Größe des Dateinamens.",
-        "Die zu helle Zahnfarbe der CAD-Darstellung.",
-        "Eine fehlerhafte Zuordnung zwischen erfasstem Scanbody und digitaler Bibliothek.",
-        "Ein beliebig angenommener Materialfehler der späteren Keramik."
+        "Die Größe des Dateinamens",
+        "Falsche Scanbody-Bibliothekszuordnung",
+        "Die zu helle Zahnfarbe der CAD-Darstellung",
+        "Ein beliebig angenommener Materialfehler der späteren Keramik"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Die Referenzzuordnung bestimmt Position und Orientierung des Anschlusses.",
       "merksatz": "Identität vor Geometriekorrektur klären.",
       "case": 0,
@@ -142,12 +142,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Wie wird eine geeignete Korrektur eingeleitet?",
       "options": [
-        "Tatsächlich verwendeten Scanbody und Plattform mit der Praxis klären, passende Daten zuordnen und neu prüfen.",
-        "Das verifizierte Modell nach der fehlerhaften Krone verändern.",
-        "Die gesamte Zahnkontur unabhängig von den Anschlussdaten skalieren.",
-        "Die Anschlussrotation nach Augenmaß ändern."
+        "Die Anschlussrotation nach Augenmaß ändern",
+        "Die gesamte Zahnkontur unabhängig von den Anschlussdaten skalieren",
+        "Scanbody und Plattform abklären, Bibliothek richtig zuordnen",
+        "Das verifizierte Modell nach der fehlerhaften Krone verändern"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Die Korrektur muss auf belastbaren Referenzdaten beruhen.",
       "merksatz": "Richtige Referenz statt Schätzung.",
       "case": 0,
@@ -157,10 +157,10 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Welche vorbeugende Kontrolle schützt vor Wiederholung?",
       "options": [
-        "Artikelnummer, Plattform, Bibliotheksversion und Registrierung vor Konstruktion dokumentiert abgleichen.",
-        "Jede Bibliothek ohne Bezeichnung einsetzen.",
-        "Nur die Bildschirmfarbdarstellung kontrollieren.",
-        "Die Datenprüfung auf die fertige Krone verschieben."
+        "Artikelnummer, Plattform, Bibliotheksversion und Registrierung vor Konstruktion dokumentiert abgleichen",
+        "Die Datenprüfung auf die fertige Krone verschieben",
+        "Jede Bibliothek ohne Bezeichnung einsetzen",
+        "Nur die Bildschirmfarbdarstellung kontrollieren"
       ],
       "correct": 0,
       "explanation": "Eine eindeutige Systemzuordnung gehört zum digitalen Eingangskontrollprozess.",
@@ -172,12 +172,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Welche Fehlergruppe ist zunächst naheliegend?",
       "options": [
-        "Ausschließlich eine falsche Zahnfarbe.",
-        "Eine sichere klinische Fehlposition des Implantats ohne Befund.",
-        "Abweichungen an Stützflächen, Fertigungsverzug, Nachbearbeitung oder zugrunde liegenden Modell- und Scandaten.",
-        "Eine falsche Beschriftung der Transportbox als alleinige Ursache."
+        "Eine sichere klinische Fehlposition des Implantats ohne Befund",
+        "Abweichungen an Stützflächen, Fertigungsverzug, Nachbearbeitung oder zugrunde liegenden Modell- und Scandaten",
+        "Eine falsche Beschriftung der Transportbox als alleinige Ursache",
+        "Ausschließlich eine falsche Zahnfarbe"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Die reproduzierbare Endlage kann durch mehrere Glieder der Daten- und Prozesskette beeinträchtigt sein.",
       "merksatz": "Sitzabweichung systematisch eingrenzen.",
       "case": 1,
@@ -187,12 +187,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Was ist bei einer nicht reproduzierbar sitzenden Schablone fachgerecht?",
       "options": [
-        "Trotz Kippelns zum Einsatz freigeben.",
-        "Stützflächen blind abschleifen, bis die Schablone locker sitzt.",
-        "Die Freigabe durch zusätzliche Farbdokumentation ersetzen.",
-        "Sperren, Abweichung analysieren und eine korrigierte, erneut verifizierte Schablone anfertigen."
+        "Die Freigabe durch zusätzliche Farbdokumentation ersetzen",
+        "Stützflächen blind abschleifen, bis die Schablone locker sitzt",
+        "Freigabe zurückstellen, Ursache prüfen, korrigierte Schablone verifizieren",
+        "Trotz Kippelns zum Einsatz freigeben"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Die planbezogene Funktion erfordert eine verifizierte Schablone.",
       "merksatz": "Instabile Schablone nicht freigeben.",
       "case": 1,
@@ -202,12 +202,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Welche Maßnahme unterstützt die Qualität des nächsten Auftrags?",
       "options": [
-        "Material- und Prozessfreigaben, Datensatzversion sowie Sitzkontrolle nachvollziehbar dokumentieren.",
-        "Modellkontrollen nur bei sichtbarem Bruch durchführen.",
-        "Nachbearbeitung unabhängig von Materialangaben vereinheitlichen.",
-        "Nur die Druckdauer vergleichen."
+        "Nachbearbeitung unabhängig von Materialangaben vereinheitlichen",
+        "Material, Prozess, Version und Sitzprüfung dokumentieren",
+        "Modellkontrollen nur bei sichtbarem Bruch durchführen",
+        "Nur die Druckdauer vergleichen"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Dokumentierte Prozesskontrolle erleichtert die Ursachenanalyse.",
       "merksatz": "Prozess und Endkontrolle verbinden.",
       "case": 1,
@@ -217,12 +217,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Welches konstruktive Risiko ist zu beurteilen?",
       "options": [
-        "Eine sichere Diagnose von Periimplantitis allein aus der Kontur.",
-        "Eine zwangsläufig fehlerhafte Farbe des Implantatkörpers.",
-        "Erschwerte Überschusskontrolle und Pflege sowie Abweichung vom geplanten Gewebeprofil.",
-        "Eine ausschließlich zu geringe Schraubenvorspannung."
+        "Pflege- und Zementkontrolle, falsches Gewebeprofil",
+        "Eine sichere Diagnose von Periimplantitis allein aus der Kontur",
+        "Eine zwangsläufig fehlerhafte Farbe des Implantatkörpers",
+        "Eine ausschließlich zu geringe Schraubenvorspannung"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Rand- und Konturgestaltung beeinflussen den Pflegezugang; klinische Befunde prüft die Praxis.",
       "merksatz": "Kontur und Rand als Hygienefaktoren beurteilen.",
       "case": 2,
@@ -232,12 +232,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Wie wird die Korrektur abgestimmt?",
       "options": [
-        "Aktualisierte Gewebe- und Auftragsdaten bewerten, Rand und Kontur mit der Praxis abstimmen und materialgerecht neu planen.",
-        "Die Randlage grundsätzlich weiter vertiefen.",
-        "Alle tragenden Bereiche ohne Rückfrage beliebig dünner gestalten.",
-        "Den Pflegezugang allein durch eine andere Farbe verbessern."
+        "Alle tragenden Bereiche ohne Rückfrage beliebig dünner gestalten",
+        "Den Pflegezugang allein durch eine andere Farbe verbessern",
+        "Aktuelle Gewebedaten prüfen, Rand und Kontur gemeinsam abstimmen",
+        "Die Randlage grundsätzlich weiter vertiefen"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Korrekturen müssen das prothetische Ziel, die Gewebesituation und Werkstoffanforderungen verbinden.",
       "merksatz": "Konturänderung abgestimmt planen.",
       "case": 2,
@@ -247,12 +247,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Was sollte im QM-Protokoll festgehalten werden?",
       "options": [
-        "Nur der neue Liefertermin.",
-        "Nur eine allgemeine Aussage ohne Bezug zum Auftrag.",
-        "Ausschließlich die ursprüngliche Zahnfarbe.",
-        "Abweichung von Vorgaben, bestätigte Korrektur und erneutes technisches Prüfergebnis."
+        "Abweichung, freigegebene Korrektur, Prüfergebnis",
+        "Nur der neue Liefertermin",
+        "Ausschließlich die ursprüngliche Zahnfarbe",
+        "Nur eine allgemeine Aussage ohne Bezug zum Auftrag"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Eine nachvollziehbare Abweichungsdokumentation schützt die Prozessqualität.",
       "merksatz": "Abweichung und Maßnahme dokumentieren.",
       "case": 2,
@@ -262,12 +262,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Was zeigt die Beobachtung als technische Auffälligkeit?",
       "options": [
-        "Eine sichere Aussage über den klinischen Zustand des Knochens.",
-        "Eine mögliche Fehlpassung mit unerwünschter Beanspruchung beim Verschrauben.",
-        "Eine zwingend gewünschte Schraubenvorspannung des gesamten verbogenen Gerüsts.",
-        "Eine harmlose Farbabweichung."
+        "Eine harmlose Farbabweichung",
+        "Eine sichere Aussage über den klinischen Zustand des Knochens",
+        "Fehlpassung mit Schraubspannungen",
+        "Eine zwingend gewünschte Schraubenvorspannung des gesamten verbogenen Gerüsts"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Erzwungene Position ist ein Warnsignal für die Gerüstpassung.",
       "merksatz": "Sitz ohne Zwang prüfen.",
       "case": 3,
@@ -277,12 +277,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Welches Vorgehen grenzt die Fehlerquelle ein?",
       "options": [
-        "Sämtliche Anschlüsse ohne Prüfung ausschleifen.",
-        "Übertragungsdaten, Modellanaloge, Anschlussflächen und Fertigungsmaß mit Referenzen vergleichen.",
-        "Die Verblendung fertigstellen bevor die Abweichung analysiert wird.",
-        "Den Schraubenzug erhöhen bis keine Fuge sichtbar ist."
+        "Den Schraubenzug erhöhen bis keine Fuge sichtbar ist",
+        "Die Verblendung fertigstellen bevor die Abweichung analysiert wird",
+        "Sämtliche Anschlüsse ohne Prüfung ausschleifen",
+        "Übertragungsdaten, Modellanaloge, Anschlussflächen und Fertigungsmaß mit Referenzen vergleichen"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Eine systematische Prüfung unterscheidet Übertragungs- und Fertigungsfehler.",
       "merksatz": "Referenzdaten mit Werkstück vergleichen.",
       "case": 3,
@@ -292,12 +292,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Wie wird eine korrigierte Konstruktion technisch bewertet?",
       "options": [
-        "Alle weiteren Prüfungen durch den Korrekturvermerk ersetzen.",
-        "Die korrigierte Passung nur am CAD-Screenshot beurteilen.",
-        "Alle vorgesehenen Anschlüsse und Gesamtpassung erneut einschließlich Funktionskontrolle prüfen.",
-        "Nur den vormals offenen Anschluss betrachten."
+        "Die korrigierte Passung nur am CAD-Screenshot beurteilen",
+        "Alle weiteren Prüfungen durch den Korrekturvermerk ersetzen",
+        "Nur den vormals offenen Anschluss betrachten",
+        "Sämtliche Anschlüsse, Gesamtsitz und Funktion"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Auch eine lokale Korrektur kann die Gesamtkonstruktion beeinflussen.",
       "merksatz": "Nach Korrektur Gesamtpassung kontrollieren.",
       "case": 3,
@@ -307,12 +307,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Welche technische Prüfung ist sinnvoll?",
       "options": [
-        "Ausschließlich die Politur der Ersatzzähne prüfen.",
-        "Einsatz, Patrize, Gehäuse, Systemidentität und Prothesenpassung untersuchen.",
-        "Den Halt ohne Befund durch stärkeren Kunststoff erhöhen.",
-        "Die Fehlfunktion grundsätzlich der Knochenintegration zuschreiben."
+        "Die Fehlfunktion grundsätzlich der Knochenintegration zuschreiben",
+        "Den Halt ohne Befund durch stärkeren Kunststoff erhöhen",
+        "Ausschließlich die Politur der Ersatzzähne prüfen",
+        "Einsatz, Patrize, Gehäuse, System, Sitz"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Ein verschlissener Einsatz kann mit weiteren funktionellen Abweichungen zusammenhängen.",
       "merksatz": "Nicht nur den sichtbaren Defekt betrachten.",
       "case": 4,
@@ -322,12 +322,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Welche Ersatzmaßnahme ist technisch geeignet?",
       "options": [
-        "Den Einsatz eines beliebigen Systems mit ähnlicher Farbe verwenden.",
-        "Grundsätzlich den stärksten verfügbaren Einsatz wählen.",
-        "Alle Matrizen permanent verkleben.",
-        "Passenden freigegebenen Einsatz anhand des Systems und der vorgesehenen Haltefunktion auswählen."
+        "Den Einsatz eines beliebigen Systems mit ähnlicher Farbe verwenden",
+        "Systemgerechter Einsatz mit vorgesehener Haltefunktion",
+        "Grundsätzlich den stärksten verfügbaren Einsatz wählen",
+        "Alle Matrizen permanent verkleben"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Ersatzkomponenten müssen zum System und zur Funktion passen.",
       "merksatz": "Kompatibles Ersatzteil statt beliebiger Haltsteigerung.",
       "case": 4,
@@ -337,12 +337,12 @@ window.TRAININGS["lf12-fehleranalyse"] = {
     {
       "question": "Welche Prüfung schließt die Wartung ab?",
       "options": [
-        "Nur das Vorhandensein eines neuen Einsatzes feststellen.",
-        "Vorgesehene Ein- und Ausgliederung, Gesamtsitz, Retentionsfunktion und Dokumentation prüfen.",
-        "Den neuen Einsatz ohne Prüfung freigeben.",
-        "Die alte Systembezeichnung löschen."
+        "Ein-/Ausgliederung, Sitz, Retention und Dokumentation",
+        "Den neuen Einsatz ohne Prüfung freigeben",
+        "Die alte Systembezeichnung löschen",
+        "Nur das Vorhandensein eines neuen Einsatzes feststellen"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die Wartung soll die vereinbarte Gesamtfunktion wiederherstellen und nachvollziehbar bleiben.",
       "merksatz": "Wartung mit Funktionsprüfung beenden.",
       "case": 4,

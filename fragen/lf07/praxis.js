@@ -127,12 +127,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Welche Prüfung steht vor der Modellmontage an?",
       "options": [
-        "Die pauschale Veränderung des Wachswalls.",
-        "Die Bestellung einer beliebigen Zahngarnitur ohne Prüfung.",
-        "Übereinstimmung der Arbeitsunterlagen mit dem Auftrag, Stabilität der Registrierbasen und eindeutige Zuordnung der Kiefer.",
-        "Nur der Modellgipsfarbton."
+        "Die pauschale Veränderung des Wachswalls",
+        "Auftragszuordnung, Basisstabilität und Kieferrelation",
+        "Nur der Modellgipsfarbton",
+        "Die Bestellung einer beliebigen Zahngarnitur ohne Prüfung"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Nur zuverlässige Arbeitsunterlagen lassen sich sinnvoll zur weiteren Planung verwenden.",
       "merksatz": "Unterlagen und Zuordnung vor der Montage sichern.",
       "case": 0,
@@ -141,12 +141,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Welche Markierung auf dem Unterkiefermodell ist für die statische Aufstellung besonders hilfreich?",
       "options": [
-        "Ausschließlich die Höhe des Artikulatorarms.",
-        "Die Lage des Modellstempels.",
-        "Nur die Nummer der Gipsverpackung.",
-        "Der Kammverlauf mit geeigneten Begrenzungs- und Orientierungsmarken nach gewähltem System."
+        "Ausschließlich die Höhe des Artikulatorarms",
+        "Kammverlauf und Aufstellgrenzen",
+        "Nur die Nummer der Gipsverpackung",
+        "Die Lage des Modellstempels"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Die individuellen Auflageverhältnisse und Aufstellgrenzen müssen nachvollziehbar sein.",
       "merksatz": "Modellanalyse macht die Stützzone sichtbar.",
       "case": 0,
@@ -155,12 +155,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Wie gehst du mit der ungleichen Kammresorption auf beiden Seiten um?",
       "options": [
-        "Die rechte und linke Kammrelation getrennt beurteilen und Zahnstellung an beiden Seiten funktionell begründen.",
-        "Auf der schmaleren Seite automatisch alle Zähne entfernen.",
-        "Beide Seiten ohne Prüfung spiegelgleich konstruieren.",
-        "Die Lage der Arbeitsmodelle am Artikulator so ändern, dass sie symmetrisch erscheinen."
+        "Die Lage der Arbeitsmodelle am Artikulator so ändern, dass sie symmetrisch erscheinen",
+        "Beide Seiten ohne Prüfung spiegelgleich konstruieren",
+        "Die rechte und linke Kammrelation getrennt beurteilen und Zahnstellung an beiden Seiten funktionell begründen",
+        "Auf der schmaleren Seite automatisch alle Zähne entfernen"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Individuelle anatomische Asymmetrien erfordern eine differenzierte Planung.",
       "merksatz": "Nicht Symmetrie, sondern Funktion ist maßgeblich.",
       "case": 0,
@@ -169,12 +169,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Wie wählst du die Frontzahngarnitur aus?",
       "options": [
-        "Alle Merkmale zufällig festlegen.",
-        "Nur die breiteste verfügbare Garnitur wählen.",
-        "Referenzfotos, klinische Orientierungslinien, Platzangebot und abgestimmte Form- und Farbwünsche berücksichtigen.",
-        "Die Zahnform ausschließlich aus der Gipsfarbe ableiten."
+        "Fotos, Orientierungslinien, Bauraum, Form und Farbe",
+        "Alle Merkmale zufällig festlegen",
+        "Die Zahnform ausschließlich aus der Gipsfarbe ableiten",
+        "Nur die breiteste verfügbare Garnitur wählen"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Zahnauswahl braucht anatomische und ästhetische Bezugspunkte.",
       "merksatz": "Fotos und klinische Referenzen verbinden.",
       "case": 1,
@@ -183,12 +183,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Bei der Anprobe wirkt die Oberlippe unzureichend unterstützt. Welche Bereiche prüfst du nach Rückmeldung der Praxis?",
       "options": [
-        "Ausschließlich die Farbe des Zahnfleischkunststoffs.",
-        "Nur die palatinale Oberfläche der Molaren.",
-        "Labiale Frontzahnposition und Außenform des labialen Basisanteils.",
-        "Nur die Härte der Modellplatten."
+        "Frontzahnstellung und labiale Basiskontur",
+        "Ausschließlich die Farbe des Zahnfleischkunststoffs",
+        "Nur die Härte der Modellplatten",
+        "Nur die palatinale Oberfläche der Molaren"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Lippenprofil wird durch die räumliche Gestaltung von Front und Basis beeinflusst.",
       "merksatz": "Ästhetik ist auch räumliche Form.",
       "case": 1,
@@ -197,10 +197,10 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Welche Eigenschaft sollte vor der definitiven Verarbeitung zusätzlich anhand der Anprobe abgeglichen werden?",
       "options": [
-        "Nur der Name des Poliermittels.",
-        "Kieferhöhe, funktionelle Zahnkontakte, Lautbildung und ästhetische Freigabe.",
-        "Die Chargennummer der Versandverpackung.",
-        "Ausschließlich der Hochglanz der noch nicht fertigen Basis."
+        "Ausschließlich der Hochglanz der noch nicht fertigen Basis",
+        "Kieferhöhe, Kontakte, Phonetik und Ästhetik",
+        "Nur der Name des Poliermittels",
+        "Die Chargennummer der Versandverpackung"
       ],
       "correct": 1,
       "explanation": "Die Anprobe ist eine Gelegenheit zur abgestimmten Prüfung vor irreversiblen Fertigungsschritten.",
@@ -211,12 +211,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Welche Kontaktorientierung ist für das vorgegebene Konzept typisch?",
       "options": [
-        "Nur die oberen bukkalen Höcker dienen als zentrale Kontaktträger.",
-        "Ausschließlich die Schneidezähne tragen in Schlussposition.",
-        "Sämtliche Seitenzähne sollen kontaktlos bleiben.",
-        "Die oberen palatinalen Höcker sind zentrale Kontaktträger im Seitenzahnbereich entsprechend dem gewählten System."
+        "Sämtliche Seitenzähne sollen kontaktlos bleiben",
+        "Ausschließlich die Schneidezähne tragen in Schlussposition",
+        "Obere palatinale Höcker als Kontaktträger",
+        "Nur die oberen bukkalen Höcker dienen als zentrale Kontaktträger"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Die lingualisierte Kontaktgestaltung hat definierte tragende Kontaktbereiche.",
       "merksatz": "Kontaktgestaltung dem Konzept entsprechend planen.",
       "case": 2,
@@ -225,12 +225,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Was muss bei der abweichenden Kieferbreitenrelation geprüft werden?",
       "options": [
-        "Ob die Modelle künstlich auf gleiche Breite geschliffen werden können.",
-        "Ob eine situationsgerechte alternative seitliche Aufstellung die Kraftwirkung und Stabilität verbessert.",
-        "Ob die Zahnfarbe automatisch dunkler gewählt werden muss.",
-        "Ob sämtliche Zähne unabhängig vom Platzangebot bukkal versetzt werden können."
+        "Ob die Zahnfarbe automatisch dunkler gewählt werden muss",
+        "Ob die Modelle künstlich auf gleiche Breite geschliffen werden können",
+        "Alternative Aufstellung auf Stabilität kontrollieren",
+        "Ob sämtliche Zähne unabhängig vom Platzangebot bukkal versetzt werden können"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Die Zahnanordnung folgt der tatsächlichen Kammrelation; eine Kreuzbisslösung kann im geeigneten Fall erwogen werden.",
       "merksatz": "Statische Eignung vor schematischer Zahnstellung.",
       "case": 2,
@@ -239,12 +239,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Welche Kontrolle ist vor der Freigabe der Seitenzahnaufstellung notwendig?",
       "options": [
-        "Ausschließlich die Frontzahnlänge prüfen.",
-        "Nur die Gesamtmasse des Wachses messen.",
-        "Die Auswirkung der Zahnstellung auf Kippmomente ignorieren.",
-        "Kontaktverteilung und Bewegungsabläufe entsprechend dem Konzept sowie Platz für Zunge und Wange beurteilen."
+        "Die Auswirkung der Zahnstellung auf Kippmomente ignorieren",
+        "Nur die Gesamtmasse des Wachses messen",
+        "Kontaktkonzept, Bewegungen und Muskelraum",
+        "Ausschließlich die Frontzahnlänge prüfen"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Stabilität und funktionelle Freiräume müssen zusammen betrachtet werden.",
       "merksatz": "Kontakte und Muskelraum gemeinsam kontrollieren.",
       "case": 2,
@@ -253,12 +253,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Was kontrollierst du bei Eingang des Gesichtsscans?",
       "options": [
-        "Die Zahnfarbe durch willkürliche Änderung der Bildhelligkeit.",
-        "Auftragsidentität, räumliche Registrierung und Übereinstimmung mit den übrigen Referenzen.",
-        "Nur das Dateiformat ohne Inhaltskontrolle.",
-        "Ausschließlich die Dateigröße als Maß der Genauigkeit."
+        "Nur das Dateiformat ohne Inhaltskontrolle",
+        "Die Zahnfarbe durch willkürliche Änderung der Bildhelligkeit",
+        "Ausschließlich die Dateigröße als Maß der Genauigkeit",
+        "Identität, Registrierung und Referenzabgleich"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Korrekt registrierte und zugeordnete Daten sind Voraussetzung für die digitale Planung.",
       "merksatz": "Daten prüfen, dann konstruieren.",
       "case": 3,
@@ -267,12 +267,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Welche Daten sind für die Basisgestaltung maßgeblich?",
       "options": [
-        "Funktionsgerecht erfasste Lager- und Randdaten zusammen mit der geplanten Relation und Aufstellung.",
-        "Nur der digitale Farbwert der Zähne.",
-        "Ausschließlich die gewählte Displayauflösung.",
-        "Allein die äußere Gesichtskontur."
+        "Allein die äußere Gesichtskontur",
+        "Nur der digitale Farbwert der Zähne",
+        "Ausschließlich die gewählte Displayauflösung",
+        "Funktionelle Lager-, Rand- und Relationsdaten"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Der Gesichtsscan kann ästhetisch unterstützen, ersetzt aber keine geeigneten Basisdaten.",
       "merksatz": "Basiskonstruktion braucht funktionelle Daten.",
       "case": 3,
@@ -281,12 +281,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Welche Information muss vor dem Verbinden der Fräsbasis und Zähne vorliegen?",
       "options": [
-        "Kompatibilität der Werkstoffe und die vorgesehenen Verbund- und Oberflächenvorbereitungsbedingungen.",
-        "Nur der Preis der Fräsmaschine.",
-        "Eine beliebige Empfehlung für nichtdentale Klebstoffe.",
-        "Nur die Dauer der digitalen Konstruktion."
+        "Nur die Dauer der digitalen Konstruktion",
+        "Nur der Preis der Fräsmaschine",
+        "Eine beliebige Empfehlung für nichtdentale Klebstoffe",
+        "Kompatibilität der Werkstoffe und die vorgesehenen Verbund- und Oberflächenvorbereitungsbedingungen"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Ein zuverlässiger Verbund erfordert ein geeignetes, abgestimmtes Material- und Verarbeitungssystem.",
       "merksatz": "Werkstoffe und Verbundsystem zusammen wählen.",
       "case": 3,
@@ -295,12 +295,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Was ist bei der Annahme der getragenen Prothese zuerst sicherzustellen?",
       "options": [
-        "Direkte Bearbeitung ohne Hygienekontrolle.",
-        "Ungefragte Änderung der Kieferrelation.",
-        "Eindeutiger Auftrag, hygienisch geeignete Aufbereitung und dokumentierter Ausgangszustand.",
-        "Entfernung aller Zähne vor Befunderfassung."
+        "Auftrag, Hygiene und Ausgangszustand",
+        "Direkte Bearbeitung ohne Hygienekontrolle",
+        "Ungefragte Änderung der Kieferrelation",
+        "Entfernung aller Zähne vor Befunderfassung"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Gebrauchte Arbeiten benötigen einen hygienisch sicheren und nachvollziehbaren Eingang.",
       "merksatz": "Hygiene und Befund vor Reparatur.",
       "case": 4,
@@ -309,12 +309,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Welche Faktoren beurteilst du zur Ursache des Basisbruchs?",
       "options": [
-        "Passung, Bruchlage, Basisgeometrie, Materialzustand und mögliche funktionelle Belastungen.",
-        "Nur das Alter des Poliermotors.",
-        "Allein die Versanddauer.",
-        "Ausschließlich die Farbe der Zähne."
+        "Allein die Versanddauer",
+        "Passung, Bruchlage, Geometrie und Last",
+        "Nur das Alter des Poliermotors",
+        "Ausschließlich die Farbe der Zähne"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Brüche können durch das Zusammenwirken mehrerer Faktoren entstehen.",
       "merksatz": "Ursachen statt nur Bruchstelle untersuchen.",
       "case": 4,
@@ -323,12 +323,12 @@ window.TRAININGS["lf7-praxis"] = {
     {
       "question": "Was gehört zur dokumentierten Endkontrolle der instand gesetzten Arbeit?",
       "options": [
-        "Nur ein Foto der Verpackung.",
-        "Sichere Verbindung der reparierten Teile, Passung entsprechend den Unterlagen, Kontakte, Oberfläche und Hinweise für die klinische Kontrolle.",
-        "Nur die Reparaturzeit ohne Prüfung.",
-        "Ausschließlich eine Hochglanzkontrolle am gelockerten Zahn."
+        "Verbund, Passung, Kontakte, Oberfläche, klinische Kontrolle",
+        "Nur ein Foto der Verpackung",
+        "Ausschließlich eine Hochglanzkontrolle am gelockerten Zahn",
+        "Nur die Reparaturzeit ohne Prüfung"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die Reparatur muss die beabsichtigte Gesamtfunktion wiederherstellen und klinisch überprüft werden.",
       "merksatz": "Endkontrolle der ganzen Versorgung.",
       "case": 4,

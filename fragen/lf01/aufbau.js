@@ -5,10 +5,10 @@ window.TRAININGS["lf1-aufbau"] = {
     {
       "question": "Eine Alginatabformung liegt längere Zeit ungeschützt an der Luft. Welche Veränderung ist zu erwarten?",
       "options": [
-        "Volumenzunahme",
         "Erhöhung der Elastizität",
-        "Schrumpfung durch Wasserverlust",
-        "Keine Dimensionsänderung"
+        "Keine Dimensionsänderung",
+        "Schrumpfung",
+        "Volumenzunahme"
       ],
       "correct": 2,
       "explanation": "Wasserverlust kann die Abformung schrumpfen lassen.",
@@ -18,47 +18,47 @@ window.TRAININGS["lf1-aufbau"] = {
       "question": "Was geschieht bei zu viel Anmischwasser im Dentalgips?",
       "options": [
         "Oberfläche wird härter",
-        "Porosität sinkt",
+        "Poröser und weniger fest",
         "Druckfestigkeit steigt",
-        "Porosität steigt und Festigkeit sinkt"
+        "Porosität sinkt"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Überschüssiges Wasser hinterlässt Poren.",
       "merksatz": "Mehr Wasser bedeutet weniger Festigkeit."
     },
     {
       "question": "Welchen Vorteil bietet das Anmischen von Gips unter Vakuum?",
       "options": [
+        "Kein Wasserbedarf",
         "Keine Expansion",
         "Weniger Lufteinschlüsse",
-        "Unbegrenzte Verarbeitungszeit",
-        "Kein Wasserbedarf"
+        "Unbegrenzte Verarbeitungszeit"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Vakuum reduziert Lufteinschlüsse.",
       "merksatz": "Vakuum verbessert die Modellqualität."
     },
     {
       "question": "Welcher Zahn wird mit 36 bezeichnet?",
       "options": [
-        "Unterer linker Eckzahn",
-        "Oberer linker erster Molar",
         "Unterer rechter erster Molar",
-        "Unterer linker erster Molar"
+        "Unterer linker Eckzahn",
+        "UK links, erster Molar",
+        "Oberer linker erster Molar"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Quadrant 3 ist der linke Unterkiefer, 6 der erste Molar.",
       "merksatz": "Quadrant vor Zahnnummer."
     },
     {
       "question": "Welche Zahnfläche eines unteren Molaren zeigt zur Zunge?",
       "options": [
-        "Distal",
+        "Vestibulär",
         "Okklusal",
-        "Lingual",
-        "Vestibulär"
+        "Distal",
+        "Lingual"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Lingual bedeutet zungenseitig.",
       "merksatz": "Lingua bedeutet Zunge."
     },
@@ -66,9 +66,9 @@ window.TRAININGS["lf1-aufbau"] = {
       "question": "Warum muss eine Abformung hygienisch aufbereitet werden?",
       "options": [
         "Beschleunigung der Gipsreaktion",
-        "Vergrößerung",
         "Zahnfarbe verbessern",
-        "Kreuzkontamination vermeiden"
+        "Vergrößerung",
+        "Keimverschleppung vermeiden"
       ],
       "correct": 3,
       "explanation": "Materialgerechte Desinfektion reduziert Keimübertragung.",
@@ -77,12 +77,12 @@ window.TRAININGS["lf1-aufbau"] = {
     {
       "question": "Welche Eigenschaft macht A-Silikon für Präzisionsabformungen geeignet?",
       "options": [
-        "Starke Wasseraufnahme",
-        "Ausgeprägte Schrumpfung",
+        "Hohe Dimensionsstabilität",
         "Plastische Verformbarkeit nach Abbinden",
-        "Hohe Dimensionsstabilität"
+        "Ausgeprägte Schrumpfung",
+        "Starke Wasseraufnahme"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "A-Silikon besitzt gute Dimensionsstabilität und Rückstellung.",
       "merksatz": "Präzision erfordert Formstabilität."
     },
@@ -90,47 +90,47 @@ window.TRAININGS["lf1-aufbau"] = {
       "question": "Warum soll Gips von einer Stelle aus einfließen?",
       "options": [
         "Expansion erhöhen",
-        "Löffel erwärmen",
+        "Luft verdrängen",
         "Abbindezeit verdoppeln",
-        "Luft kontrolliert verdrängen"
+        "Löffel erwärmen"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Eine fortschreitende Gipsfront vermindert Lufteinschlüsse.",
       "merksatz": "Gips fließen lassen."
     },
     {
       "question": "Welche Verbindung entsteht beim Abbinden von Dentalgips?",
       "options": [
-        "Calciumcarbonat",
         "Calciumsulfat-Dihydrat",
         "Natriumsulfat",
-        "Calciumoxid"
+        "Calciumoxid",
+        "Calciumcarbonat"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Halbhydrat reagiert mit Wasser zu Dihydrat.",
       "merksatz": "Halbhydrat plus Wasser ergibt Dihydrat."
     },
     {
       "question": "Welche Aufgabe hat ein individueller Abformlöffel?",
       "options": [
-        "Modell polieren",
-        "Bisshöhe erhöhen",
         "Zahnfarbe bestimmen",
-        "Gleichmäßige Abformmaterialschicht ermöglichen"
+        "Gleichmäßige Materialstärke",
+        "Bisshöhe erhöhen",
+        "Modell polieren"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Der Löffel unterstützt eine kontrollierte Materialschicht.",
       "merksatz": "Materialstärke kontrollieren."
     },
     {
       "question": "Was bedeutet elastische Rückstellung?",
       "options": [
-        "Dauerhafte Verformung",
-        "Rückkehr zur ursprünglichen Form",
+        "Elastische Rückstellung",
         "Volumenzunahme durch Wärme",
+        "Dauerhafte Verformung",
         "Auflösung in Wasser"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Nach Entnahme aus Unterschnitten soll das Material seine Form wiedererlangen.",
       "merksatz": "Elastisch bedeutet rückstellfähig."
     },
@@ -138,47 +138,47 @@ window.TRAININGS["lf1-aufbau"] = {
       "question": "Was enthält eine gewöhnliche STL-Datei?",
       "options": [
         "Nur zweidimensionale Bilder",
+        "3D-Oberflächenform",
         "Zahnfarbe und Material",
-        "Patientenanamnese",
-        "Dreidimensionale Oberflächengeometrie"
+        "Patientenanamnese"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "STL beschreibt Oberflächen durch Dreiecke.",
       "merksatz": "STL speichert Geometrie."
     },
     {
       "question": "Was ist bei fehlender Präparationsgrenze im Scan zu tun?",
       "options": [
-        "Ignorieren",
-        "Rücksprache und gegebenenfalls Nachscan",
+        "Beliebig skalieren",
         "Frei ergänzen",
-        "Beliebig skalieren"
+        "Ignorieren",
+        "Nachscan abklären"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Fehlende Geometrie gefährdet die Passung.",
       "merksatz": "Fehlende Daten nicht erfinden."
     },
     {
       "question": "Warum muss Gipspulver trocken lagern?",
       "options": [
-        "Gewicht erhöhen",
-        "Vorzeitige Reaktion mit Feuchtigkeit vermeiden",
+        "Feuchteschutz",
         "Expansion erhöhen",
+        "Gewicht erhöhen",
         "Farbe ändern"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Feuchtigkeit verändert die Verarbeitungseigenschaften.",
       "merksatz": "Gipspulver trocken lagern."
     },
     {
       "question": "Was ist bei digitaler Modellarchivierung wichtig?",
       "options": [
+        "Öffentliche Freigabe",
         "Keine Sicherung",
-        "Eindeutige Zuordnung und geschützter Zugriff",
-        "Kein Auftragsbezug",
-        "Öffentliche Freigabe"
+        "Zuordnung und Zugriffsschutz",
+        "Kein Auftragsbezug"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Patientendaten müssen sicher und eindeutig zugeordnet sein.",
       "merksatz": "Datenschutz gehört zur Qualitätssicherung."
     }

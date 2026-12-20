@@ -1,0 +1,39 @@
+PRÜFBERICHT V33.0 – 20.12.2026
+Dentaltechnik-Akademie | LF 13 und Antwortqualität LF 1–12
+
+TECHNISCHE FUNKTIONSTESTS
+PASS: Alle 13 Lernfeldübersichten und Wissensmenüs, 91 Trainings (1.300 Aufgaben), 91 Ergebnisse, Wiederholung, Navigationsschutz: 208 Ansichten.
+PASS: 13 Prüfungen (390 Aufgaben) mit Themenübersicht, Start, Ablauf, Ergebnis; 39 Zustände und korrekte Navigation.
+PASS: LF 13 alle sieben Trainings mit 100 korrekten Antworten, Ergebnis, Lösungs-PDF und Zertifikats-PDF.
+PASS: LF 13 Prüfung: 24 Wissens-/Anwendungsfragen, 6 Rechenaufgaben, 30/30 Punkte im Test, 60 Minuten, zufällige Reihenfolge, Markierungen, automatische Abgabe.
+PASS: 104 Fragebanken, vier verschiedene Optionen je Frage, korrekte Lösungsindizes; 1.690 Aufgaben. Vorherige Aufgabenstämme, Erklärungen und Rechenlösungen erhalten.
+PASS: Ursprüngliche Gestaltung, PDF- und Trainings-Engine bleiben erhalten.
+PASS: Neue Skripte und neue Versionsparameter eingebunden.
+
+ANTWORTLÄNGEN-STATISTIK
+Die Werte sind Trefferwahrscheinlichkeiten allein aus der Länge der Antworttexte; bei Gleichstand wird gleichverteilt unter den gleich langen Optionen gewählt.
+Reihenfolge der vier Werte: längste nach Zeichen / kürzeste nach Zeichen / längste nach Wörtern / kürzeste nach Wörtern.
+Zufälliges Raten unter allen vier Optionen ergibt 25 %. Einzelne kleine Teilbanken zeigen weiterhin Restmuster.
+LF 01: 72.2% / 6.7% / 59.4% / 10.1% → 26.4% / 31.8% / 23.8% / 34.5%
+LF 02: 27.5% / 24.9% / 26.7% / 28.1% → 27.5% / 24.9% / 26.7% / 28.1%
+LF 03: 54.2% / 11.9% / 49.6% / 19.6% → 29.9% / 28.1% / 28.7% / 33.1%
+LF 04: 68.2% / 5.8% / 59.9% / 9.1% → 33.2% / 26.2% / 26.0% / 32.2%
+LF 05: 78.8% / 7.9% / 64.7% / 7.1% → 33.0% / 28.3% / 23.7% / 34.2%
+LF 06: 77.1% / 6.7% / 73.1% / 5.6% → 28.7% / 24.8% / 22.1% / 34.4%
+LF 07: 83.5% / 6.3% / 77.8% / 5.4% → 29.6% / 26.0% / 24.6% / 35.3%
+LF 08: 40.4% / 19.1% / 30.0% / 26.9% → 29.2% / 23.7% / 23.8% / 29.0%
+LF 09: 83.0% / 4.2% / 72.1% / 7.1% → 33.7% / 21.1% / 26.8% / 38.1%
+LF 10: 84.6% / 5.8% / 68.0% / 7.0% → 36.9% / 16.9% / 23.3% / 35.6%
+LF 11: 81.4% / 4.2% / 68.1% / 4.7% → 29.7% / 22.0% / 26.3% / 30.1%
+LF 12: 85.8% / 4.0% / 72.4% / 4.4% → 33.5% / 21.3% / 24.8% / 34.2%
+LF 13: neu → 29.8% / 27.6% / 24.9% / 29.8%
+ALT 1–12 (1560): 69.7% / 9.0% / 60.2% / 11.3%
+NEU 1–12 (1560): 30.9% / 24.6% / 25.1% / 33.2%
+NEU 1–13 (1690): 30.8% / 24.8% / 25.1% / 33.0%
+lf11-aufbau 100.0% / 0.0% / 62.2% / 0.0% → 28.3% / 8.3% / 30.0% / 32.2%
+lf13-aufbau neu → 33.3% / 30.0% / 25.6% / 24.4%
+1690 gültige Fragen / 104 Fragebanken
+
+FAZIT
+Die ausgeprägte frühere Bevorzugung der längsten Antwort wurde deutlich reduziert.
+Keine unabhängige fachliche Prüfung sämtlicher überarbeiteter Antworttexte oder empirische Prüfung mit Auszubildenden erfolgt; fachliche Rückmeldungen bleiben willkommen. Die statistischen Werte allein belegen keine vollständige inhaltliche Qualität oder Unvorhersagbarkeit. Mathematische Aufgaben sind fiktive Übungsmodelle, nicht klinische Vorgaben.

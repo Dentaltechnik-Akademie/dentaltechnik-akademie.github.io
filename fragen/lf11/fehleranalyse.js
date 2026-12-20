@@ -127,12 +127,12 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Welche Ursache muss besonders untersucht werden?",
       "options": [
-        "Eine durch Fixierung oder Fügen veränderte relative Position der Sekundärteile.",
-        "Sicher allein ein falscher Farbton der Zähne.",
-        "Die Anzahl der künstlichen Zähne als alleiniger Grund.",
-        "Grundsätzlich zu geringe Härte des Modellgipses ohne Befund."
+        "Fehler der Sattelkontur bei unveränderter Kronenpassung",
+        "Ungleichmäßige Retention des unveränderten Primärteils",
+        "Zu geringe Gipsfestigkeit trotz unveränderter Modellpassung",
+        "Lageänderung der Sekundärteile beim Fixieren oder Fügen"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Die zeitliche Veränderung nach dem Fügen begründet die Prüfung der Gesamtgeometrie.",
       "merksatz": "Vor- und Nachzustand vergleichen.",
       "case": 0,
@@ -142,12 +142,12 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Wie ist bei bestätigtem Lagefehler vorzugehen?",
       "options": [
-        "Systemgerechte Korrektur der Verbindung oder Neufertigung beurteilen, ohne die vorgesehenen Funktionsflächen beliebig zu verändern.",
-        "Alle Primärteile bis zum lockeren Sitz ausdünnen.",
-        "Das Modell auf die fehlerhafte Prothese zurechtfräsen.",
-        "Die Prothese mit hoher Kraft auf das Modell setzen."
+        "Gesamtkonstruktion mit erhöhtem Druck auf das Modell setzen",
+        "Fügeverbindung systemgerecht korrigieren oder neu fertigen",
+        "Arbeitsmodell auf die veränderte Prothese passend fräsen",
+        "Primärteile bis zum lockeren Sitz ausdünnen und neu polieren"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Ein fehlerhafter Verbund darf nicht durch unkontrollierten Passungsverlust ausgeglichen werden.",
       "merksatz": "Lagefehler an der Ursache korrigieren.",
       "case": 0,
@@ -157,12 +157,12 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Welche Vorbeugung ist bei Folgeaufträgen geeignet?",
       "options": [
-        "Künftig nur die Einzelpassung kontrollieren.",
-        "Die Spannungsprüfung durch eine reine Farbbewertung ersetzen.",
-        "Die Fixierung künftig weglassen.",
-        "Relative Lage vor Fügen stabil sichern, Prozess kontrollieren und Gesamtsitz danach prüfen."
+        "Lage sichern, Fügeprozess überwachen und Gesamtsitz prüfen",
+        "Fixierung vor Fügen lösen und damit Spannungen ausgleichen",
+        "Einzelpassung vor Fügen prüfen und Gesamtsitz voraussetzen",
+        "Primärflächen nach Fügen auf einen größeren Spalt fräsen"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Eine durchgängige Passungsprüfung erkennt Veränderungen durch das Fügen.",
       "merksatz": "Fügegeometrie absichern.",
       "case": 0,
@@ -172,10 +172,10 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Welche Prüfungen stehen am Anfang?",
       "options": [
-        "Ausschließlich einen stärkeren Einsatz bestellen.",
-        "Einsatz, Patrize, Sitz, Verschleiß und funktionelle Belastungsbeziehungen beurteilen.",
-        "Die Funktion der Pfeilerverankerung ungeprüft voraussetzen.",
-        "Nur die Zahnfarbe der Prothese überprüfen."
+        "Einsatzfarbe vergleichen und die Funktion der Pfeiler voraussetzen",
+        "Einsatz, Patrize, Sitz, Verschleiß und Belastung prüfen",
+        "Basis und Okklusion prüfen, Retentionseinsatz ungeprüft lassen",
+        "Haltegrad erhöhen und den bisherigen Patrizenzustand übernehmen"
       ],
       "correct": 1,
       "explanation": "Haltverlust kann am Verschleißteil, Gegenstück oder an der Gesamtsituation liegen.",
@@ -187,10 +187,10 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Welche Maßnahme bei bestätigtem Verschleiß eines austauschbaren Einsatzes ist geeignet?",
       "options": [
-        "Freigegebenen passenden Einsatz wählen, Zustand der Gegenfläche beachten und Funktion abstimmen.",
-        "Jeden beliebigen Einsatz gleicher Farbe einpressen.",
-        "Die Haltefläche grundsätzlich mit Wachs beschichten.",
-        "Die Patrize ohne Rücksicht auf das System aufrauen."
+        "Freigegebenen Einsatz wählen, Gegenfläche und Funktion prüfen",
+        "Gleichfarbigen Einsatz eines anderen Systems einsetzen",
+        "Patrize aufrauen, um die ursprüngliche Haltekraft wiederherzustellen",
+        "Haltefläche mit einer zusätzlichen Wachsschicht aufbauen"
       ],
       "correct": 0,
       "explanation": "Das Ersatzteil muss zum dokumentierten System und Befund passen.",
@@ -202,10 +202,10 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Wie wird die Wiederherstellung bewertet?",
       "options": [
-        "Auf eine Prüfung der Bewegung beim Herausnehmen verzichten.",
-        "Nur die Verpackung des neuen Einsatzes archivieren.",
-        "Gesamtsitz, vorgesehene Haltewirkung, Entnahmeweg und Rückmeldung der Praxis kontrollieren.",
-        "Den größtmöglichen Halt unabhängig von der Handhabung als Erfolg ansehen."
+        "Einzelhalt prüfen und die Entnahme der Gesamtprothese auslassen",
+        "Verpackungsdaten prüfen und bisherigen Gesamtsitz voraussetzen",
+        "Sitz, Soll-Halt, Entnahmeweg und Rückmeldung prüfen",
+        "Größtmögliche Abzugskraft bei unverändertem Entnahmeweg prüfen"
       ],
       "correct": 2,
       "explanation": "Wartung muss zu angemessenem Halt und geeigneter Bedienbarkeit führen.",
@@ -217,10 +217,10 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Was wird statisch und funktionell geprüft?",
       "options": [
-        "Nur die Friktion zwischen allen Doppelkronen.",
-        "Nur die Farbe der Gingivaanteile.",
-        "Ausschließlich der Sitz eines herausgenommenen Ersatzzahns.",
-        "Auflage der Basis, Lagerungsart, Drehpunkte, Kontaktlage und mögliche Überlastung von Verankerungen."
+        "Einzelkronensitz, Modellpassung, Werkstoff und Politur",
+        "Kunststoffdicke, Zahnfarbe, Modellhöhe und Fügeposition",
+        "Friktion, Konusneigung, Sattelfarbe und Oberflächenglanz",
+        "Basisauflage, Lagerung, Drehpunkte, Kontakte und Überlastung"
       ],
       "correct": 3,
       "explanation": "Ein ausreichender Halt gegen Abheben sichert noch keine ausreichende Abstützung unter Last.",
@@ -232,12 +232,12 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Welche Korrekturentscheidung ist angemessen?",
       "options": [
-        "Die Pfeilerinnenflächen zur Kippbeseitigung beliebig nachfräsen.",
-        "Die Haltekraft ohne Lagerprüfung maximieren.",
-        "Den Sattel vollständig entfernen, ohne Ersatz zu planen.",
-        "Aktuellen klinischen Befund und geeignete Unterfütterung, Gerüstkorrektur oder Neuplanung abstimmen."
+        "Haltekraft der Verankerungen bei unveränderter Basis maximieren",
+        "Freiendsattel entfernen und bisherige Abstützung beibehalten",
+        "Befundgerecht Unterfütterung, Gerüstkorrektur oder Neuplanung abstimmen",
+        "Pfeilerinnenflächen zur Kippbeseitigung ohne Lagerbefund erweitern"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Eine Korrektur muss die tatsächliche Lastverteilung wieder auf ein geeignetes Konzept abstimmen.",
       "merksatz": "Abstützungsfehler an der Lagerung beheben.",
       "case": 2,
@@ -247,10 +247,10 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Welche Vorbeugung ist bei ähnlichen Fällen wichtig?",
       "options": [
-        "Nur die Zähne in einer anderen Farbe aufstellen.",
-        "Den Freiendsattel immer kürzer machen.",
-        "Lagerungsprinzip und Sattelform früh dokumentieren und klinische Kontroll- beziehungsweise Wartungsbedarfe abstimmen.",
-        "Jede nachgiebige Lagerung grundsätzlich als Herstellungsfehler werten."
+        "Sattel grundsätzlich kürzer gestalten und Retention erhöhen",
+        "Ersatzzahnform ändern und Lagerungsprinzip unverändert übernehmen",
+        "Lagerungsprinzip, Sattelform und Kontrollbedarf abstimmen",
+        "Bewegliche Lagerungen durch möglichst starre Verbindungen ersetzen"
       ],
       "correct": 2,
       "explanation": "Gewebeveränderungen und geplante Beweglichkeit müssen differenziert betrachtet werden.",
@@ -262,12 +262,12 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Welche Ursachen sind zu untersuchen?",
       "options": [
-        "Eine garantiert rein äußere Polierspur annehmen.",
-        "Ausschließlich ein unpassender Zahnfarbton.",
-        "Werkstoffkombination, Fügequalität, Fügegeometrie, lokale Belastung und eventuelle Restspannungen.",
-        "Nur die Modellfarbe."
+        "Oberflächenglanz, Verblendfarbe, Modellhärte und Polierdauer",
+        "Modellfarbe, Zahnform, Sattelbreite und Kunststoffcharge",
+        "Materialfarbe, Fräsdrehzahl, Sockelhöhe und Verpackung",
+        "Werkstoffpaarung, Fügequalität, Geometrie, Belastung und Restspannung"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Ein Riss kann Folge von Prozessfehlern oder mechanischer Beanspruchung sein.",
       "merksatz": "Fügebruch multifaktoriell analysieren.",
       "case": 3,
@@ -277,12 +277,12 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Wie ist über eine Reparatur zu entscheiden?",
       "options": [
-        "Die gesamte Prothese ungeprüft als sicher freigeben.",
-        "Schadensausmaß und Werkstoffe beurteilen, geeignetes freigegebenes Fügeverfahren oder Neufertigung abstimmen.",
-        "Ohne Ursachenprüfung erneut mit beliebigem Material fügen.",
-        "Den Riss lediglich mit Kunststoff verdecken."
+        "Schaden, Werkstoffe, zulässige Fügetechnik oder Neufertigung abklären",
+        "Gesamtkonstruktion nach einer reinen Sichtkontrolle wieder freigeben",
+        "Riss mit Kunststoff überdecken und bisherige Tragfähigkeit voraussetzen",
+        "Fügezone mit beliebigem Zusatzwerkstoff erneut verarbeiten"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die tragende Verbindung muss nach der Instandsetzung verlässlich funktionieren.",
       "merksatz": "Reparaturfähigkeit vor Fügen klären.",
       "case": 3,
@@ -292,12 +292,12 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Welche Kontrolle gehört zum Abschluss einer zulässigen Fügekorrektur?",
       "options": [
-        "Fügezone, Gesamtsitz, Geometrie und Funktion kontrollieren und Prozess dokumentieren.",
-        "Nur die Farbe des Fertigungsprotokolls prüfen.",
-        "Die Fügezone nach Politur nicht mehr beurteilen.",
-        "Ausschließlich die ursprüngliche Einzelpassung heranziehen."
+        "Vorherige Passungswerte archivieren und auf Funktionsprüfung verzichten",
+        "Fügezone, Gesamtsitz, Geometrie und Funktion dokumentiert prüfen",
+        "Fügestelle optisch prüfen und die restliche Geometrie voraussetzen",
+        "Fügeverbindung polieren und frühere Einzelpassung übernehmen"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Korrekturen können neue Passungsveränderungen oder Defekte verursachen.",
       "merksatz": "Fügeintegrität und Gesamtsitz prüfen.",
       "case": 3,
@@ -307,12 +307,12 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Welche Prüfung ist als erste Hypothese sinnvoll?",
       "options": [
-        "Nur die Länge der Ersatzzähne messen.",
-        "Partielle Blockaden durch Kunststoffreste, Passung der Komponenten und die Einschubrichtung prüfen.",
-        "Die Haltekraft durch zusätzliche Klebung erhöhen.",
-        "Dem Steg grundsätzlich die falsche Legierung zuschreiben."
+        "Haltekraft durch zusätzlichen Klebstoff am Steg steigern",
+        "Legierung des Stegs unabhängig vom tatsächlichen Befund austauschen",
+        "Kunststoffreste, Komponentenpassung und Einschubrichtung prüfen",
+        "Ersatzzahnlänge messen und bisherigen Sitz der Reiter voraussetzen"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Sichtbare Rückstände können den vorgesehenen Sitz behindern, weitere Ursachen sind zu prüfen.",
       "merksatz": "Blockaden lokalisieren.",
       "case": 4,
@@ -322,12 +322,12 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Wie wird eine geeignete Nacharbeit festgelegt?",
       "options": [
-        "Alle Profilflächen des Stegs beliebig aufrauen.",
-        "Die gesamte Reiterinnenfläche unabhängig von der Geometrie ausschleifen.",
-        "Nur störende Rückstände materialgerecht entfernen, die Passungsflächen und vorgesehene Retention schützen und erneut prüfen.",
-        "Eine stärkere Einsetzkraft als einzige Lösung wählen."
+        "Rückstände gezielt entfernen, Passungsflächen erhalten und prüfen",
+        "Reiterinnenfläche zur Erhöhung des Spielraums ausschleifen",
+        "Alle Profilflächen für leichteres Einsetzen gleichmäßig aufrauen",
+        "Prothese mit höherer Einsetzkraft auf das Arbeitsmodell drücken"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Gezielte Korrektur soll den vorgesehenen Funktionszustand erhalten.",
       "merksatz": "Störstelle beseitigen, Passungsfläche erhalten.",
       "case": 4,
@@ -337,10 +337,10 @@ window.TRAININGS["lf11-fehleranalyse"] = {
     {
       "question": "Welche Fertigungsmaßnahme hilft künftig?",
       "options": [
-        "Kunststoff gezielt in alle Retentionsöffnungen einlaufen lassen.",
-        "Funktionsteile beim Kunststoffverarbeiten entsprechend Systemvorgabe schützen und abschließend auf Rückstände kontrollieren.",
-        "Die Stegkontrolle auf die Zahnfarbe beschränken.",
-        "Die Funktionsprüfung grundsätzlich vor dem Kunststoffprozess beenden."
+        "Kunststoff zur besseren Fixierung in die Retentionsöffnungen führen",
+        "Funktionsteile nach Systemvorgabe schützen und auf Rückstände prüfen",
+        "Nach dem Kunststoffprozess die Stegpassung ungeprüft übernehmen",
+        "Funktionsteile vor Kunststofffertigung prüfen und danach nur polieren"
       ],
       "correct": 1,
       "explanation": "Schutz und Endkontrolle der Passungsflächen reduzieren Verarbeitungsfehler.",

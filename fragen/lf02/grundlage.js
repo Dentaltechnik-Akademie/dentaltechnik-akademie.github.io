@@ -5,12 +5,12 @@ window.TRAININGS["lf2-grundlage"] = {
     {
       "question": "Wie lautet die lateinische Bezeichnung für den Unterkiefer?",
       "options": [
-        "Maxilla",
-        "Os temporale",
         "Mandibula",
-        "Os sphenoidale"
+        "Os sphenoidale",
+        "Maxilla",
+        "Os temporale"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die Mandibula ist der bewegliche Unterkieferknochen, der über die beiden Kiefergelenke mit dem Schädel verbunden ist.",
       "merksatz": "Mandibula bewegt, Maxilla steht."
     },
@@ -18,9 +18,9 @@ window.TRAININGS["lf2-grundlage"] = {
       "question": "Wie lautet die lateinische Bezeichnung für den Oberkiefer?",
       "options": [
         "Maxilla",
-        "Mandibula",
+        "Os temporale",
         "Os hyoideum",
-        "Os temporale"
+        "Mandibula"
       ],
       "correct": 0,
       "explanation": "Die Maxilla ist der Oberkieferknochen und fest in den Gesichtsschädel eingebunden.",
@@ -29,9 +29,9 @@ window.TRAININGS["lf2-grundlage"] = {
     {
       "question": "Welcher Schädelknochen bildet den oberen knöchernen Anteil des Kiefergelenks?",
       "options": [
-        "Os frontale",
         "Os nasale",
         "Os parietale",
+        "Os frontale",
         "Os temporale"
       ],
       "correct": 3,
@@ -43,8 +43,8 @@ window.TRAININGS["lf2-grundlage"] = {
       "options": [
         "Fossa mandibularis",
         "Discus articularis",
-        "Processus condylaris",
-        "Tuberculum articulare"
+        "Tuberculum articulare",
+        "Processus condylaris"
       ],
       "correct": 1,
       "explanation": "Der Discus articularis liegt zwischen Gelenkkopf und Schläfenbein und unterteilt das Kiefergelenk in zwei Gelenkräume.",
@@ -53,58 +53,58 @@ window.TRAININGS["lf2-grundlage"] = {
     {
       "question": "Wie wird die Vorwärtsbewegung des Unterkiefers bezeichnet?",
       "options": [
-        "Protrusion",
-        "Retrusion",
         "Laterotrusion",
-        "Depression"
+        "Depression",
+        "Protrusion",
+        "Retrusion"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Bei der Protrusion wird der Unterkiefer nach vorne bewegt.",
       "merksatz": "Protrusion bedeutet Vorschub."
     },
     {
       "question": "Wie wird die Rückwärtsbewegung des Unterkiefers bezeichnet?",
       "options": [
-        "Elevation",
+        "Retrusion",
         "Protrusion",
         "Mediotrusion",
-        "Retrusion"
+        "Elevation"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Bei der Retrusion bewegt sich der Unterkiefer nach hinten.",
       "merksatz": "Retrusion führt zurück."
     },
     {
       "question": "Welche Bewegung beschreibt die Depression des Unterkiefers?",
       "options": [
-        "Seitwärtsbewegung",
-        "Abwärtsbewegung",
         "Vorwärtsbewegung",
-        "Aufwärtsbewegung"
+        "Aufwärtsbewegung",
+        "Abwärtsbewegung",
+        "Seitwärtsbewegung"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Bei der Depression wird der Unterkiefer abgesenkt und der Mund geöffnet.",
       "merksatz": "Depression senkt den Unterkiefer."
     },
     {
       "question": "Wie wird das Anheben des Unterkiefers bezeichnet?",
       "options": [
+        "Retrusion",
         "Translation",
         "Depression",
-        "Elevation",
-        "Retrusion"
+        "Elevation"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Bei der Elevation wird der Unterkiefer angehoben und der Mund geschlossen.",
       "merksatz": "Elevation hebt nach oben."
     },
     {
       "question": "Welche Hauptaufgabe besitzt ein Artikulator?",
       "options": [
+        "Kieferabformungen herstellen",
         "Zahnstellungen vermessen",
-        "Modelloberflächen bearbeiten",
         "Kieferbewegungen simulieren",
-        "Kieferabformungen herstellen"
+        "Modelloberflächen bearbeiten"
       ],
       "correct": 2,
       "explanation": "Ein Artikulator ermöglicht die technische Nachahmung von Unterkieferbewegungen anhand montierter Kiefermodelle.",
@@ -113,24 +113,24 @@ window.TRAININGS["lf2-grundlage"] = {
     {
       "question": "Was bezeichnet der Begriff Okklusion?",
       "options": [
-        "Bewegung der Gelenkköpfe",
-        "Kontakt der Zahnreihen",
         "Neigung der Gelenkbahnen",
-        "Stellung der Gelenkscheiben"
+        "Bewegung der Gelenkköpfe",
+        "Stellung der Gelenkscheiben",
+        "Kontakt der Zahnreihen"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Die Okklusion beschreibt den Kontakt zwischen den Zähnen des Ober- und Unterkiefers.",
       "merksatz": "Treffen sich die Zähne, entsteht Okklusion."
     },
     {
       "question": "Was bedeutet maximale Interkuspidation?",
       "options": [
-        "Größte mögliche Mundöffnung",
-        "Größter möglicher Unterkiefervorschub",
         "Weiteste seitliche Unterkieferbewegung",
-        "Stärkstes Ineinandergreifen der Zahnreihen"
+        "Stärkstes Ineinandergreifen der Zahnreihen",
+        "Größte mögliche Mundöffnung",
+        "Größter möglicher Unterkiefervorschub"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Bei maximaler Interkuspidation greifen die Zahnreihen unabhängig von der Gelenkposition maximal ineinander.",
       "merksatz": "Interkuspidation bedeutet Ineinandergreifen der Zähne."
     },
@@ -138,9 +138,9 @@ window.TRAININGS["lf2-grundlage"] = {
       "question": "Wie lautet die lateinische Bezeichnung für das Zungenbein?",
       "options": [
         "Os hyoideum",
+        "Os zygomaticum",
         "Os temporale",
-        "Os sphenoidale",
-        "Os zygomaticum"
+        "Os sphenoidale"
       ],
       "correct": 0,
       "explanation": "Das Zungenbein dient verschiedenen Muskeln als Ansatzpunkt und unterstützt die Funktionen des Mundbodens.",
@@ -149,22 +149,22 @@ window.TRAININGS["lf2-grundlage"] = {
     {
       "question": "Wie wird eine Drehbewegung im Kiefergelenk bezeichnet?",
       "options": [
-        "Translation",
-        "Protrusion",
         "Depression",
-        "Rotation"
+        "Protrusion",
+        "Rotation",
+        "Translation"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Bei der Rotation dreht sich der Unterkiefer um eine gedachte Achse.",
       "merksatz": "Rotation bedeutet Drehung."
     },
     {
       "question": "Wie wird eine Gleitbewegung im Kiefergelenk bezeichnet?",
       "options": [
-        "Rotation",
-        "Translation",
         "Elevation",
-        "Depression"
+        "Translation",
+        "Depression",
+        "Rotation"
       ],
       "correct": 1,
       "explanation": "Bei der Translation gleitet der Gelenkkopf gemeinsam mit dem Diskus entlang der Gelenkbahn.",
@@ -173,12 +173,12 @@ window.TRAININGS["lf2-grundlage"] = {
     {
       "question": "Wie lautet die lateinische Bezeichnung für das Keilbein?",
       "options": [
-        "Os sphenoidale",
-        "Os hyoideum",
         "Os temporale",
-        "Os occipitale"
+        "Os sphenoidale",
+        "Os occipitale",
+        "Os hyoideum"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Das Keilbein ist Bestandteil der Schädelbasis und besitzt unter anderem Ursprungsflächen für Kaumuskeln.",
       "merksatz": "Das Os sphenoidale ist das Keilbein der Schädelbasis."
     }

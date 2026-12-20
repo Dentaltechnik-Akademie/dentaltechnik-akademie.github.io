@@ -127,12 +127,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Welche Fehlerursache passt besonders zu diesem Befund?",
       "options": [
-        "Eine zu kurze Polymerisationszeit als einzige Erklärung.",
-        "Mögliche funktionelle Kollision des labialen Randes mit dem beweglichen Lippenbändchen.",
-        "Eine zwingend falsche Zahnfarbe.",
-        "Ein zu großes Metallgussgerüst."
+        "Eine zwingend falsche Zahnfarbe",
+        "Ein zu großes Metallgussgerüst",
+        "Lippenbändchenkollision",
+        "Eine zu kurze Polymerisationszeit als einzige Erklärung"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Der bewegungsabhängige Haltverlust und der Randbefund sprechen für eine mögliche funktionelle Interferenz.",
       "merksatz": "Bewegungsabhängigen Fehler gezielt lokalisieren.",
       "case": 0,
@@ -142,12 +142,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Was ist die geeignete Maßnahme nach Bestätigung durch die Praxis?",
       "options": [
-        "Die Innenseite pauschal flächig abschleifen.",
-        "Sämtliche Frontzähne ausbauen.",
-        "Nur den bestätigten Störbereich funktionell angepasst bearbeiten und den Abschluss erneut kontrollieren.",
-        "Den gesamten Rand unabhängig vom Befund stark verkürzen."
+        "Störbereich gezielt korrigieren, Randabschluss prüfen",
+        "Die Innenseite pauschal flächig abschleifen",
+        "Sämtliche Frontzähne ausbauen",
+        "Den gesamten Rand unabhängig vom Befund stark verkürzen"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die gezielte Korrektur soll Funktionsfreiheit erhalten, ohne den Randschluss unnötig zu verlieren.",
       "merksatz": "So viel wie nötig, so wenig wie möglich ändern.",
       "case": 0,
@@ -157,12 +157,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Welche Kontrolle ist anschließend besonders wichtig?",
       "options": [
-        "Randkontur, Oberfläche und klinische Stabilität bei der auslösenden Lippenbewegung.",
-        "Nur der Abfallbehälter des Arbeitsplatzes.",
-        "Nur die Zahnfarbe im Laborlicht.",
-        "Ausschließlich das Gewicht der Bissschablone."
+        "Ausschließlich das Gewicht der Bissschablone",
+        "Rand, Oberfläche und Stabilität bei Lippenbewegung",
+        "Nur die Zahnfarbe im Laborlicht",
+        "Nur der Abfallbehälter des Arbeitsplatzes"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Die Kontrollsituation muss die ursprünglich beanstandete Bewegung einbeziehen.",
       "merksatz": "Korrektur am konkreten Fehler überprüfen.",
       "case": 0,
@@ -172,12 +172,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Welche Vermutung ergibt sich aus dem Vergleich mit der Ausgangsaufstellung?",
       "options": [
-        "Die Kontaktverteilung entspricht definitionsgemäß immer der Anprobe.",
-        "Fertigungsbedingte Veränderungen der Zahnposition oder Basis können die Kontaktlage verändert haben.",
-        "Die Frontzahnform ist sicher die alleinige Ursache.",
-        "Der Gips muss zwangsläufig eine andere Farbe besitzen."
+        "Die Frontzahnform ist sicher die alleinige Ursache",
+        "Der Gips muss zwangsläufig eine andere Farbe besitzen",
+        "Fertigungsbedingte Lageveränderung",
+        "Die Kontaktverteilung entspricht definitionsgemäß immer der Anprobe"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Materialverarbeitung und Fertigung können die freigegebene Geometrie beeinflussen.",
       "merksatz": "Referenzvergleich hilft, Fertigungsfehler zu erkennen.",
       "case": 1,
@@ -187,12 +187,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Welche Korrekturstrategie ist bei bestätigten kleinen Kontaktabweichungen sinnvoll?",
       "options": [
-        "Gezielte selektive Kontaktkorrektur im abgestimmten Konzept unter Erhalt erforderlicher Kontaktflächen und Relation.",
-        "Unkontrolliertes Einebnen aller Höcker.",
-        "Vollständiges Entfernen aller dynamischen Kontakte.",
-        "Pauschale Verringerung der Kieferhöhe ohne Klärung."
+        "Pauschale Verringerung der Kieferhöhe ohne Klärung",
+        "Unkontrolliertes Einebnen aller Höcker",
+        "Selektive Kontaktkorrektur bei erhaltener Relation",
+        "Vollständiges Entfernen aller dynamischen Kontakte"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Gezieltes Einschleifen korrigiert begrenzte Abweichungen; größere Fehler erfordern eine weitergehende Lösung.",
       "merksatz": "Selektiv korrigieren, Konzept bewahren.",
       "case": 1,
@@ -202,12 +202,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Was ist nach der Korrektur zu prüfen?",
       "options": [
-        "Die Masse der unbenutzten Kunststoffreste.",
-        "Die Farbe der Artikulationsfolie als alleinigen Befund.",
-        "Schlusskontakte, vorgesehene Bewegungskontakte, erhaltene Form und freie Funktion nach den Auftragsvorgaben.",
-        "Nur der Glanz des Modellbodens."
+        "Nur der Glanz des Modellbodens",
+        "Die Farbe der Artikulationsfolie als alleinigen Befund",
+        "Die Masse der unbenutzten Kunststoffreste",
+        "Schluss- und Bewegungskontakte, Form und Funktion"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Die Kontrolle muss statische und dynamische Funktionsbedingungen erfassen.",
       "merksatz": "Schluss- und Bewegungskontakte kontrollieren.",
       "case": 1,
@@ -217,12 +217,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Was ist bei der Fehleranalyse zu berücksichtigen?",
       "options": [
-        "Ausschließlich die Polierpaste wechseln.",
-        "Mischung, Materialzustand, Temperaturführung und Verarbeitung entsprechend dem konkreten Kunststoffsystem überprüfen.",
-        "Jede Porosität unabhängig von Tiefe und Lage als unbedenklich einstufen.",
-        "Poren pauschal als Beweis einer zu niedrigen Zahnfarbe interpretieren."
+        "Mischung, Material, Temperatur und Verarbeitung",
+        "Poren pauschal als Beweis einer zu niedrigen Zahnfarbe interpretieren",
+        "Ausschließlich die Polierpaste wechseln",
+        "Jede Porosität unabhängig von Tiefe und Lage als unbedenklich einstufen"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Poren können prozessbedingt sein und mechanische oder hygienische Eigenschaften beeinträchtigen.",
       "merksatz": "Porosität hat mögliche Prozess- und Qualitätsfolgen.",
       "case": 2,
@@ -232,10 +232,10 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Welche Entscheidung ist vor der Abgabe erforderlich?",
       "options": [
-        "Die Prozessabweichung aus der Auftragsakte entfernen.",
-        "Alle Hohlräume ohne Materialprüfung mit Wachs verschließen.",
-        "Die Oberfläche polieren und damit jeden inneren Defekt als behoben bewerten.",
-        "Ausmaß und Bedeutung des Defekts bewerten und bei nicht sicher behebbaren Mängeln neu fertigen statt freizugeben."
+        "Die Oberfläche polieren und damit jeden inneren Defekt als behoben bewerten",
+        "Alle Hohlräume ohne Materialprüfung mit Wachs verschließen",
+        "Die Prozessabweichung aus der Auftragsakte entfernen",
+        "Defekt bewerten, nötigenfalls neu fertigen"
       ],
       "correct": 3,
       "explanation": "Oberflächenpolitur beseitigt keine inneren Defekte; eine Freigabe verlangt Gebrauchstauglichkeit.",
@@ -247,12 +247,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Welche präventive Maßnahme ist sinnvoll?",
       "options": [
-        "Materialchargen und Verarbeitungsparameter dokumentieren, Abweichung auswerten und den geeigneten Prozess künftig kontrollieren.",
-        "Nur die Verpackungsfarbe vereinheitlichen.",
-        "Beliebige Mischzeiten für jede Kunststoffart übernehmen.",
-        "Verarbeitungsdaten künftig generell nicht erfassen."
+        "Verarbeitungsdaten künftig generell nicht erfassen",
+        "Beliebige Mischzeiten für jede Kunststoffart übernehmen",
+        "Nur die Verpackungsfarbe vereinheitlichen",
+        "Charge, Prozessparameter und Abweichungen dokumentieren"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Die dokumentierte Fehlerursache hilft, Wiederholungen gezielt zu vermeiden.",
       "merksatz": "Prozessabweichung analysieren und verhindern.",
       "case": 2,
@@ -262,12 +262,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Welche Ursache sollte zunächst geprüft werden?",
       "options": [
-        "Eine unzureichende Zahn-Basis-Verklebung im noch nicht gefertigten Werkstück.",
-        "Eine fehlerhafte Ausrichtung oder Zuordnung der Gesichtsreferenz zum Kieferdatensatz.",
-        "Eine zwangsläufig zu kurze Nachhärtung der noch nicht gefertigten Basis.",
-        "Porosität nach der Politur."
+        "Fehlerhafte Gesichtsregistrierung",
+        "Eine zwangsläufig zu kurze Nachhärtung der noch nicht gefertigten Basis",
+        "Porosität nach der Politur",
+        "Eine unzureichende Zahn-Basis-Verklebung im noch nicht gefertigten Werkstück"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Ein digitaler Versatz nach einer Registrierung kann an der Datenzuordnung liegen.",
       "merksatz": "Änderung der Daten zuerst nachvollziehen.",
       "case": 3,
@@ -277,12 +277,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Welcher nächste Schritt schützt die freigegebene Ästhetik?",
       "options": [
-        "Den abweichenden Datensatz ungeprüft fräsen.",
-        "Die Front bezugslos spiegeln.",
-        "Die freigegebenen Anprobefotos löschen.",
-        "Referenzpunkte und Versionen abgleichen, Zuordnung korrigieren und den aktualisierten Entwurf bestätigen lassen."
+        "Die Front bezugslos spiegeln",
+        "Referenzen und Versionen prüfen, Zuordnung bestätigen lassen",
+        "Den abweichenden Datensatz ungeprüft fräsen",
+        "Die freigegebenen Anprobefotos löschen"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Korrigierte Daten müssen mit der abgestimmten ästhetischen Referenz übereinstimmen.",
       "merksatz": "Neue Version erneut freigeben lassen.",
       "case": 3,
@@ -292,12 +292,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Welcher Eintrag ist zur Qualitätssicherung sinnvoll?",
       "options": [
-        "Nur der Dateiname ohne Versionsbezug.",
-        "Keine Dokumentation, da der Fehler digital war.",
-        "Nur die Anzahl der verwendeten Bildschirmfenster.",
-        "Dokumentation von Registrierprüfung, korrigierter Version und bestätigtem Freigabestand."
+        "Nur der Dateiname ohne Versionsbezug",
+        "Registrierung, korrigierte Version und Freigabe",
+        "Nur die Anzahl der verwendeten Bildschirmfenster",
+        "Keine Dokumentation, da der Fehler digital war"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Die Datenhistorie stellt die Nachvollziehbarkeit der Produktionsgrundlage sicher.",
       "merksatz": "Eine geprüfte digitale Version sichern.",
       "case": 3,
@@ -307,10 +307,10 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Welche kombinierte Erklärung ist möglich?",
       "options": [
-        "Verminderte Basisauflage und wiederkehrende Biegung in einem mechanisch ungünstigen Abschnitt.",
-        "Ausschließlich ein unmoderner Zahnfarbton.",
-        "Die grundsätzliche Unzerbrechlichkeit reparierter Basen.",
-        "Eine zu hohe Lichtleistung beim Gesichtsscan als alleinige Ursache."
+        "Mangelnde Basisauflage und wiederholte Biegung",
+        "Die grundsätzliche Unzerbrechlichkeit reparierter Basen",
+        "Eine zu hohe Lichtleistung beim Gesichtsscan als alleinige Ursache",
+        "Ausschließlich ein unmoderner Zahnfarbton"
       ],
       "correct": 0,
       "explanation": "Veränderte Lagerverhältnisse und ungünstige Geometrie können die Biegebeanspruchung erhöhen.",
@@ -322,12 +322,12 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Wie entscheidest du zwischen erneuter Reparatur, Unterfütterung und Neuanfertigung?",
       "options": [
-        "Immer erneut dieselbe Reparatur durchführen.",
-        "Nur die billigste Maßnahme wählen.",
-        "Auf Grundlage der klinischen Passung, Belastungssituation, übrigen Prothesenfunktion und Materialeignung mit der Praxis abstimmen.",
-        "Unabhängig vom Befund grundsätzlich unterfüttern."
+        "Nur die billigste Maßnahme wählen",
+        "Passung, Last, Funktion und Material klinisch abstimmen",
+        "Unabhängig vom Befund grundsätzlich unterfüttern",
+        "Immer erneut dieselbe Reparatur durchführen"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Die Instandsetzungsart muss dem Gesamtzustand der Versorgung entsprechen.",
       "merksatz": "Nicht jeder Bruch ist sinnvoll erneut reparierbar.",
       "case": 4,
@@ -337,10 +337,10 @@ window.TRAININGS["lf7-fehleranalyse"] = {
     {
       "question": "Welcher Abschluss hilft, weitere Wiederholungsfehler zu vermeiden?",
       "options": [
-        "Nur die fertige Arbeit wiegen.",
-        "Die Ursache ungeklärt als Bedienfehler bezeichnen.",
-        "Befunde, abgestimmte Maßnahme, Endkontrolle und klinisch zu prüfende Punkte dokumentieren.",
-        "Die vorherige Reparaturhistorie verwerfen."
+        "Die Ursache ungeklärt als Bedienfehler bezeichnen",
+        "Nur die fertige Arbeit wiegen",
+        "Befund, Maßnahme, End- und klinische Kontrolle",
+        "Die vorherige Reparaturhistorie verwerfen"
       ],
       "correct": 2,
       "explanation": "Die nachvollziehbare Ursachen- und Ergebnissicherung unterstützt Qualität und Kommunikation.",

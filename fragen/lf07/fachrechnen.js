@@ -42,9 +42,9 @@ window.TRAININGS["lf7-rechnen"] = {
     {
       "question": "Welcher rechnerische mittlere Druck entsteht?",
       "options": [
-        "23520 N/mm²",
         "0,84 N/mm²",
         "3,33 N/mm²",
+        "23520 N/mm²",
         "0,30 N/mm²"
       ],
       "correct": 3,
@@ -70,12 +70,12 @@ window.TRAININGS["lf7-rechnen"] = {
     {
       "question": "Wie groß ist der mittlere Druck in N/mm²?",
       "options": [
-        "0,08 N/mm²",
         "8,00 N/mm²",
-        "0,80 N/mm²",
-        "0,008 N/mm²"
+        "0,08 N/mm²",
+        "0,008 N/mm²",
+        "0,80 N/mm²"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Bei Flächeneinheiten gilt 1 cm² = 100 mm².",
       "merksatz": "Längenumrechnung bei Flächen quadrieren.",
       "title": "Auflagefläche umrechnen",
@@ -98,12 +98,12 @@ window.TRAININGS["lf7-rechnen"] = {
     {
       "question": "Welches Moment wirkt rechnerisch?",
       "options": [
+        "5,625 Nmm",
         "360 Nmm",
         "53 Nmm",
-        "5,625 Nmm",
         "360 Nm"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Das Moment entspricht dem Produkt aus Kraft und senkrechtem Hebelarm.",
       "merksatz": "Die Längeneinheit bestimmt die Momenteinheit.",
       "title": "Moment an einer Kippachse",
@@ -126,12 +126,12 @@ window.TRAININGS["lf7-rechnen"] = {
     {
       "question": "Um wie viel Prozent sinkt das rechnerische Moment?",
       "options": [
-        "40 %",
+        "25 %",
         "60 %",
-        "4 %",
-        "25 %"
+        "40 %",
+        "4 %"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Die prozentuale Abnahme bezieht sich auf den ursprünglichen Wert.",
       "merksatz": "Differenz durch Ausgangswert.",
       "title": "Verminderung des Kippmoments",
@@ -159,11 +159,11 @@ window.TRAININGS["lf7-rechnen"] = {
       "question": "Welche Massen gehören rechnerisch zu Polymer und Monomer?",
       "options": [
         "7 g und 21 g",
-        "14 g und 14 g",
         "21 g und 7 g",
+        "14 g und 14 g",
         "24 g und 4 g"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Ein Massenverhältnis wird über die Summe der Verhältnisanteile berechnet. Es ist keine Herstellervorgabe.",
       "merksatz": "Gesamtmasse durch Summe der Anteile.",
       "title": "Mischungsanteile nach Masse",
@@ -186,12 +186,12 @@ window.TRAININGS["lf7-rechnen"] = {
     {
       "question": "Wie viel Material wird kalkuliert?",
       "options": [
-        "32,30 g",
         "43,70 g",
         "40,85 g",
+        "32,30 g",
         "38,15 g"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Der Zuschlag bezieht sich auf den gesamten Grundbedarf.",
       "merksatz": "Grundbedarf × Zuschlagsfaktor.",
       "title": "Materialreserve",
@@ -219,9 +219,9 @@ window.TRAININGS["lf7-rechnen"] = {
       "question": "Welche Länge ergibt sich rechnerisch danach?",
       "options": [
         "69,96 mm",
-        "70,42 mm",
+        "69,40 mm",
         "69,58 mm",
-        "69,40 mm"
+        "70,42 mm"
       ],
       "correct": 2,
       "explanation": "Im idealisierten linearen Modell wird die Ausgangslänge mit dem Restfaktor multipliziert.",
@@ -246,12 +246,12 @@ window.TRAININGS["lf7-rechnen"] = {
     {
       "question": "Welche rechnerische Längendifferenz ergibt sich?",
       "options": [
-        "0,7 mm",
         "1,7 mm",
         "2,7 mm",
+        "0,7 mm",
         "57,3 mm"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die Differenz zeigt nur den rechnerisch verbleibenden Platz. Daraus folgt noch keine klinische Aufstellungsvorgabe.",
       "merksatz": "Platzangebot minus Bedarf.",
       "title": "Platzangebot im Zahnsegment",
@@ -274,12 +274,12 @@ window.TRAININGS["lf7-rechnen"] = {
     {
       "question": "Wie hoch sind die angesetzten Materialkosten?",
       "options": [
-        "50,40 €",
-        "5,04 €",
         "4,20 €",
-        "3,50 €"
+        "50,40 €",
+        "3,50 €",
+        "5,04 €"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Der Verbrauch wird mit dem Einheitspreis multipliziert.",
       "merksatz": "Grammverbrauch × Euro pro Gramm.",
       "title": "Basismaterialkosten",
@@ -306,12 +306,12 @@ window.TRAININGS["lf7-rechnen"] = {
     {
       "question": "Wie hoch ist die rechnerische Summe?",
       "options": [
+        "108,40 €",
         "92,40 €",
         "103,40 €",
-        "80,00 €",
-        "108,40 €"
+        "80,00 €"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Die Zeit wird in Stunden umgerechnet; die Materialkosten werden anschließend addiert.",
       "merksatz": "Arbeitskosten plus Materialkosten.",
       "title": "Aufstellungs- und Materialkosten",

@@ -127,12 +127,12 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Welche Ursachen sind zu untersuchen?",
       "options": [
-        "Geometrie, Kerbwirkung, Werkstoffintegrität, Belastung und Verarbeitungsdaten.",
-        "Nur der Glanz des Pontics.",
-        "Ausschließlich ein hypothetischer Fehler der Praxis.",
-        "Nur der Befestigungsfarbton."
+        "Nur der Glanz des Pontics",
+        "Ausschließlich ein hypothetischer Fehler der Praxis",
+        "Geometrie, Kerben, Material, Belastung und Prozess",
+        "Nur der Befestigungsfarbton"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Das Bruchbild erlaubt Hypothesen, die durch weitere Befunde geprüft werden müssen.",
       "merksatz": "Bruch multifaktoriell analysieren.",
       "case": 0,
@@ -142,12 +142,12 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Wie ist über die weitere Versorgung zu entscheiden?",
       "options": [
-        "Die Kerbe mit Glasur überdecken.",
-        "Die Bruchstelle unabhängig vom Werkstoff mit beliebigem Kunststoff verbinden.",
-        "Material- und Schadensbefund mit der Praxis klären und eine geeignete Neufertigung oder zulässige Reparatur abstimmen.",
-        "Den Rest ohne Prüfung freigeben."
+        "Die Bruchstelle unabhängig vom Werkstoff mit beliebigem Kunststoff verbinden",
+        "Die Kerbe mit Glasur überdecken",
+        "Den Rest ohne Prüfung freigeben",
+        "Schaden und Material prüfen, Reparatur oder Neufertigung gemeinsam abstimmen"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Eine sichere tragende Struktur muss wiederhergestellt werden.",
       "merksatz": "Strukturschaden nicht kaschieren.",
       "case": 0,
@@ -157,12 +157,12 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Was hilft, den Fehler künftig zu vermeiden?",
       "options": [
-        "Verbinder immer niedriger gestalten.",
-        "Die Geometrie nur anhand der Gesamtmasse bewerten.",
-        "Auf digitale Schnittkontrollen verzichten.",
-        "Querschnitt und Übergangsradius systemgerecht prüfen sowie Kontakt- und Prozessdaten dokumentieren."
+        "Die Geometrie nur anhand der Gesamtmasse bewerten",
+        "Querschnitt und Übergangsradius systemgerecht prüfen sowie Kontakt- und Prozessdaten dokumentieren",
+        "Auf digitale Schnittkontrollen verzichten",
+        "Verbinder immer niedriger gestalten"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Kontrollierte Konstruktion reduziert vermeidbare Schwachstellen.",
       "merksatz": "Kritische Geometrie vor Fertigung prüfen.",
       "case": 0,
@@ -172,12 +172,12 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Wie gehst du bei der Ursachenklärung vor?",
       "options": [
-        "Aufsetzweg, Innenkontakte, relative Pfeilerlage und Entwurfs- sowie Fertigungsdaten systematisch vergleichen.",
-        "Alle Pfeilerinnenseiten ohne Messung vollständig ausschleifen.",
-        "Die Farbgebung prüfen und den Sitz ignorieren.",
-        "Das Kippeln durch stärkeren Druck beseitigen."
+        "Das Kippeln durch stärkeren Druck beseitigen",
+        "Aufsetzweg, Innenkontakte, Pfeilerlage und Prozessdaten",
+        "Alle Pfeilerinnenseiten ohne Messung vollständig ausschleifen",
+        "Die Farbgebung prüfen und den Sitz ignorieren"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Sitzfehler können lokale oder die Gesamtkonstruktion betreffende Ursachen haben.",
       "merksatz": "Interferenz lokalisieren statt raten.",
       "case": 1,
@@ -187,10 +187,10 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Welche Maßnahme ist bei nachgewiesenem relevanten Gerüstverzug geeignet?",
       "options": [
-        "Den Modellstumpf dem verzogenen Gerüst anpassen.",
-        "Nur die Ränder polieren.",
-        "Die Brücke beim Aufsetzen gewaltsam elastisch spannen.",
-        "Technisch zulässige Korrektur bewerten oder bei nicht sicher erreichbarer Passung neu fertigen."
+        "Nur die Ränder polieren",
+        "Den Modellstumpf dem verzogenen Gerüst anpassen",
+        "Die Brücke beim Aufsetzen gewaltsam elastisch spannen",
+        "Zulässige Korrektur oder erneute Fertigung"
       ],
       "correct": 3,
       "explanation": "Der patientenbezogene Aufsetzweg darf nicht durch Modellmanipulation ersetzt werden.",
@@ -202,10 +202,10 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Wie prüfst du den Erfolg?",
       "options": [
-        "Nur die korrigierte Fläche betrachten.",
-        "Vollständigen Sitz aller Verankerungen, Randschluss und Stabilität erneut am geprüften Modell kontrollieren.",
-        "Den Sitz eines Pfeilers als Nachweis für alle verwenden.",
-        "Nur die Glanzprüfung wiederholen."
+        "Den Sitz eines Pfeilers als Nachweis für alle verwenden",
+        "Gesamtsitz, Randschluss und Stabilität prüfen",
+        "Nur die Glanzprüfung wiederholen",
+        "Nur die korrigierte Fläche betrachten"
       ],
       "correct": 1,
       "explanation": "Die Korrektur muss im gesamten Gerüst funktionieren.",
@@ -217,10 +217,10 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Welche Eigenschaften begünstigen das geschilderte Problem?",
       "options": [
-        "Schlecht zugängliche konkave Geometrie und raue Oberflächen.",
-        "Ein hoher E-Modul allein.",
-        "Nur die gewählte Farbskala.",
-        "Eine glatte, frei zugängliche Oberfläche."
+        "Konkave, raue und unzugängliche Flächen",
+        "Eine glatte, frei zugängliche Oberfläche",
+        "Ein hoher E-Modul allein",
+        "Nur die gewählte Farbskala"
       ],
       "correct": 0,
       "explanation": "Geometrie und Oberflächenzustand beeinflussen die Reinigungsmöglichkeit.",
@@ -232,12 +232,12 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Welche Korrekturentscheidung ist geeignet?",
       "options": [
-        "Klinisch benötigtes Profil abstimmen und werkstoffgerecht nacharbeiten, sofern Mindestgeometrie und Integrität erhalten bleiben.",
-        "Die Tasche mit rauem Provisoriumsmaterial füllen.",
-        "Eine aggressive Gewebeauflage als Standard planen.",
-        "Alle Basalflächen beliebig tief ausschleifen."
+        "Eine aggressive Gewebeauflage als Standard planen",
+        "Die Tasche mit rauem Provisoriumsmaterial füllen",
+        "Alle Basalflächen beliebig tief ausschleifen",
+        "Profil abstimmen und bei erhaltener Mindeststärke korrigieren"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Hygienefähigkeit darf nicht durch eine Schwächung der tragenden Struktur erkauft werden.",
       "merksatz": "Formkorrektur kontrolliert durchführen.",
       "case": 2,
@@ -247,12 +247,12 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Was wird nach der Nacharbeit bewertet?",
       "options": [
-        "Nur der Fräserdurchmesser.",
-        "Nur die Farbe der Kontaktstelle.",
-        "Pflegezugänglichkeit, Oberflächenfinish, Restquerschnitte, Gewebeprofil und Funktion.",
-        "Ausschließlich die Höhe des Arbeitsmodells."
+        "Pflegezugang, Finish, Querschnitt, Gewebe, Funktion",
+        "Ausschließlich die Höhe des Arbeitsmodells",
+        "Nur der Fräserdurchmesser",
+        "Nur die Farbe der Kontaktstelle"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die Nacharbeit muss Hygiene und technische Qualität zusammen verbessern.",
       "merksatz": "Hygiene und Integrität erneut prüfen.",
       "case": 2,
@@ -262,10 +262,10 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Welche Faktoren gehören zur Analyse?",
       "options": [
-        "Ein grundsätzlich falsches Material ohne Untersuchung behaupten.",
-        "Nur der WAK des Modellgipses.",
-        "Haftflächenzustand, Materialsystem, Kontamination, Passung und funktionelle Beanspruchung.",
-        "Nur die Pontic-Farbe."
+        "Ein grundsätzlich falsches Material ohne Untersuchung behaupten",
+        "Nur der WAK des Modellgipses",
+        "Haftflächen, System, Kontamination, Sitz und Belastung",
+        "Nur die Pontic-Farbe"
       ],
       "correct": 2,
       "explanation": "Eine gelöste Befestigung kann verschiedene Ursachen haben, die gemeinsam geklärt werden.",
@@ -277,12 +277,12 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Wie kann das Labor eine erneute Befestigung unterstützen?",
       "options": [
-        "Die Haftfläche ungeprüft mit Glasur beschichten.",
-        "Restaurationszustand und abgestimmtes materialgerechtes Aufarbeitungsprotokoll klären; klinische Entscheidung der Praxis überlassen.",
-        "Eine erneute Befestigung ohne Zustandsprüfung garantieren.",
-        "Einen beliebigen Klebstoff für jede Situation empfehlen."
+        "Restaurationszustand und Aufarbeitungsprotokoll klinisch klären",
+        "Die Haftfläche ungeprüft mit Glasur beschichten",
+        "Einen beliebigen Klebstoff für jede Situation empfehlen",
+        "Eine erneute Befestigung ohne Zustandsprüfung garantieren"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Eine erneute Befestigung setzt geeignete Voraussetzungen und ein passendes System voraus.",
       "merksatz": "Vor Wiederbefestigung Zustand klären.",
       "case": 3,
@@ -292,12 +292,12 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Welche Dokumentation ist künftig hilfreich?",
       "options": [
-        "Nur der Wochentag der Abgabe.",
-        "Werkstoffdaten, definierter Übergabezustand der Haftfläche und abgestimmtes Befestigungssystem.",
-        "Nur die Fräszeit.",
-        "Nur die Verpackungsfarbe."
+        "Nur der Wochentag der Abgabe",
+        "Nur die Fräszeit",
+        "Werkstoffdaten, Haftflächenzustand und Befestigung",
+        "Nur die Verpackungsfarbe"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Nachvollziehbare Material- und Prozessinformationen helfen bei der Kommunikation.",
       "merksatz": "Haftflächenzustand dokumentieren.",
       "case": 3,
@@ -307,12 +307,12 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Welche erste technische Hypothese ist besonders naheliegend?",
       "options": [
-        "Ausschließlich zu starke klinische Kaukräfte vor Eingliederung.",
-        "Falsche Zuordnung von Material- oder Schrumpfungsfaktor beziehungsweise Abweichung im Sinterprozess.",
-        "Nur eine zu große Polierbürste.",
-        "Eine identische falsche Zahnfarbe bei allen Patientinnen und Patienten."
+        "Eine identische falsche Zahnfarbe bei allen Patientinnen und Patienten",
+        "Ausschließlich zu starke klinische Kaukräfte vor Eingliederung",
+        "Schrumpffaktor-, Material- oder Sinterfehler",
+        "Nur eine zu große Polierbürste"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Der gemeinsame Prozessbezug spricht für die Prüfung systematischer Ursachen.",
       "merksatz": "Serienabweichung am Prozess verfolgen.",
       "case": 4,
@@ -322,12 +322,12 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Was ist vor einer weiteren Produktion erforderlich?",
       "options": [
-        "Den Fehler nur bei der nächsten Lieferung beachten.",
-        "Alle Innenflächen der Serie pauschal ausfräsen.",
-        "Betroffene Arbeiten sperren, Chargendaten und Einstellungen mit den Vorgaben abgleichen, Prozess prüfen.",
-        "Korrekturfaktor ohne Datenbasis mehrfach erhöhen."
+        "Den Fehler nur bei der nächsten Lieferung beachten",
+        "Sperren, Charge, Einstellungen und Prozess prüfen",
+        "Alle Innenflächen der Serie pauschal ausfräsen",
+        "Korrekturfaktor ohne Datenbasis mehrfach erhöhen"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Kontrollierte Fehlerbehebung verhindert weitere Ausschussserien.",
       "merksatz": "Nicht weiterproduzieren, solange Ursache ungeklärt.",
       "case": 4,
@@ -337,12 +337,12 @@ window.TRAININGS["lf10-fehleranalyse"] = {
     {
       "question": "Wie bestätigst du die Korrektur?",
       "options": [
-        "Den Brennofen ohne Referenzprüfung freigeben.",
-        "Nur den geänderten Dateinamen kontrollieren.",
-        "Alle alten Daten löschen, ohne den Fehler zu dokumentieren.",
-        "Geeignete Prüfkörper oder Referenzarbeiten mit Sollmaßen vergleichen und Ergebnisse dokumentieren."
+        "Referenzmaße dokumentiert vergleichen",
+        "Alle alten Daten löschen, ohne den Fehler zu dokumentieren",
+        "Den Brennofen ohne Referenzprüfung freigeben",
+        "Nur den geänderten Dateinamen kontrollieren"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Die Wirksamkeit einer Prozessänderung muss nachvollziehbar sein.",
       "merksatz": "Referenzmessung bestätigt Maßkorrektur.",
       "case": 4,

@@ -175,12 +175,12 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Das Registrat kippelt auf dem Unterkiefermodell. Wie gehst du vor?",
       "options": [
-        "Ursache der Instabilität prüfen und Verwendbarkeit klären",
-        "Modelle anhand der Zahnkontakte ausrichten",
         "Registrat mit einer Wachsschicht stabilisieren",
-        "Registrat unter gleichmäßigem Druck stabilisieren"
+        "Registrat unter gleichmäßigem Druck stabilisieren",
+        "Instabilität und Verwendbarkeit klären",
+        "Modelle anhand der Zahnkontakte ausrichten"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Ein instabiles Registrat kann die Kieferrelation verfälschen. Vor Montage muss die Ursache geklärt werden.",
       "merksatz": "Eine sichere Montage braucht eine verlässliche Relation.",
       "case": 0,
@@ -189,12 +189,12 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Wie orientierst du das Oberkiefermodell?",
       "options": [
-        "Anhand der Gelenkbahnwinkel",
-        "Mithilfe der Gesichtsbogenregistrierung",
+        "Anhand der Unterkieferzahnreihe",
         "Mithilfe eines mittelwertigen Montagebehelfs",
-        "Anhand der Unterkieferzahnreihe"
+        "Mithilfe der Gesichtsbogenregistrierung",
+        "Anhand der Gelenkbahnwinkel"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Der Gesichtsbogen dient der räumlichen Orientierung; Bewegungsparameter werden getrennt eingestellt.",
       "merksatz": "Orientierung und Bewegungseinstellung trennen.",
       "case": 0,
@@ -203,12 +203,12 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Welche Einstellung entspricht den Auftragsdaten?",
       "options": [
-        "Sagittal R 32°, L 38°; Bennett R 12°, L 15°",
         "Sagittal R 38°, L 32°; Bennett R 15°, L 12°",
         "Sagittal R 38°, L 32°; Bennett R 12°, L 15°",
-        "Sagittal R 35°, L 35°; Bennett R 15°, L 12°"
+        "Sagittal R 35°, L 35°; Bennett R 15°, L 12°",
+        "Sagittal R 32°, L 38°; Bennett R 12°, L 15°"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Individuelle Parameter müssen seitenrichtig und systemgerecht übertragen werden.",
       "merksatz": "Parameter seitenrichtig übertragen.",
       "case": 0,
@@ -217,12 +217,12 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Wie bereitest du die Unterschnitte vor?",
       "options": [
-        "Gezielt entsprechend Einschubrichtung und Werkstoff ausblocken",
         "Die gesamte Innenfläche gleichmäßig erweitern",
+        "Einschubgerecht und werkstoffgerecht ausblocken",
         "Sämtliche Unterschnitte vollständig ausblocken",
         "Sämtliche Unterschnitte erhalten und außen polieren"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Gezielte Ausblockung erhält geeignete Retentionsbereiche und verhindert Blockierungen.",
       "merksatz": "Unterschnitte kontrolliert nutzen.",
       "case": 1,
@@ -231,12 +231,12 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Warum ist die Folie am Höcker dünner als ursprünglich?",
       "options": [
-        "Unvollständige Abkühlung der Folie",
         "Unzureichende chemische Vernetzung",
         "Lokale Materialdehnung beim Tiefziehen",
+        "Unvollständige Abkühlung der Folie",
         "Fehlerhafte Modellmontage"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Die Folie wird über die Modellgeometrie unterschiedlich gedehnt. Die Endstärke muss geprüft werden.",
       "merksatz": "Endstärke nach Formgebung prüfen.",
       "case": 1,
@@ -245,10 +245,10 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Wie bereitest du die Verbundfläche vor?",
       "options": [
+        "Bis zum Hochglanz polieren",
         "Unabhängig vom Werkstoff mit Monomer benetzen",
         "Mit Modellisolierung beschichten",
-        "Bis zum Hochglanz polieren",
-        "Entsprechend dem freigegebenen Werkstoffsystem konditionieren"
+        "Systemgerechte Konditionierung"
       ],
       "correct": 3,
       "explanation": "Vorbehandlung und Haftvermittler richten sich nach dem Werkstoffsystem.",
@@ -260,11 +260,11 @@ window.TRAININGS["lf3-praxis"] = {
       "question": "Wie gehst du mit fehlenden retentionsrelevanten Scandaten um?",
       "options": [
         "Automatische Netzglättung verwenden",
-        "Ergänzende Scandaten erfassen lassen",
+        "Größeren Innenabstand einstellen",
         "Gegenüberliegenden Molaren spiegeln",
-        "Größeren Innenabstand einstellen"
+        "Ergänzungsscan anfordern"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Rechnerisch ergänzte Flächen bilden die tatsächliche Anatomie nicht zuverlässig ab.",
       "merksatz": "Vollständige Daten sichern.",
       "case": 2,
@@ -273,12 +273,12 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Wie korrigierst du die lokale Wandstärke von 1,2 mm?",
       "options": [
-        "Bereich unter Berücksichtigung der Funktion verstärken",
         "Bereich durch feinere Frässtrategie verstärken",
         "Bereich durch gleichmäßige Randkürzung stabilisieren",
-        "Bereich durch größeren Innenabstand entlasten"
+        "Bereich durch größeren Innenabstand entlasten",
+        "Bereich unter Berücksichtigung der Funktion verstärken"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Die Mindeststärke von 1,5 mm muss zusammen mit der Funktion eingehalten werden.",
       "merksatz": "Materialstärke und Funktion gemeinsam sichern.",
       "case": 2,
@@ -288,7 +288,7 @@ window.TRAININGS["lf3-praxis"] = {
       "question": "Ein Innenbereich ist für den Fräser nicht erreichbar. Was ist sinnvoll?",
       "options": [
         "Drehzahl erhöhen und Geometrie beibehalten",
-        "Werkzeuggeometrie prüfen und Konstruktion oder CAM anpassen",
+        "Werkzeug, CAD/CAM kontrollieren",
         "Vorschub reduzieren und Geometrie beibehalten",
         "Werkzeugzustellung erhöhen und Geometrie beibehalten"
       ],
@@ -301,12 +301,12 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Wie korrigierst du den statischen Frühkontakt?",
       "options": [
+        "Frühkontakt korrigieren, nachprüfen",
         "Gegenüberliegende Kaufläche gleichmäßig erhöhen",
-        "Gesamte rechte Kaufläche gleichmäßig reduzieren",
         "Sagittale Gelenkbahnneigung reduzieren",
-        "Markierten Frühkontakt gezielt reduzieren und erneut prüfen"
+        "Gesamte rechte Kaufläche gleichmäßig reduzieren"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Nach gesichertem Sitz wird der störende Kontakt gezielt bearbeitet und die Statik erneut geprüft.",
       "merksatz": "Gezielt korrigieren und kontrollieren.",
       "case": 3,
@@ -315,12 +315,12 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Wie behandelst du den nicht vorgesehenen Bewegungskontakt?",
       "options": [
+        "Interferenz entfernen, Führung kontrollieren",
         "Durch flachere Eckzahnführung erhalten",
         "Durch veränderte Artikulatorstellung ausgleichen",
-        "Gezielt beseitigen und Führung erneut prüfen",
         "Durch zusätzliche statische Kontaktfläche stabilisieren"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die Korrektur muss das verordnete Führungskonzept und die Mindeststärke erhalten.",
       "merksatz": "Dynamik nach Verordnung gestalten.",
       "case": 3,
@@ -329,12 +329,12 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Wie schließt du die Bearbeitung der Funktionsflächen ab?",
       "options": [
-        "Polieren und Randlänge gleichmäßig reduzieren",
+        "Polieren und funktionelle Kontakte erneut prüfen",
         "Polieren und vertikale Sperrung erhöhen",
-        "Polieren und sämtliche Kontakte verbreitern",
-        "Polieren und funktionelle Kontakte erneut prüfen"
+        "Polieren und Randlänge gleichmäßig reduzieren",
+        "Polieren und sämtliche Kontakte verbreitern"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Auch Politur kann Material abtragen; daher folgt eine erneute Funktionsprüfung.",
       "merksatz": "Oberflächenbearbeitung endet mit Kontrolle.",
       "case": 3,
@@ -343,10 +343,10 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Wie behandelst du die zu kurze Nachbelichtung?",
       "options": [
-        "Wegen vollständiger Modellpassung freigeben",
         "Intensiver polieren und weitergeben",
-        "Schiene sperren und systemkonforme Korrektur oder Neuanfertigung klären",
-        "Wegen gleichmäßiger Farbe freigeben"
+        "Wegen gleichmäßiger Farbe freigeben",
+        "Sperren und Korrektur oder Neufertigung klären",
+        "Wegen vollständiger Modellpassung freigeben"
       ],
       "correct": 2,
       "explanation": "Unzureichende Nachbelichtung kann mechanische und biologische Eigenschaften beeinträchtigen.",
@@ -358,11 +358,11 @@ window.TRAININGS["lf3-praxis"] = {
       "question": "Wie bearbeitest du die raue Stützstrukturansatzstelle?",
       "options": [
         "Randbereich mit zusätzlichem Kunststoff bedecken",
-        "Gesamten Rand kürzen und Einschubrichtung neu festlegen",
         "Lokal ausarbeiten, abrunden und Materialstärke prüfen",
-        "Gesamte Innenfläche ausschleifen und Retention neu einstellen"
+        "Gesamte Innenfläche ausschleifen und Retention neu einstellen",
+        "Gesamten Rand kürzen und Einschubrichtung neu festlegen"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Lokale Fehler werden werkstoffgerecht beseitigt, ohne die Konstruktion zu schwächen.",
       "merksatz": "Oberflächenfehler gezielt korrigieren.",
       "case": 4,
@@ -371,12 +371,12 @@ window.TRAININGS["lf3-praxis"] = {
     {
       "question": "Welche Kriterien sind für die Freigabe maßgeblich?",
       "options": [
-        "Prozesskonformität, Passung, Materialintegrität und Funktion",
-        "Modellpassung, Glanz, Fertigungsdauer und Verbrauch",
         "Volumen, Transparenz, Druckdauer und Modellgewicht",
-        "Randgestaltung, Farbe, Kosten und Verpackung"
+        "Randgestaltung, Farbe, Kosten und Verpackung",
+        "Prozesskonformität, Passung, Materialintegrität und Funktion",
+        "Modellpassung, Glanz, Fertigungsdauer und Verbrauch"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Die Freigabe umfasst Prozess, Werkstück und Funktion; die klinische Kontrolle erfolgt in der Praxis.",
       "merksatz": "Qualität umfasst Prozess und Funktion.",
       "case": 4,

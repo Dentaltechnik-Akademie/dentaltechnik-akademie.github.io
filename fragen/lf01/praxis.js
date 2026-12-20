@@ -5,10 +5,10 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Abformung ohne Desinfektionsangabe erhalten. Was tun?",
       "options": [
-        "Mit Druckluft reinigen",
+        "Abformung im sauberen Bereich trocknen lassen",
         "Status klären und nach Hygieneplan aufbereiten",
-        "Offen lagern",
-        "Sofort ausgießen"
+        "Abformung ohne Klärung direkt ausgießen",
+        "Abformung mit Druckluft reinigen und archivieren"
       ],
       "correct": 1,
       "explanation": "Hygienestatus vor Verarbeitung klären.",
@@ -19,12 +19,12 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Riss im Bereich eines präparierten Zahns. Was tun?",
       "options": [
-        "Ignorieren",
-        "Beanstanden und Rücksprache halten",
-        "Mit Wachs füllen",
-        "Mit Gips verschließen"
+        "Beanstandung klären und Rücksprache halten",
+        "Riss mit Modellierwachs auffüllen",
+        "Randverlauf durch Beschleifen angleichen",
+        "Riss mit Gips ausfüllen und weiterarbeiten"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Ein Riss gefährdet die Maßhaltigkeit.",
       "merksatz": "Fehlerhafte Unterlagen nicht verarbeiten.",
       "case": 0,
@@ -34,11 +34,11 @@ window.TRAININGS["lf1-praxis"] = {
       "question": "Welcher Gips eignet sich für ein präzises Stumpfmodell?",
       "options": [
         "Modellierwachs",
-        "Typ IV",
-        "Typ II",
-        "Typ I"
+        "Gips Typ I",
+        "Gips Typ IV",
+        "Gips Typ II"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Typ IV hat hohe Festigkeit und geringe Expansion.",
       "merksatz": "Präzisionsmodelle brauchen geeignete Werkstoffe.",
       "case": 0,
@@ -47,10 +47,10 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Beim Ausgießen entstehen Luftblasen. Was verbessern?",
       "options": [
-        "Nicht anmischen",
+        "Gips auf einmal in die Abformung schütten",
         "Kontrolliert unter Vibration einfließen lassen",
-        "Schnell hineinschütten",
-        "Mehr Wasser"
+        "Wasseranteil zur besseren Fließfähigkeit erhöhen",
+        "Mischvorgang vor vollständiger Benetzung beenden"
       ],
       "correct": 1,
       "explanation": "Kontrolliertes Einfließen verdrängt Luft.",
@@ -61,12 +61,12 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Welcher Zahn ist 24?",
       "options": [
-        "Oberer linker Eckzahn",
-        "Oberer linker erster Prämolar",
-        "Unterer linker erster Molar",
-        "Oberer rechter erster Prämolar"
+        "UK links, erster Molar",
+        "OK rechts, erster Prämolar",
+        "OK links, Eckzahn",
+        "Oberer linker erster Prämolar"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Quadrant 2 ist der linke Oberkiefer.",
       "merksatz": "Quadrant vor Zahnnummer.",
       "case": 1,
@@ -75,10 +75,10 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Beim Trimmen entsteht viel Staub. Was tun?",
       "options": [
-        "Unterbrechen und Staubschutz sicherstellen",
-        "Ohne Schutz weiterarbeiten",
-        "Mit Druckluft verteilen",
-        "Drehzahl erhöhen"
+        "Arbeit stoppen und Staubschutz sicherstellen",
+        "Trimmvorgang bei unveränderter Absaugung fortsetzen",
+        "Drehzahl zur schnelleren Bearbeitung erhöhen",
+        "Staub mit Druckluft vom Modell abblasen"
       ],
       "correct": 0,
       "explanation": "Absaugung oder Nassbearbeitung reduziert Belastung.",
@@ -89,12 +89,12 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Modell lässt sich schwer entformen. Was tun?",
       "options": [
-        "Unkontrolliert erhitzen",
-        "Hammer verwenden",
+        "Sockel durch Schläge auf die Modellzähne lösen",
         "Vorsichtig werkstoffgerecht entformen",
-        "Zahnreihe herausbrechen"
+        "Abformmaterial zur Ablösung stark erhitzen",
+        "Modell über die Zahnreihe heraushebeln"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Kontrolliertes Entformen schützt feine Strukturen.",
       "merksatz": "Entformen ohne Gewalt.",
       "case": 2,
@@ -103,12 +103,12 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Scan hat relevante Datenlücke. Was tun?",
       "options": [
-        "Ignorieren",
-        "Nachscan anfordern",
-        "Verkleinern",
-        "Frei modellieren"
+        "Fehlende Fläche aus der Okklusionsansicht rekonstruieren",
+        "Datenlücke anhand des Nachbarzahns frei ergänzen",
+        "Verlässlichen Nachscan anfordern",
+        "Digitales Modell gleichmäßig skalieren"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Fehlende Anatomie muss zuverlässig erfasst werden.",
       "merksatz": "Keine Anatomie erfinden.",
       "case": 2,
@@ -117,12 +117,12 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Bissregistrat lässt sich nicht eindeutig positionieren. Was tun?",
       "options": [
-        "Registrat und Modelle prüfen, Rücksprache",
-        "Modelle beschleifen",
-        "Ohne Zuordnung weitergeben",
-        "Gewaltsam aufdrücken"
+        "Modelle so beschleifen, dass das Registrat aufliegt",
+        "Registrat durch stärkeren Druck auf die Modelle setzen",
+        "Relation und Modelle prüfen, Rücksprache halten",
+        "Modelle ohne eindeutiges Registrat in den Artikulator montieren"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Unsichere Zuordnung verursacht Okklusionsfehler.",
       "merksatz": "Kieferrelation sichern.",
       "case": 2,
@@ -131,12 +131,12 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Zwei Modelle ohne Kennzeichnung. Was tun?",
       "options": [
-        "Erraten",
-        "Nach Größe zuordnen",
-        "Stoppen und Identität klären",
-        "Zusammen archivieren"
+        "Fertigung stoppen und Identität sicher klären",
+        "Modelle entsprechend der Größe den Aufträgen zuweisen",
+        "Beide Modelle unter einer gemeinsamen Nummer ablegen",
+        "Zahnstellung mit den Auftragsnummern schätzen"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Eindeutige Zuordnung verhindert Verwechslung.",
       "merksatz": "Keine Bearbeitung ohne Zuordnung.",
       "case": 3,
@@ -145,10 +145,10 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Waage zeigt vor Dosierung nicht null. Was tun?",
       "options": [
-        "Wasser nach Gefühl",
-        "Mischzeit verlängern",
-        "Ignorieren",
-        "Tarieren und erneut abwiegen"
+        "Anmischzeit proportional zur Anzeige verlängern",
+        "Anzeige bei der Einwaage ungeprüft übernehmen",
+        "Wasseranteil nach Konsistenz der Mischung korrigieren",
+        "Waage tarieren und erneut dosieren"
       ],
       "correct": 3,
       "explanation": "Tarieren ermöglicht korrekte Dosierung.",
@@ -159,12 +159,12 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Anmischbecher enthält alte Gipsreste. Was tun?",
       "options": [
-        "Mit neuem Pulver mischen",
-        "Wasser nachfüllen",
-        "Gründlich reinigen",
-        "Schneller rühren"
+        "Mischzeit bei vorhandenen Gipsresten verkürzen",
+        "Becher vollständig reinigen",
+        "Wasser zur Auflösung der festen Reste nachfüllen",
+        "Gipsreste mit neuem Pulver vermischen"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Reste können als Kristallisationskeime wirken.",
       "merksatz": "Saubere Geräte sichern Qualität.",
       "case": 3,
@@ -173,12 +173,12 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Modell kippelt. Was tun?",
       "options": [
-        "Zahnflächen abschleifen",
-        "Sockelunterseite plan bearbeiten",
-        "In Wasser auflösen",
-        "Zähne mit Wachs überziehen"
+        "Sockel durch Einlegen in Wasser auflösen",
+        "Höcker zur Anpassung an die Ebene abschleifen",
+        "Modellzähne mit Wachs abdecken",
+        "Sockelunterseite plan bearbeiten"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Plane Standfläche stabilisiert das Modell.",
       "merksatz": "Sockel plan, Anatomie unverändert.",
       "case": 4,
@@ -187,10 +187,10 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Auftrag enthält widersprüchliche Zahnnummern. Was tun?",
       "options": [
-        "Dokumentieren und mit Praxis klären",
-        "Nächstgelegenen Zahn bearbeiten",
-        "Selbst ändern",
-        "Nummer löschen"
+        "Abweichung dokumentiert mit der Praxis klären",
+        "Zahnnummer anhand der sichtbaren Lücke ändern",
+        "Am nächstgelegenen Zahn die Arbeit beginnen",
+        "Auftragsnummer löschen und weiterarbeiten"
       ],
       "correct": 0,
       "explanation": "Unklare Auftragsdaten vor Fertigung klären.",
@@ -201,12 +201,12 @@ window.TRAININGS["lf1-praxis"] = {
     {
       "question": "Welche Kontrolle vor Modellfreigabe?",
       "options": [
-        "Nur Gewicht",
+        "Modellgewicht, Sockelhöhe, Verpackungsmaß und Farbe",
+        "Druckfestigkeit, Werkzeugpreis und Sockelbreite",
         "Vollständigkeit, Oberfläche, Maßhaltigkeit, Zuordnung",
-        "Keine Kontrolle",
-        "Nur Farbe"
+        "Gipscharge, Mischdauer, Modellfarbe und Lieferdatum"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Systematische Kontrolle sichert Arbeitsunterlagen.",
       "merksatz": "Keine Freigabe ohne Kontrolle.",
       "case": 4,

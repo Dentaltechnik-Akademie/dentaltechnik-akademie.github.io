@@ -5,12 +5,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche Zuordnung ist bei einer klassischen Doppelkrone fachgerecht?",
       "options": [
-        "Sekundärkrone auf dem Pfeiler, Primärkrone in der Kunststoffbasis.",
-        "Beide Kronen unabhängig voneinander fest auf zwei getrennten Zähnen.",
-        "Primärkrone auf dem Pfeiler, Sekundärkrone in der herausnehmbaren Prothese.",
-        "Primär- und Sekundärkrone werden dauerhaft unlösbar miteinander verbunden."
+        "Primärkrone auf Pfeiler, Sekundärkrone im Zahnersatz",
+        "Sekundärkrone auf Pfeiler, Primärkrone im Zahnersatz",
+        "Beide Kronen auf getrennten Pfeilerzähnen fixiert",
+        "Beide Kronen untereinander dauerhaft fest verbunden"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Ineinanderpassende Kronenelemente bilden eine lösbare prothetische Verankerung.",
       "merksatz": "Primär fest, Sekundär herausnehmbar.",
       "category": "Fachwissen und Anwendung"
@@ -18,12 +18,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche Paarung beschreibt die Haltemechanismen klassischer Doppelkronelemente am besten?",
       "options": [
-        "Beide ausschließlich Halt durch eine Klebeverbindung zwischen den Kronen.",
-        "Parallelwandig überwiegend Friktion, konisch Klemmwirkung in Endposition.",
-        "Beide grundsätzlich ohne Kontakt zwischen den Passungsflächen.",
-        "Parallelwandig ausschließlich Keilwirkung, konisch nur magnetischer Halt."
+        "Zylinder: Friktion; Konus: Scharnierführung",
+        "Zylinder: Magnetkraft; Konus: Friktion",
+        "Zylinder: Keilwirkung; Konus: Friktion",
+        "Zylinder: Friktion; Konus: Keilwirkung"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Die Geometrie beeinflusst die vorgesehene Haltewirkung.",
       "merksatz": "Doppelkronensysteme nach Funktionsprinzip unterscheiden.",
       "category": "Fachwissen und Anwendung"
@@ -31,10 +31,10 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche klinische Information betrifft die Eignung von Verankerungszähnen besonders?",
       "options": [
-        "Nur das verwendete Modellmaterial.",
-        "Nur die verfügbare Schichtdicke des sichtbaren Kunststoffs.",
-        "Ausschließlich die gewünschte Zahnfarbe.",
-        "Zustand des Zahnhalteapparats sowie die prognostisch beurteilte Restzahnsituation."
+        "Zementart und Verblendmaterial",
+        "Zahnfarbe und Sattelkunststoff",
+        "Modellgips und Schichtstärke",
+        "Parodontalbefund und Restzahnprognose"
       ],
       "correct": 3,
       "explanation": "Klinische Pfeilerbefunde bilden die Grundlage einer geeigneten Lagerungsplanung.",
@@ -44,12 +44,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Wie wird eine geeignete Einschubrichtung für eine starre Mehrpfeilerversorgung festgelegt?",
       "options": [
-        "Nur die stärkste Neigung des Modellsockels übernehmen.",
-        "Pfeilerachsen, Präparationsform und geplante Führungsflächen gemeinsam analysieren.",
-        "Für jeden Pfeiler eine technisch unabhängige Richtung vorgeben.",
-        "Den Entnahmeweg erst nach Abschluss der Kunststoffverarbeitung bestimmen."
+        "Modellsockelneigung auf den gesamten Entwurf übertragen",
+        "Fräsachsen für alle Pfeiler unabhängig voneinander wählen",
+        "Einschubrichtung nach Einbindung der Sekundärteile bestimmen",
+        "Pfeilerachsen, Präparation und Führungsflächen gemeinsam gemeinsam abstimmen"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Die einzelnen Verankerungen müssen gemeinsam einsetzbar sein.",
       "merksatz": "Gemeinsamen Entnahmeweg früh festlegen.",
       "category": "Fachwissen und Anwendung"
@@ -57,10 +57,10 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Was ist bei der Auswahl eines konfektionierten Geschiebes zu berücksichtigen?",
       "options": [
-        "Systemeignung, Platzbedarf, Anschlussbedingungen und Funktion im vorgesehenen Lagerungskonzept.",
-        "Nur das Aussehen der Patrize im Katalog.",
-        "Ausschließlich die geringste Größe des Bauteils.",
-        "Die freie Vermischung aller Markenkomponenten."
+        "Systemeignung, Platzangebot, Anschluss und Lagerung",
+        "Kleinste Baugröße bei beliebiger Anschlussgeometrie",
+        "Passende Außenabmessung unabhängig von der Systemfreigabe",
+        "Patrizenfarbe, Packungsmaß und gewünschte Sattelform"
       ],
       "correct": 0,
       "explanation": "Vorgefertigte Elemente müssen mit Auftrag und vorgesehenem System kompatibel sein.",
@@ -70,10 +70,10 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche Funktion kann ein passender Anker mit Matrize erfüllen?",
       "options": [
-        "Erzeugen einer permanenten Schweißverbindung zwischen allen Bauteilen.",
-        "Definierte lösbare Retention eines herausnehmbaren Zahnersatzanteils.",
-        "Automatische Festlegung der Bisshöhe.",
-        "Ausschließlich Kennzeichnung einer Modellstumpfposition."
+        "Einstellung der vertikalen Kieferrelation",
+        "Definierte lösbare Retention des Zahnersatzes",
+        "Dauerhafte stoffschlüssige Verbindung der Teile",
+        "Positionierung herausnehmbarer Modellstümpfe"
       ],
       "correct": 1,
       "explanation": "Anker und Gegenstück stellen eine systembezogen definierte Verbindung her.",
@@ -83,12 +83,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche Eigenschaft eines beweglichen Verbindungskonzepts unterscheidet es von einem starren?",
       "options": [
-        "Die vorgesehene relative Bewegungsmöglichkeit zwischen den verbundenen Teilen.",
-        "Die generelle Eignung für jede klinische Situation.",
-        "Der vollständige Verzicht auf alle Halteelemente.",
-        "Eine ausschließlich farbliche Unterscheidung."
+        "Wechselnde Einschubrichtung einer starren Konstruktion",
+        "Starre Fixierung mit erhöhter Haltekraft",
+        "Definierte Bewegung zwischen verbundenen Teilen",
+        "Elastische Verformung aller Primärkronen"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Bewegliche Systeme sind gezielt auszulegen und nicht mit zufälligem Spiel gleichzusetzen.",
       "merksatz": "Geplante Beweglichkeit von Fehler unterscheiden.",
       "category": "Fachwissen und Anwendung"
@@ -96,12 +96,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Warum ist die Abstandsgestaltung unter einem Steg nicht ausschließlich nach Retention zu optimieren?",
       "options": [
-        "Weil der Steg grundsätzlich keinerlei tragende Funktion besitzt.",
-        "Weil die Oberfläche unter dem Steg immer vollständig unzugänglich sein soll.",
-        "Weil die Verankerung nur die Farbe der Zähne bestimmt.",
-        "Pflegezugang, Gewebeprofil, Bauraum und mechanische Anforderungen müssen ebenfalls berücksichtigt werden."
+        "Pflegezugang, Gewebeprofil, Bauraum und mechanische Anforderungen müssen ebenfalls berücksichtigt werden",
+        "Möglichst vollständiger Kontakt der Basis mit der Stegunterseite",
+        "Minimaler Abstand zur Erhöhung des Schleimhautdrucks",
+        "Maximaler Abstand unabhängig vom tragenden Querschnitt"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Stegkonstruktionen benötigen ein abgestimmtes funktionelles und hygienisches Profil.",
       "merksatz": "Stegpflege bereits bei Konstruktion planen.",
       "category": "Fachwissen und Anwendung"
@@ -109,12 +109,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Was muss bei implantatbezogenen Ankerelementen innerhalb einer Kombinationsversorgung geklärt sein?",
       "options": [
-        "Eine beliebige Kombination von Primär- und Sekundärteilen.",
-        "Eine pauschale Gleichsetzung von Implantat und parodontal gelagertem Zahn.",
-        "Nur der optisch passende Schraubenkopf unabhängig vom System.",
-        "Klinisch festgelegte Aufbau- und Systemzuordnung sowie vorgesehene Verbindungsfunktion."
+        "Gleiche Auslenkung von Implantat und parodontalem Zahn",
+        "Aufbau- und Systemzuordnung sowie Verbindungsfunktion",
+        "Auswahl des Schraubenkopfs nach vorhandener Farbe",
+        "Kombination von Aufbauten unabhängig von der Systemfreigabe"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Komponenten sind systemspezifisch und die Lagerungsbedingungen unterscheiden sich.",
       "merksatz": "Implantatkomponenten nur abgestimmt einsetzen.",
       "category": "Fachwissen und Anwendung"
@@ -122,12 +122,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Was bewirkt eine zunehmende Entfernung des Kraftangriffspunkts vom Drehpunkt bei gleicher senkrechter Kraft im Modell?",
       "options": [
-        "Das Drehmoment wächst.",
-        "Das Drehmoment nimmt immer ab.",
-        "Der Werkstoff ändert automatisch seinen E-Modul.",
-        "Die relative Position der Verankerungen ist dadurch bedeutungslos."
+        "Das Moment bleibt gleich",
+        "Das Moment wird unabhängig vom Hebelarm",
+        "Das Moment nimmt ab",
+        "Das Moment nimmt zu"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Der Hebelarm beeinflusst die Drehwirkung einer Kraft.",
       "merksatz": "Hebelarm und Kraft bestimmen das Moment.",
       "category": "Fachwissen und Anwendung"
@@ -135,12 +135,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche Eigenschaft kann ein weit ausgedehnter, geeignet gestalteter Sattel bei vergleichbarer Kraft unterstützen?",
       "options": [
-        "Eine automatische Beseitigung jeder Kippbewegung.",
-        "Eine günstigere Verteilung der Belastung über das vorgesehene Prothesenlager.",
-        "Maximalen Friktionshalt der Teleskope unabhängig von ihrer Passung.",
-        "Die vollständige Vermeidung jeder Gewebeverformung."
+        "Höhere Teleskopfriktion bei unveränderter Passung",
+        "Vollständig starre Lagerung auf nachgiebigem Gewebe",
+        "Günstigere Lastverteilung auf dem Prothesenlager",
+        "Beseitigung jeglicher Bewegung bei Freiendsätteln"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Eine größere wirksame Lagerfläche kann die mittlere Flächenbelastung verringern, ersetzt aber keine individuelle Planung.",
       "merksatz": "Lagerfläche und Druckverteilung berücksichtigen.",
       "category": "Fachwissen und Anwendung"
@@ -148,12 +148,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Bei einer geplanten Sekundärkrone fehlt erforderlicher Raum für die Außenverblendung. Welche Handlung ist richtig?",
       "options": [
-        "Die Verblendung grundsätzlich ohne unterstützende Konstruktion auftragen.",
-        "Den Platzkonflikt durch eine pauschale Überkontur lösen.",
-        "Schichtaufbau und Gesamtform prüfen und eine geeignete Alternative abstimmen.",
-        "Die tragende Krone ohne Systemprüfung dünner fräsen."
+        "Tragende Sekundärkrone unter Systemmindeststärke abtragen",
+        "Schichtaufbau prüfen und geeignete Alternative abstimmen",
+        "Verblendung ohne erforderliche Gerüstunterstützung herstellen",
+        "Verblendung mit ungeprüfter Außenüberkontur ergänzen"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Materialstärken und anatomisches Platzangebot müssen aufeinander abgestimmt sein.",
       "merksatz": "Platzkonflikt vor Produktion lösen.",
       "category": "Fachwissen und Anwendung"
@@ -161,10 +161,10 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche Rolle hat ein Parallelometer oder eine entsprechende digitale Vermessung?",
       "options": [
-        "Es hilft, Bezugsrichtung und Führungsgeometrie bei der Planung zu bestimmen.",
-        "Es bestimmt allein die Haftchemie zwischen zwei Metallen.",
-        "Es ersetzt alle CAD-Passungsprüfungen.",
-        "Es liefert eine sichere klinische Prognose des Zahnhalteapparats."
+        "Bezugsrichtung und Führungsgeometrie bestimmen",
+        "Grenzflächenchemie beim Fügen bestimmen",
+        "Klinische Prognose der Pfeilerzähne bestimmen",
+        "Befestigungsfestigkeit des Klebstoffs bestimmen"
       ],
       "correct": 0,
       "explanation": "Die Vermessung unterstützt konstruktive Entscheidungen zur gemeinsamen Einschubrichtung.",
@@ -174,12 +174,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche Prüfung ist nach maschineller Bearbeitung einer funktionellen Kronenfläche erforderlich?",
       "options": [
-        "Jede Kontrolle bis nach Abgabe verschieben.",
-        "Geometrie, Oberflächenzustand, vorgesehene Passung und verbleibende Substanz kontrollieren.",
-        "Nur die Betriebsdauer des Fräsgeräts notieren.",
-        "Die Funktion durch möglichst starkes Polieren pauschal steigern."
+        "Oberflächenglanz erhöhen und die Passung voraussetzen",
+        "Fräszeit und Werkzeugpreis mit dem Plan vergleichen",
+        "Materialstärke anhand der optischen Farbe abschätzen",
+        "Geometrie, Oberfläche, Passung und Restsubstanz prüfen"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Fräsen beeinflusst die Dimension und den funktionellen Kontakt.",
       "merksatz": "Fräsfläche vor Weiterverarbeitung prüfen.",
       "category": "Fachwissen und Anwendung"
@@ -187,12 +187,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Was wird bei einem Lötverfahren mit einem geeigneten Lot angestrebt?",
       "options": [
-        "Vollständiges Aufschmelzen aller tragenden Gerüstanteile.",
-        "Eine materialgerechte Verbindung durch den schmelzenden Zusatzwerkstoff bei erhaltener geeigneter Grundwerkstoffstruktur.",
-        "Eine reine mechanische Fixierung ohne stoffschlüssige Fügezone.",
-        "Ausschließlich eine lose formschlüssige Steckverbindung."
+        "Die Verbindung erfolgt durch mechanische Klemmung der Teile",
+        "Eine lose Steckverbindung entsteht zwischen den Gerüstteilen",
+        "Schmelzendes Lot verbindet geeignete feste Grundwerkstoffe",
+        "Die tragenden Grundwerkstoffe werden vollständig geschmolzen"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Löten benötigt ein kompatibles Fügesystem und kontrollierte Wärmeeinwirkung.",
       "merksatz": "Lot und Grundwerkstoff abstimmen.",
       "category": "Fachwissen und Anwendung"
@@ -200,12 +200,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Warum wird die relative Lage mehrerer Sekundärkronen vor der Gerüsteinbindung gesichert?",
       "options": [
-        "Die Teile sollen nach dem Fügen unabhängig voneinander beweglich sein.",
-        "Eine Lagefixierung erübrigt die späteren Prüfungen vollständig.",
-        "Die vorgesehene gemeinsame Passung soll während des Fügens erhalten bleiben.",
-        "Jede Sekundärkrone soll eine zufällige Einschubrichtung erhalten."
+        "Unterschiedliche Einschubwege nach dem Fügen erzeugen",
+        "Erneute Prüfung nach dem Fügen entbehrlich machen",
+        "Unabhängige Beweglichkeit nach dem Fügen erhalten",
+        "Gemeinsame Passung beim Fügen erhalten"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Veränderte relative Positionen können die Einsetzbarkeit der Prothese beeinträchtigen.",
       "merksatz": "Lage sichern und anschließend prüfen.",
       "category": "Fachwissen und Anwendung"
@@ -213,12 +213,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Was ist bei dünnen Galvanosekundärteilen im herausnehmbaren Gerüst zu beachten?",
       "options": [
-        "Geeignete mechanische Unterstützung, Systemverbund und Erhalt der Passungsflächen.",
-        "Alle Käppchen unabhängig von ihrer Innenpassung verdicken.",
-        "Die dünne Schale als einziges frei tragendes Gerüst verwenden.",
-        "Galvanische Abscheidung mit jedem Metall und ohne Prozessprüfung voraussetzen."
+        "Käppchen unabhängig von der Innenpassung verdicken",
+        "Beliebiges Metall ohne Systemprüfung abscheiden",
+        "Unterstützung, Systemverbund und Passungsflächen sichern",
+        "Käppchen als alleintragende Konstruktion entwerfen"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Galvanokäppchen benötigen eine abgestimmte funktionelle Einbindung.",
       "merksatz": "Galvanoteil und Gerüst als Einheit betrachten.",
       "category": "Fachwissen und Anwendung"
@@ -226,10 +226,10 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Wie beeinflusst eine verunreinigte Metallhaftfläche einen geplanten Klebeverbund möglicherweise?",
       "options": [
-        "Kontamination beeinflusst ausschließlich die sichtbare Farbe.",
-        "Eine verschmutzte Oberfläche ist grundsätzlich vorteilhaft für jede Aushärtung.",
-        "Der vorgesehene Haftverbund kann beeinträchtigt sein.",
-        "Die Haltewirkung wird automatisch stärker."
+        "Aushärtung wird durch Schmutz verbessert",
+        "Verbundfestigkeit bleibt von Rückständen unbeeinflusst",
+        "Der vorgesehene Haftverbund kann beeinträchtigt sein",
+        "Haftfestigkeit nimmt zu"
       ],
       "correct": 2,
       "explanation": "Geeignete Oberflächenvorbereitung und Sauberkeit sind Teil des Fügeprozesses.",
@@ -239,12 +239,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Eine Teilprothese mit Geschiebe zeigt nach Kunststoffverarbeitung eine neue Sitzabweichung. Welche Kontrolle hat Vorrang?",
       "options": [
-        "Die Patronen ohne Befund vollständig aufrauen.",
-        "Das verifizierte Modell der Prothese anpassen.",
-        "Prüfen, ob Rückstände, Verzug oder veränderte Passung den Aufsetzweg behindern.",
-        "Sofort eine andere Zahnfarbe bestellen."
+        "Rückstände, Verzug und Einsetzhindernisse untersuchen",
+        "Haltekraft durch einen stärkeren Einsatz erhöhen",
+        "Patrizen zur Vergrößerung der Retentionsflächen aufrauen",
+        "Modell an die veränderte Prothese anpassen"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Der Zeitpunkt der Abweichung hilft, Prozessursachen einzugrenzen.",
       "merksatz": "Nach Kunststoffprozess Funktionsflächen kontrollieren.",
       "category": "Fachwissen und Anwendung"
@@ -252,12 +252,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche Angabe ist für die spätere Wartung einer konfektionierten Verankerung besonders nützlich?",
       "options": [
-        "Nur die Länge eines künstlichen Schneidezahns.",
-        "Ausschließlich Name der Polierpaste.",
-        "Nur die Farbe der Transportbox.",
-        "Systemidentifikation, verwendete Komponenten und dokumentierte Funktion bei Abgabe."
+        "Verpackungsfarbe, Lieferweg und Bestelldatum",
+        "Systemidentifikation, verwendete Komponenten und dokumentierte Funktion bei Abgabe",
+        "Zahnfarbe, Länge und Stellung der Ersatzzähne",
+        "Poliermittel, Fräsertyp und Modellmaterial"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Identifizierbare Halb- und Fertigteile erleichtern auftragsbezogene Wartung.",
       "merksatz": "Systemdaten dokumentieren.",
       "category": "Fachwissen und Anwendung"
@@ -265,12 +265,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Eine Matrize zeigt einen Defekt und die Restversorgung wirkt unbeschädigt. Was ist vor dem Austausch sinnvoll?",
       "options": [
-        "Den Defekt ungeprüft mit Klebstoff füllen.",
-        "Den Einsatz grundsätzlich durch einen höheren Haltegrad ersetzen.",
-        "Schadensursache, Zustand der Patrize, Systemzuordnung und geeignete Ersatzkomponente prüfen.",
-        "Eine Reparatur ohne Funktionskontrolle abgeben."
+        "Ursache, Patrizenzustand und passenden Ersatz überprüfen",
+        "Ersatz nach vorhandener Farbe ohne Systemabgleich einsetzen",
+        "Defekt mit Klebstoff füllen und Einsatz weiter nutzen",
+        "Ersatz mit höherem Haltegrad unabhängig vom Befund wählen"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Auch örtlich begrenzte Schäden verlangen eine Ursachen- und Funktionsprüfung.",
       "merksatz": "Ersatzteil passend zum Befund wählen.",
       "category": "Fachwissen und Anwendung"
@@ -278,12 +278,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche Vorgehensweise verhindert unnötigen Ausschuss bei Kombinationsaufträgen?",
       "options": [
-        "Platzangebot, Systemteile, Fertigungsfolge und Zwischenkontrollen rechtzeitig abstimmen.",
-        "Fertigung ohne Auftragsklärung sofort starten.",
-        "Zwischenprüfungen aus wirtschaftlichen Gründen grundsätzlich streichen.",
-        "Alle Verschleißteile in zusätzlichen unbekannten Varianten bestellen."
+        "Fertigung beginnen und Auftragsdetails nach dem Fügen klären",
+        "Zwischenkontrollen durch eine einmalige Sichtprüfung ersetzen",
+        "Verschleißteile in verschiedenen Systemvarianten vorhalten",
+        "Bauraum, Systemteile, Fertigungsfolge und Zwischenprüfungen abstimmen"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Vorausschauende Planung reduziert Fehlproduktion ohne Qualitätsverlust.",
       "merksatz": "Wirtschaftlichkeit beginnt bei Arbeitsplanung.",
       "category": "Fachwissen und Anwendung"
@@ -291,12 +291,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche Schutzmaßnahme ist bei einer mechanischen Metallbearbeitung angemessen?",
       "options": [
-        "Die Bearbeitung ohne Bewertung der Exposition ausführen.",
-        "Schleifstaub in andere Bereiche abblasen.",
-        "Nur eine Kontrolle der Legierungsfarbe durchführen.",
-        "Arbeitsplatzbezogene Absaugung und weitere Maßnahmen gemäß Gefährdungsbeurteilung."
+        "Beleuchtung kontrollieren und Bearbeitungsdauer als Maßstab nutzen",
+        "Absaugung und Schutzmaßnahmen nach Gefährdungsbeurteilung",
+        "Absaugung erst bei sichtbar hoher Staubkonzentration einschalten",
+        "Staub mit Druckluft aus dem unmittelbaren Arbeitsbereich entfernen"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Technische Schutzmaßnahmen und Verfahrensvorgaben sind bei Bearbeitung zu berücksichtigen.",
       "merksatz": "Staubexposition am Arbeitsplatz begrenzen.",
       "category": "Fachwissen und Anwendung"
@@ -304,12 +304,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Wie wird eine reparierte Kombinationsprothese fachgerecht technisch freigegeben?",
       "options": [
-        "Nur die Kraft zum Abziehen maximieren.",
-        "Ausschließlich den neuen Kunststoffbereich betrachten.",
-        "Eine unklare Pfeilersituation durch eine Laborfarbkontrolle ersetzen.",
-        "Auftragsabgleich, Verankerungsfunktion, Sitz, Struktur, Sattellagerung, Kontakte und Oberflächen prüfen."
+        "Abzugskraft maximieren und auf Pflegezugang verzichten",
+        "Nur den erneuerten Abschnitt und die neue Zahnfarbe beurteilen",
+        "Auftrag, Verankerung, Sitz, Struktur und Funktion prüfen",
+        "Frühere Passung übernehmen und neuen Kunststoff kontrollieren"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Durch die Reparatur muss die beabsichtigte Gesamtfunktion wieder erreicht sein; die klinische Kontrolle erfolgt in der Praxis.",
       "merksatz": "Instandsetzung mit Gesamtprüfung beenden.",
       "category": "Fachwissen und Anwendung"
@@ -317,12 +317,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche rechnerische Reibkraft ergibt sich?",
       "options": [
-        "0,80 N",
-        "78,13 N",
         "25,32 N",
-        "8,00 N"
+        "8,00 N",
+        "78,13 N",
+        "0,80 N"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Der Wert stammt aus einem einfachen Reibungsmodell, nicht aus einer klinischen Haltekraftmessung.",
       "merksatz": "Reibwert mal Normalkraft.",
       "title": "Reibungsmodell",
@@ -371,8 +371,8 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche rechnerische Platzreserve verbleibt?",
       "options": [
-        "0,20 mm",
         "0,90 mm",
+        "0,20 mm",
         "0,10 mm",
         "0,80 mm"
       ],
@@ -403,9 +403,9 @@ window.PRUEFUNGEN["lf11"] = {
       "question": "Wie groß ist die mittlere Schubspannung?",
       "options": [
         "7,00 N/mm²",
-        "2268,00 N/mm²",
         "12,60 N/mm²",
-        "0,14 N/mm²"
+        "0,14 N/mm²",
+        "2268,00 N/mm²"
       ],
       "correct": 0,
       "explanation": "Ein realer Verbund besitzt häufig eine ungleichmäßige Spannungsverteilung.",
@@ -429,12 +429,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Wie groß ist die lineare Maßzunahme?",
       "options": [
+        "0,009 mm",
         "0,090 mm",
-        "0,900 mm",
         "0,030 mm",
-        "0,009 mm"
+        "0,900 mm"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Das Modell gilt für freie lineare Ausdehnung bei konstantem WAK.",
       "merksatz": "WAK in 1/K einsetzen.",
       "title": "Maßänderung eines Metallstabs",
@@ -460,12 +460,12 @@ window.PRUEFUNGEN["lf11"] = {
     {
       "question": "Welche Summe ergeben Teile und Arbeitszeit?",
       "options": [
-        "90,80 €",
         "68,80 €",
-        "56,40 €",
-        "44,00 €"
+        "44,00 €",
+        "90,80 €",
+        "56,40 €"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Mehrfach verwendete Teile und Arbeitszeit werden getrennt kalkuliert.",
       "merksatz": "Teilekosten plus Arbeitskosten.",
       "title": "Zwei Ersatzteile und Arbeitszeit",

@@ -127,12 +127,12 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Welche Angaben brauchst du für die Freigabe der Werkstoffkombination?",
       "options": [
-        "Legierungs- und Keramikherstellerangaben zu Eignung, WAK und vorgesehenem Brennverfahren.",
-        "Die Angabe Co-Cr allein, da jede Keramik dazu passt.",
-        "Nur die Zahnfarbe und die Packungsmasse.",
-        "Nur das Schmelzintervall des Metalls ohne Keramikdaten."
+        "Nur das Schmelzintervall des Metalls ohne Keramikdaten",
+        "Nur die Zahnfarbe und die Packungsmasse",
+        "Systemfreigabe, WAK und Brennablauf",
+        "Die Angabe Co-Cr allein, da jede Keramik dazu passt"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Das Aufbrennsystem muss als Verbindung kompatibel sein.",
       "merksatz": "Legierung und Keramik gemeinsam auswählen.",
       "case": 0,
@@ -141,10 +141,10 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Wie konstruierst du das Gerüst unter den später belasteten Höckern?",
       "options": [
-        "Mit dem maximalen Gerüstvolumen ohne vorgesehenen Verblendplatz.",
-        "Mit freitragender dicker Keramik über den Höckern.",
-        "Als einheitlich dünnes Käppchen unabhängig vom Abstand zur Außenkontur.",
-        "Anatomisch reduziert mit geeigneter Unterstützung und ausreichender Gerüst- sowie Verblendstärke nach Systemvorgabe."
+        "Als einheitlich dünnes Käppchen unabhängig vom Abstand zur Außenkontur",
+        "Mit freitragender dicker Keramik über den Höckern",
+        "Mit dem maximalen Gerüstvolumen ohne vorgesehenen Verblendplatz",
+        "Anatomisch reduziert mit geeigneter Unterstützung und ausreichender Gerüst- sowie Verblendstärke nach Systemvorgabe"
       ],
       "correct": 3,
       "explanation": "Gerüstkontur und Schichtstärke dienen der mechanischen Sicherheit und Farbwirkung.",
@@ -155,12 +155,12 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Welche Kontrolle ist vor dem ersten Verblendbrand erforderlich?",
       "options": [
-        "Ausschließlich die spätere Schichtdicke ohne Passprobe.",
-        "Nur die Glasurfarbe.",
-        "Gerüstsitz, Rand, verbleibende Wandstärke und systemgerechte, saubere Verbundoberfläche.",
-        "Nur der Okklusionskontakt der unverblendeten Krone."
+        "Sitz, Rand, Wandstärke und saubere Haftfläche",
+        "Ausschließlich die spätere Schichtdicke ohne Passprobe",
+        "Nur die Glasurfarbe",
+        "Nur der Okklusionskontakt der unverblendeten Krone"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Ein freigegebener Unterbau ist die Grundlage für die Verblendung.",
       "merksatz": "Gerüstpassung und Haftfläche vor Brand prüfen.",
       "case": 0,
@@ -169,10 +169,10 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Wie berücksichtigst du den dunklen Untergrund?",
       "options": [
-        "Grundsätzlich den dunklen Stumpf durch extra dicke Schneidemasse abdecken.",
-        "Die höchste Transluzenz wählen, ohne den Untergrund zu betrachten.",
-        "Gerüstopazität, Platz und Schichtaufbau mit der gewünschten Farbwirkung abstimmen, gegebenenfalls Muster prüfen.",
-        "Die Farbe des Gerüsts als bedeutungslos betrachten."
+        "Die Farbe des Gerüsts als bedeutungslos betrachten",
+        "Grundsätzlich den dunklen Stumpf durch extra dicke Schneidemasse abdecken",
+        "Gerüstoptik, Bauraum und Farbschichtung gemeinsam gemeinsam abstimmen",
+        "Die höchste Transluzenz wählen, ohne den Untergrund zu betrachten"
       ],
       "correct": 2,
       "explanation": "Untergrund und Schichtoptik beeinflussen das Ergebnis; Deckkraft und Natürlichkeit werden abgestimmt.",
@@ -183,12 +183,12 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Welche Daten helfen dir bei der individuellen Verblendung?",
       "options": [
-        "Ausschließlich ein unkalibriertes Bildschirmbild.",
-        "Zonenbezogene Farb- und Effektangaben, Fotos mit verlässlicher Referenz und die freigegebene Kronenform.",
-        "Nur das Alter des Patienten.",
-        "Nur die allgemeine Zahnfarbnummer ohne Informationen über den Nachbarzahn."
+        "Nur das Alter des Patienten",
+        "Ausschließlich ein unkalibriertes Bildschirmbild",
+        "Farbzonen, Referenzfotos und freigegebene Form",
+        "Nur die allgemeine Zahnfarbnummer ohne Informationen über den Nachbarzahn"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Gute Referenzen unterstützen die Nachbildung von Form, Helligkeit, Farbe und Textur.",
       "merksatz": "Individuelle Merkmale dokumentieren.",
       "case": 1,
@@ -197,12 +197,12 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Worauf achtest du beim Brennen und Abkühlen?",
       "options": [
-        "Auf die für das Gerüst und die Keramik vorgesehene Brenn-/Kühlführung sowie geometrische Schichtunterstützung.",
-        "Nur auf eine optisch passende Glanzprobe ohne Prozessdaten.",
-        "Auf möglichst schnellen Wechsel von heiß zu kalt bei jeder Krone.",
-        "Auf ein allgemeines Metallkeramikprogramm für alle Werkstoffe."
+        "Auf möglichst schnellen Wechsel von heiß zu kalt bei jeder Krone",
+        "Auf die für das Gerüst und die Keramik vorgesehene Brenn-/Kühlführung sowie geometrische Schichtunterstützung",
+        "Nur auf eine optisch passende Glanzprobe ohne Prozessdaten",
+        "Auf ein allgemeines Metallkeramikprogramm für alle Werkstoffe"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Verblendete Zirkonoxidarbeiten benötigen systemgerechte thermische Behandlung.",
       "merksatz": "Brenn- und Kühlprogramm werkstoffbezogen.",
       "case": 1,
@@ -211,10 +211,10 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Was ist bei der Gerüstoberfläche für den Verbund maßgeblich?",
       "options": [
-        "Der WAK allein als Ersatz für das Haftverfahren.",
-        "Ein beliebiger Haftvermittler unabhängig vom Werkstoff.",
-        "Systemabhängige Retentionsgestaltung, Konditionierung und geeigneter Haftvermittler.",
-        "Maximale Politur aller Haftflächen vor jedem Kompositauftrag."
+        "Ein beliebiger Haftvermittler unabhängig vom Werkstoff",
+        "Der WAK allein als Ersatz für das Haftverfahren",
+        "Retentionsform, Konditionierung und Haftvermittler",
+        "Maximale Politur aller Haftflächen vor jedem Kompositauftrag"
       ],
       "correct": 2,
       "explanation": "Kunststoffbasierte Verblendung benötigt ein dazu vorgesehenes Haftsystem.",
@@ -225,12 +225,12 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Warum müssen Schichtauftrag und Aushärtung aufeinander abgestimmt werden?",
       "options": [
-        "Der Gerüstwerkstoff ersetzt jede Polymerisation.",
-        "Aushärtung ist nur für die spätere Zahnfarbe relevant.",
-        "Dickere Schichten härten grundsätzlich schneller vollständig durch.",
-        "Lichtdurchdringung, Schichtstärke und Material beeinflussen die Polymerisation."
+        "Dickere Schichten härten grundsätzlich schneller vollständig durch",
+        "Lichtdurchgang, Material und Schichtdicke",
+        "Aushärtung ist nur für die spätere Zahnfarbe relevant",
+        "Der Gerüstwerkstoff ersetzt jede Polymerisation"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Ausreichende Aushärtung ist Voraussetzung für mechanische und biologische Eignung.",
       "merksatz": "Schichtstärke und Aushärtung zusammen beachten.",
       "case": 2,
@@ -239,12 +239,12 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Was gehört zur Endkontrolle der Kompositverblendung?",
       "options": [
-        "Ausschließlich der Glanz unabhängig vom Aushärteprozess.",
-        "Oberflächenfinish, vollständiger geeigneter Aushärteprozess, Verbund, Form, Kontakte und Farbe.",
-        "Nur eine Gewichtsprüfung des Gerüsts.",
-        "Ein Keramikbrand zur generellen Endkontrolle."
+        "Ausschließlich der Glanz unabhängig vom Aushärteprozess",
+        "Ein Keramikbrand zur generellen Endkontrolle",
+        "Nur eine Gewichtsprüfung des Gerüsts",
+        "Finish, Aushärtung, Verbund, Form, Kontakte, Farbe"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Die fertiggestellte Krone muss dem Werkstoffsystem und den Funktionsanforderungen entsprechen.",
       "merksatz": "Prozess und fertiges Werkstück prüfen.",
       "case": 2,
@@ -253,10 +253,10 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Welche Information ist für die Planung des Stiftaufbaus wesentlich?",
       "options": [
-        "Nur die gewünschte Schneidekantenfarbe.",
-        "Klinisch geklärte Eignung der Wurzel, koronal erhaltener Zahnanteil, vorhandene Kanalgeometrie und Auftrag.",
-        "Eine pauschal für alle Zähne gleiche Stiftdicke.",
-        "Nur die Gesamtlänge der alten Krone."
+        "Nur die Gesamtlänge der alten Krone",
+        "Wurzelbefund, Restsubstanz, Kanalgeometrie und Auftrag",
+        "Eine pauschal für alle Zähne gleiche Stiftdicke",
+        "Nur die gewünschte Schneidekantenfarbe"
       ],
       "correct": 1,
       "explanation": "Die Laborplanung folgt der klinisch festgelegten Indikation und den tatsächlichen Gegebenheiten.",
@@ -267,10 +267,10 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Was muss bei der Außenform des Aufbaus berücksichtigt werden?",
       "options": [
-        "Abgestimmte Form für die Kronenretention und ausreichend Platz für das geeignete Gerüst und dessen Verblendung.",
-        "Eine maximale Aufbaugröße unabhängig vom Platzangebot.",
-        "Eine frei gewählte Kronenrandlage ohne Präparationsbezug.",
-        "Ein stark konischer Aufbau als generelle Lösung."
+        "Retentionsform und Gerüst-/Verblendraum",
+        "Eine maximale Aufbaugröße unabhängig vom Platzangebot",
+        "Ein stark konischer Aufbau als generelle Lösung",
+        "Eine frei gewählte Kronenrandlage ohne Präparationsbezug"
       ],
       "correct": 0,
       "explanation": "Aufbau und Krone bilden eine funktionelle Versorgung und werden gemeinsam geplant.",
@@ -281,12 +281,12 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Wodurch wird die ästhetische Planung der Frontkrone unterstützt?",
       "options": [
-        "Durch vollständiges Ignorieren der Untergrundfarbe.",
-        "Durch den Abgleich von Aufbau- und Gerüstfarbe mit der individuellen Schichtung.",
-        "Durch Wahl der transparentesten Schicht unabhängig vom Auftrag.",
-        "Durch alleinige Wahl des härtesten Verblendwerkstoffs."
+        "Untergrundfarbe auf Schichtung gemeinsam gemeinsam abstimmen",
+        "Durch vollständiges Ignorieren der Untergrundfarbe",
+        "Durch Wahl der transparentesten Schicht unabhängig vom Auftrag",
+        "Durch alleinige Wahl des härtesten Verblendwerkstoffs"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die Untergrundfarbe kann die optische Wirkung einer transluzenten Versorgung beeinflussen.",
       "merksatz": "Optische Wirkung des Aufbaus mitprüfen.",
       "case": 3,
@@ -295,12 +295,12 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Was wird zuerst bei der Kontaktbeanstandung überprüft?",
       "options": [
-        "Beliebige Reduktion der gesamten Approximalfläche ohne Sitzprüfung.",
-        "Nur die Zahnfarbe.",
-        "Vollständiger Sitz, Rand, tatsächliche Kontaktlage und mögliche Interferenz mit dem Nachbarzahn.",
-        "Eine pauschale Veränderung des Arbeitsmodells für mehr Platz."
+        "Beliebige Reduktion der gesamten Approximalfläche ohne Sitzprüfung",
+        "Nur die Zahnfarbe",
+        "Eine pauschale Veränderung des Arbeitsmodells für mehr Platz",
+        "Sitz, Rand, Kontakt und Nachbarzahninterferenz"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Ein zu starker Kontakt und unvollständiger Sitz können sich gegenseitig beeinflussen.",
       "merksatz": "Sitz zuerst, Kontakt gezielt prüfen.",
       "case": 4,
@@ -309,12 +309,12 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Welche Vorgehensweise ist bei der Helligkeitskorrektur geeignet?",
       "options": [
-        "Die Farbe durch pauschales Absenken der Brenntemperatur ändern.",
-        "Die gesamte Krone mit einer beliebigen dunklen Farbe überziehen.",
-        "Nur den Farbcode des Gerüstmaterials ändern.",
-        "Abweichung unter geeigneter Beleuchtung vergleichend beurteilen und materialgerechte Charakterisierung oder Schichtkorrektur abstimmen."
+        "Die Farbe durch pauschales Absenken der Brenntemperatur ändern",
+        "Farbabweichung normiert beurteilen, Korrektur gemeinsam gemeinsam abstimmen",
+        "Die gesamte Krone mit einer beliebigen dunklen Farbe überziehen",
+        "Nur den Farbcode des Gerüstmaterials ändern"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Eine gezielte Anpassung erhält die übrigen optischen Merkmale und beachtet die Schichtgrenzen.",
       "merksatz": "Helligkeit gezielt korrigieren.",
       "case": 4,
@@ -323,10 +323,10 @@ window.TRAININGS["lf9-praxis"] = {
     {
       "question": "Was kontrollierst du nach der Nacharbeit?",
       "options": [
-        "Sitz, Approximalkontakt, Okklusion, Restschichtstärke, Oberfläche und Farbwirkung erneut.",
-        "Ausschließlich den Modellstumpf ohne Krone.",
-        "Nur die Zeit des letzten Glanzbrands.",
-        "Nur die korrigierte Farbe."
+        "Sitz, Kontakte, Stärke, Oberfläche und Farbe",
+        "Ausschließlich den Modellstumpf ohne Krone",
+        "Nur die Zeit des letzten Glanzbrands",
+        "Nur die korrigierte Farbe"
       ],
       "correct": 0,
       "explanation": "Korrekturen dürfen keine neuen Funktions- oder Oberflächenmängel verursachen.",

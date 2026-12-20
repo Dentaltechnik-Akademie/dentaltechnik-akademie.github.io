@@ -127,12 +127,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Welche Ursache ist aufgrund des Befundes am wahrscheinlichsten?",
       "options": [
-        "Ein zu geringer Biegemodul des Prothesenzahns.",
-        "Ein fehlender Antagonist in der Zahnaufstellung.",
-        "Eine falsche Farbe der Kunststoffbasis.",
-        "Eine Kollision eines starren Gerüstanteils mit einem unerwünschten Unterschnitt."
+        "Ein fehlender Antagonist in der Zahnaufstellung",
+        "Starrer Gerüstanteil im Unterschnitt",
+        "Ein zu geringer Biegemodul des Prothesenzahns",
+        "Eine falsche Farbe der Kunststoffbasis"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Der starre Anteil verhindert den Einschubweg, auch wenn Klammerretention vorgesehen ist.",
       "merksatz": "Starr und retentiv funktionell unterscheiden.",
       "case": 0,
@@ -142,12 +142,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Welche Korrekturentscheidung ist angemessen?",
       "options": [
-        "Die Klammerzähne am Modell beliebig verkleinern.",
-        "Kollision und Entwurf prüfen; nur bei erhaltener Mindestgeometrie gezielt korrigieren, sonst Neufertigung abstimmen.",
-        "Das Gerüst mit großer Kraft aufdrücken.",
-        "Den störenden Verbinder vollständig entfernen."
+        "Den störenden Verbinder vollständig entfernen",
+        "Die Klammerzähne am Modell beliebig verkleinern",
+        "Das Gerüst mit großer Kraft aufdrücken",
+        "Entwurf prüfen, zulässig korrigieren oder neu fertigen"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Ein erzwungener Sitz oder übermäßiger Abtrag kann Schäden verursachen; die Korrektur muss konstruktiv zulässig sein.",
       "merksatz": "Fehler beheben, Gerüstfunktion erhalten.",
       "case": 0,
@@ -157,12 +157,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Wie wird derselbe Fehler künftig vermieden?",
       "options": [
-        "Nur den Legierungspreis prüfen.",
-        "Einschubrichtung, Ausblockung, Freiräume und starre Anteile vor Fertigungsfreigabe kontrollieren.",
-        "Die Einschubrichtung nach dem Guss bestimmen.",
-        "Alle Unterschnitte ohne Auswahl ausblocken."
+        "Einschub, Ausblockung, Freiräume und starre Anteile",
+        "Alle Unterschnitte ohne Auswahl ausblocken",
+        "Die Einschubrichtung nach dem Guss bestimmen",
+        "Nur den Legierungspreis prüfen"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Eine abgestimmte Vermessung und Prozesskontrolle verhindert vermeidbare Einschubkollisionen.",
       "merksatz": "Vermessung vor Fertigung.",
       "case": 0,
@@ -172,12 +172,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Welche Fehlergruppe ist naheliegend?",
       "options": [
-        "Ein zu kräftig ausgeprägter Approximalkontakt eines Ersatzzahns.",
-        "Falsche Kennzeichnung der Kennedy-Klasse als alleinige Ursache.",
-        "Eine Störung der Formfüllung beim Guss.",
-        "Eine fehlerhafte Kunststoffzahnfarbe."
+        "Falsche Kennzeichnung der Kennedy-Klasse als alleinige Ursache",
+        "Ein zu kräftig ausgeprägter Approximalkontakt eines Ersatzzahns",
+        "Eine fehlerhafte Kunststoffzahnfarbe",
+        "Eine Störung der Formfüllung beim Guss"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Bei vollständiger Modellation kann eine unvollständige Formfüllung mit Kanälen, Temperaturführung oder anderen Gussbedingungen zusammenhängen.",
       "merksatz": "Formfüllung systematisch prüfen.",
       "case": 1,
@@ -187,12 +187,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Welche Maßnahme ist bei dem unvollständig ausgeformten Gussgerüst fachgerecht?",
       "options": [
-        "Den unvollständigen Bereich durch Politur kaschieren.",
-        "Das Gerüst ungeprüft zur Fertigstellung übergeben.",
-        "Fehlende tragende Bereiche mit beliebigem Kunststoff auffüllen.",
-        "Gussprozess anhand der Systemvorgaben untersuchen und ein vollständiges tragfähiges Gerüst herstellen."
+        "Gussprozess klären und tragfähiges Gerüst herstellen",
+        "Den unvollständigen Bereich durch Politur kaschieren",
+        "Das Gerüst ungeprüft zur Fertigstellung übergeben",
+        "Fehlende tragende Bereiche mit beliebigem Kunststoff auffüllen"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Ein fehlender tragender Gerüstbereich kann die Funktion gefährden; nur eine verfahrensgerechte Lösung ist zulässig.",
       "merksatz": "Unvollständigen Guss nicht freigeben.",
       "case": 1,
@@ -202,12 +202,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Welche Vorbeugung ist sinnvoll?",
       "options": [
-        "Jede Legierung bei derselben Temperatur verarbeiten.",
-        "Modellation, Kanalsystem, Einbettung und Gussparameter gemäß Verfahren dokumentiert prüfen.",
-        "Die Gussparameter bei jedem Auftrag zufällig ändern.",
-        "Vor dem Guss auf alle Kontrollen verzichten."
+        "Vor dem Guss auf alle Kontrollen verzichten",
+        "Jede Legierung bei derselben Temperatur verarbeiten",
+        "Modellation, Kanäle, Einbettung, Gussparameter",
+        "Die Gussparameter bei jedem Auftrag zufällig ändern"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Prozesskontrollen helfen, vermeidbare Formfüllungsfehler zu vermeiden.",
       "merksatz": "Gussprozess nachvollziehbar sichern.",
       "case": 1,
@@ -217,12 +217,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Welche Ursache ist hier besonders zu untersuchen?",
       "options": [
-        "Eine zu große Zahnfarbe.",
-        "Eine falsche Kiefernummer ohne Bezug zur Konstruktion.",
-        "Ein zu geringes Gesamtgewicht des Arbeitsmodells.",
-        "Lokale Spannungsspitzen und mögliche Werkstoffermüdung am Übergang."
+        "Ein zu geringes Gesamtgewicht des Arbeitsmodells",
+        "Eine falsche Kiefernummer ohne Bezug zur Konstruktion",
+        "Lokale Spannungsspitzen und mögliche Werkstoffermüdung am Übergang",
+        "Eine zu große Zahnfarbe"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Kerben und abrupte Querschnittswechsel konzentrieren Spannungen, besonders bei Lastwechseln.",
       "merksatz": "Kerben können Ermüdung fördern.",
       "case": 2,
@@ -232,12 +232,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Was ist vor einer Reparatur sinnvoll?",
       "options": [
-        "Material, Schaden, Konstruktion und Belastungsbedingungen analysieren und eine geeignete Reparatur oder Neufertigung abstimmen.",
-        "Den Bruch mit einem provisorischen Kunststofftropfen verdecken.",
-        "Den verbliebenen Klammerarm wiederholt stark biegen.",
-        "Die Bruchstelle unabhängig von der Legierung beliebig verschweißen."
+        "Den Bruch mit einem provisorischen Kunststofftropfen verdecken",
+        "Den verbliebenen Klammerarm wiederholt stark biegen",
+        "Schaden und Konstruktion prüfen, Reparatur abklären",
+        "Die Bruchstelle unabhängig von der Legierung beliebig verschweißen"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Die Reparatur muss zur Legierung, Konstruktion und Schadensursache passen.",
       "merksatz": "Reparaturverfahren nach Werkstoff und Befund.",
       "case": 2,
@@ -247,12 +247,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Wie reduzierst du konstruktive Wiederholungsrisiken?",
       "options": [
-        "Geeignete Querschnitte und gerundete Übergänge vorsehen sowie Bearbeitungskerben vermeiden.",
-        "Den Arm am Übergang zusätzlich einkerben.",
-        "Klammerlänge ohne Rücksicht auf die Funktion verkürzen.",
-        "Jede Klammer aus demselben Querschnitt gestalten."
+        "Den Arm am Übergang zusätzlich einkerben",
+        "Querschnitte, Rundungen, Kerbfreiheit",
+        "Klammerlänge ohne Rücksicht auf die Funktion verkürzen",
+        "Jede Klammer aus demselben Querschnitt gestalten"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Eine angepasste Geometrie und geeignete Oberfläche vermindern unnötige Spannungsspitzen.",
       "merksatz": "Übergänge ermüdungsgerecht gestalten.",
       "case": 2,
@@ -262,12 +262,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Welcher technische Zusammenhang ist besonders wahrscheinlich?",
       "options": [
-        "Der Metallquerschnitt bestimmt allein den Kunststoffverbund.",
-        "Die Farbe des großen Verbinders verursacht die Ablösung.",
-        "Die mechanische Verankerung der Basis im betroffenen Bereich ist unzureichend.",
-        "Die Kieferrelation ist in jedem Fall die einzige Ursache."
+        "Der Metallquerschnitt bestimmt allein den Kunststoffverbund",
+        "Die mechanische Verankerung der Basis im betroffenen Bereich ist unzureichend",
+        "Die Kieferrelation ist in jedem Fall die einzige Ursache",
+        "Die Farbe des großen Verbinders verursacht die Ablösung"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Fehlende Umschließung kann den mechanischen Verbund schwächen; weitere Belastungsursachen müssen geprüft werden.",
       "merksatz": "Retention muss wirksam eingebunden sein.",
       "case": 3,
@@ -277,12 +277,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Wie gehst du bei der Instandsetzung vor?",
       "options": [
-        "Den gesamten Metallverbinder zur besseren Haftung entfernen.",
-        "Den Sattel ohne Auftrag neu ausdehnen.",
-        "Gerüst und Retention kontrollieren, Ursache beheben und geeigneten Kunststoff nach Verfahrensvorgaben verarbeiten.",
-        "Ausschließlich einen dünnen Kunststofffilm auftragen."
+        "Retention wiederherstellen und systemgerecht verarbeiten",
+        "Den gesamten Metallverbinder zur besseren Haftung entfernen",
+        "Ausschließlich einen dünnen Kunststofffilm auftragen",
+        "Den Sattel ohne Auftrag neu ausdehnen"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die Reparatur muss den tragfähigen, reinigungsfähigen Verbund wiederherstellen und zum Auftrag passen.",
       "merksatz": "Verbund an der Ursache sichern.",
       "case": 3,
@@ -292,12 +292,12 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Welche Abschlusskontrolle ist notwendig?",
       "options": [
-        "Verbund, Übergänge, Passung, Oberfläche und Funktion prüfen und Befunde dokumentieren.",
-        "Nur kontrollieren, dass die Ablösung optisch verdeckt ist.",
-        "Nur das Datum notieren.",
-        "Den Werkstoff ohne Prüfung als allgemein kompatibel bezeichnen."
+        "Nur das Datum notieren",
+        "Den Werkstoff ohne Prüfung als allgemein kompatibel bezeichnen",
+        "Nur kontrollieren, dass die Ablösung optisch verdeckt ist",
+        "Verbund, Übergänge, Passung, Oberfläche, Funktion"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Eine beseitigte Sichtlücke bestätigt noch keine mechanische und funktionelle Eignung.",
       "merksatz": "Reparatur vollständig beurteilen.",
       "case": 3,
@@ -307,10 +307,10 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Welche Fehlerursache ist gezielt zu untersuchen?",
       "options": [
-        "Prozessbedingte Verformung durch nicht eingehaltene Nachbehandlungs- und Trennbedingungen.",
-        "Eine als solche falsche Verwendung digitaler Vermessung.",
-        "Ausschließlich eine unpassende Kunststoffzahnfarbe.",
-        "Eine zu kleine Schrift im Konstruktionsprogramm."
+        "Verzug durch fehlerhafte Nachbehandlung",
+        "Eine zu kleine Schrift im Konstruktionsprogramm",
+        "Ausschließlich eine unpassende Kunststoffzahnfarbe",
+        "Eine als solche falsche Verwendung digitaler Vermessung"
       ],
       "correct": 0,
       "explanation": "Abweichende Nachbehandlung und Trennreihenfolge können Spannungszustand und Geometrie beeinflussen.",
@@ -322,10 +322,10 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Was ist vor weiteren Korrekturen sinnvoll?",
       "options": [
-        "Alle Auflagen ohne Prüfung entfernen.",
-        "Entwurf, Sollgeometrie und Prozessprotokoll vergleichen und eine verfahrensgerechte Lösung abstimmen.",
-        "Gerüst gewaltsam auf das Referenzmodell biegen.",
-        "Das Referenzmodell passend beschleifen."
+        "Alle Auflagen ohne Prüfung entfernen",
+        "Sollgeometrie und Prozessdaten vergleichen",
+        "Gerüst gewaltsam auf das Referenzmodell biegen",
+        "Das Referenzmodell passend beschleifen"
       ],
       "correct": 1,
       "explanation": "Die Referenz muss erhalten bleiben; ein verformtes Gerüst darf nicht unkontrolliert angepasst werden.",
@@ -337,10 +337,10 @@ window.TRAININGS["lf6-fehleranalyse"] = {
     {
       "question": "Welche Prozessverbesserung vermeidet Wiederholung?",
       "options": [
-        "Die Prüfung nach Stützstrukturentfernung grundsätzlich auslassen.",
-        "Nur die Druckdauer aufzeichnen.",
-        "Eine freigegebene verfahrensgerechte Prozessfolge und dokumentierte Zwischen- und Endkontrollen.",
-        "Bei jedem Auftrag die Nachbehandlung frei variieren."
+        "Bei jedem Auftrag die Nachbehandlung frei variieren",
+        "Nur die Druckdauer aufzeichnen",
+        "Freigegebene Prozessfolge und dokumentierte Prüfungen",
+        "Die Prüfung nach Stützstrukturentfernung grundsätzlich auslassen"
       ],
       "correct": 2,
       "explanation": "Digitale Fertigung erfordert kontrollierte Prozessschritte und Qualitätsprüfungen.",

@@ -59,12 +59,12 @@ window.TRAININGS["lf3-rechnen"] = {
       "question": "Wie viel Flüssigkeit wird benötigt?",
       "rounding": "Eine Nachkommastelle.",
       "options": [
-        "9,6 ml",
         "10,4 ml",
-        "8,4 ml",
-        "11,6 ml"
+        "9,6 ml",
+        "11,6 ml",
+        "8,4 ml"
       ],
-      "correct": 0,
+      "correct": 1,
       "rechenweg": "1. 4 ÷ 10 = 0,4 ml/g\n2. 24 × 0,4 = 9,6 ml",
       "explanation": "Der Flüssigkeitsbedarf steigt proportional zur Pulvermenge.",
       "merksatz": "Flüssigkeitsbedarf = Pulvermenge × Bedarf je Gramm.",
@@ -91,12 +91,12 @@ window.TRAININGS["lf3-rechnen"] = {
       "question": "Wie viel Pulver kann angemischt werden?",
       "rounding": "Ganze Gramm.",
       "options": [
-        "48 g",
         "42 g",
         "45 g",
-        "40 g"
+        "40 g",
+        "48 g"
       ],
-      "correct": 2,
+      "correct": 1,
       "rechenweg": "1. 10 ÷ 4 = 2,5 g/ml\n2. 18 × 2,5 = 45 g",
       "explanation": "Das Mischungsverhältnis wird umgestellt.",
       "merksatz": "Pulverbedarf = Flüssigkeitsmenge × Bedarf je Milliliter.",
@@ -119,12 +119,12 @@ window.TRAININGS["lf3-rechnen"] = {
       "question": "Um wie viel Prozent hat sich die Stärke verringert?",
       "rounding": "Eine Nachkommastelle.",
       "options": [
-        "33,3 %",
-        "42,9 %",
+        "30,0 %",
         "70,0 %",
-        "30,0 %"
+        "42,9 %",
+        "33,3 %"
       ],
-      "correct": 3,
+      "correct": 0,
       "rechenweg": "1. 3,0 − 2,1 = 0,9 mm\n2. 0,9 ÷ 3,0 × 100 = 30,0 %",
       "explanation": "Die Verdünnung wird auf die ursprüngliche Stärke bezogen.",
       "merksatz": "Stärkenverlust ÷ Ausgangsstärke × 100.",
@@ -151,12 +151,12 @@ window.TRAININGS["lf3-rechnen"] = {
       "question": "Wie viel darf rechnerisch maximal eingeschliffen werden?",
       "rounding": "Zwei Nachkommastellen.",
       "options": [
-        "0,55 mm",
-        "0,35 mm",
         "0,40 mm",
-        "0,45 mm"
+        "0,55 mm",
+        "0,45 mm",
+        "0,35 mm"
       ],
-      "correct": 3,
+      "correct": 2,
       "rechenweg": "1. 2,35 − 1,80 = 0,55 mm\n2. 0,55 − 0,10 = 0,45 mm\n3. Kontrolle: 2,35 − 0,45 − 0,10 = 1,80 mm",
       "explanation": "Der Wert ist eine theoretische Obergrenze; Messunsicherheiten sind zu beachten.",
       "merksatz": "Mindeststärke gilt nach Endbearbeitung.",
@@ -183,12 +183,12 @@ window.TRAININGS["lf3-rechnen"] = {
       "question": "Wie groß ist die vertikale Öffnung am Frontzahn?",
       "rounding": "Eine Nachkommastelle.",
       "options": [
-        "3,6 mm",
-        "4,2 mm",
         "2,7 mm",
-        "3,2 mm"
+        "3,2 mm",
+        "4,2 mm",
+        "3,6 mm"
       ],
-      "correct": 0,
+      "correct": 3,
       "rechenweg": "1. 100 ÷ 50 = 2\n2. 1,8 × 2 = 3,6 mm",
       "explanation": "Bei gleicher Rotation und radialer Ausgangsrichtung sind die Strecken proportional. Keine klinische Höhenbestimmung.",
       "merksatz": "Achsferne Punkte bewegen sich weiter.",
@@ -215,12 +215,12 @@ window.TRAININGS["lf3-rechnen"] = {
       "question": "Wie groß ist die vertikale Öffnung am Seitenzahn?",
       "rounding": "Eine Nachkommastelle.",
       "options": [
-        "3,3 mm",
-        "2,7 mm",
+        "2,4 mm",
         "3,0 mm",
-        "2,4 mm"
+        "2,7 mm",
+        "3,3 mm"
       ],
-      "correct": 1,
+      "correct": 2,
       "rechenweg": "1. 60 ÷ 100 = 0,6\n2. 4,5 × 0,6 = 2,7 mm",
       "explanation": "Der Seitenzahnpunkt hat 60 % des Achsabstands und der Öffnungsstrecke.",
       "merksatz": "Öffnungsstrecken sind im Modell proportional zum Achsabstand.",
@@ -243,12 +243,12 @@ window.TRAININGS["lf3-rechnen"] = {
       "question": "Welche Länge bleibt nach der Schrumpfung?",
       "rounding": "Zwei Nachkommastellen.",
       "options": [
-        "59,55 mm",
-        "59,73 mm",
+        "59,82 mm",
         "59,65 mm",
-        "59,82 mm"
+        "59,55 mm",
+        "59,73 mm"
       ],
-      "correct": 1,
+      "correct": 3,
       "rechenweg": "1. 0,45 ÷ 100 = 0,0045\n2. 60 × 0,0045 = 0,27 mm\n3. 60 − 0,27 = 59,73 mm",
       "explanation": "Die Rechnung gilt für einen freien Prüfkörper, nicht unmittelbar für die Schienenpassung.",
       "merksatz": "Endlänge = Ausgangslänge − Schrumpfung.",
@@ -271,12 +271,12 @@ window.TRAININGS["lf3-rechnen"] = {
       "question": "Wie groß ist die Volumenschrumpfung?",
       "rounding": "Eine Nachkommastelle.",
       "options": [
-        "3,6 %",
-        "4,3 %",
         "3,0 %",
-        "4,0 %"
+        "4,0 %",
+        "3,6 %",
+        "4,3 %"
       ],
-      "correct": 2,
+      "correct": 0,
       "rechenweg": "1. 12,00 − 11,64 = 0,36 cm³\n2. 0,36 ÷ 12 × 100 = 3,0 %",
       "explanation": "Volumenschrumpfung ist nicht mit linearer Schrumpfung gleichzusetzen.",
       "merksatz": "Volumen und Länge unterscheiden.",
@@ -312,9 +312,9 @@ window.TRAININGS["lf3-rechnen"] = {
       "rounding": "Erst Endergebnis auf zwei Nachkommastellen runden.",
       "options": [
         "5,98 €",
-        "5,48 €",
+        "5,23 €",
         "5,72 €",
-        "5,23 €"
+        "5,48 €"
       ],
       "correct": 0,
       "rechenweg": "1. 8,4 + 2,1 + 1,5 = 12 ml\n2. 249 ÷ 500 = 0,498 €/ml\n3. 12 × 0,498 = 5,976 € ≈ 5,98 €",
@@ -343,9 +343,9 @@ window.TRAININGS["lf3-rechnen"] = {
       "question": "Wie hoch sind Ausnutzung und nicht wiederverwendbarer Verlust bezogen auf den Rohling?",
       "rounding": "Beide Werte auf eine Nachkommastelle.",
       "options": [
-        "35,0 % / 65,0 %",
-        "35,0 % / 50,0 %",
         "50,0 % / 35,0 %",
+        "35,0 % / 50,0 %",
+        "35,0 % / 65,0 %",
         "50,0 % / 50,0 %"
       ],
       "correct": 1,

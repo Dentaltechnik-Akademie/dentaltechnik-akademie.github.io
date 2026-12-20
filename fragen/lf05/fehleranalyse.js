@@ -127,10 +127,10 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Welche Ursache ist durch diesen Befund besonders naheliegend?",
       "options": [
-        "Ein grundsätzlich zu hoher Höcker.",
-        "Eine falsche Zahnfarbe.",
-        "Eine veränderte Arbeitsunterlage durch den Stumpfdefekt.",
-        "Eine zu geringe Modellierwachsdichte."
+        "Ein grundsätzlich zu hoher Höcker",
+        "Eine falsche Zahnfarbe",
+        "Eine veränderte Arbeitsunterlage durch den Stumpfdefekt",
+        "Eine zu geringe Modellierwachsdichte"
       ],
       "correct": 2,
       "explanation": "Die beschädigte Grenze kann zu einer fehlerhaften Randfestlegung führen.",
@@ -142,10 +142,10 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Was ist die geeignete Maßnahme?",
       "options": [
-        "Den gesamten Kronenrand tiefer legen.",
-        "Eine zuverlässige Arbeitsunterlage wiederherstellen und die Randgestaltung erneut prüfen.",
-        "Die fehlende Ecke am Entwurf frei ergänzen.",
-        "Die Abweichung durch Polieren verdecken."
+        "Die Abweichung durch Polieren verdecken",
+        "Unterlage erneuern, Rand kontrollieren",
+        "Den gesamten Kronenrand tiefer legen",
+        "Die fehlende Ecke am Entwurf frei ergänzen"
       ],
       "correct": 1,
       "explanation": "Die Randgeometrie muss aus verlässlichen Daten stammen.",
@@ -157,12 +157,12 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Wie vermeidest du eine Wiederholung?",
       "options": [
-        "Stümpfe vor und nach der Handhabung kontrollieren und Schäden dokumentieren.",
-        "Stümpfe stets kräftig aus dem Modell hebeln.",
-        "Die Präparationsgrenze nach Belieben markieren.",
-        "Nur die Farbe der Modellation kontrollieren."
+        "Nur die Farbe der Modellation kontrollieren",
+        "Stümpfe vor und nach der Handhabung kontrollieren und Schäden dokumentieren",
+        "Die Präparationsgrenze nach Belieben markieren",
+        "Stümpfe stets kräftig aus dem Modell hebeln"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Sorgfältige Handhabung und wiederholte Sichtprüfung helfen, Beschädigungen früh zu erkennen.",
       "merksatz": "Unversehrte Referenz vor Freigabe.",
       "case": 0,
@@ -172,12 +172,12 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Welche Ursache passt am besten zur Beobachtung?",
       "options": [
-        "Eine andere FDI-Zahnnummer.",
-        "Eine Veränderung des Antagonisten durch die Lagerung.",
-        "Temperaturbedingte Maßänderung oder Spannungsabbau im Wachs.",
-        "Eine zu starke digitale Glättung."
+        "Eine andere FDI-Zahnnummer",
+        "Eine Veränderung des Antagonisten durch die Lagerung",
+        "Eine zu starke digitale Glättung",
+        "Temperaturbedingte Maßänderung oder Spannungsabbau im Wachs"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Wachs ist temperatur- und belastungsempfindlich; innere Spannungen können sich abbauen.",
       "merksatz": "Wachs ist nicht dauerhaft dimensionsstabil.",
       "case": 1,
@@ -187,12 +187,12 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Wie stellst du die Qualität wieder her?",
       "options": [
-        "Die Verformung ignorieren, weil sie später immer verschwindet.",
-        "Den verzogenen Rand mit Druck auf den Stumpf pressen und ungeprüft weiterverwenden.",
-        "Modellation kontrolliert neu gestalten oder nacharbeiten und Rand sowie Kontakte erneut prüfen.",
-        "Die Randspalten durch Änderung des Arbeitsmodells beseitigen."
+        "Die Randspalten durch Änderung des Arbeitsmodells beseitigen",
+        "Die Verformung ignorieren, weil sie später immer verschwindet",
+        "Den verzogenen Rand mit Druck auf den Stumpf pressen und ungeprüft weiterverwenden",
+        "Modellation korrigieren, Rand und Zahnkontakte kontrollieren"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Unkontrollierter Druck oder das Verändern der Referenz kann den Fehler verschleiern.",
       "merksatz": "Verzogene Modellation nicht blind freigeben.",
       "case": 1,
@@ -202,12 +202,12 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Welche vorbeugende Arbeitsweise ist sinnvoll?",
       "options": [
-        "Dauerhafte Belastung der Modellation beim Lagern.",
-        "Häufiges Aufheizen und Abkühlen der fertigen Form.",
-        "Werkstoffgerechte Temperaturführung, geschützte Lagerung und zeitnahe Weiterverarbeitung.",
-        "Ablage dicht an einer Wärmequelle."
+        "Ablage dicht an einer Wärmequelle",
+        "Temperatur, Lagerung und Weiterverarbeitung gemeinsam gemeinsam abstimmen",
+        "Dauerhafte Belastung der Modellation beim Lagern",
+        "Häufiges Aufheizen und Abkühlen der fertigen Form"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Kontrollierte Bedingungen reduzieren vermeidbare Maßänderungen.",
       "merksatz": "Wärme und Zeit bewusst kontrollieren.",
       "case": 1,
@@ -217,10 +217,10 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Welche Fehlerursache ist am wahrscheinlichsten?",
       "options": [
-        "Der zervikale Rand ist farblich unauffällig.",
-        "Der Gegenkiefer ist zu schwer.",
-        "Ein zu ausgeprägter mesialer Approximalkontakt behindert das Einsetzen.",
-        "Die Krone ist zu niedrig im Schlussbiss."
+        "Der Gegenkiefer ist zu schwer",
+        "Der zervikale Rand ist farblich unauffällig",
+        "Ein zu ausgeprägter mesialer Approximalkontakt behindert das Einsetzen",
+        "Die Krone ist zu niedrig im Schlussbiss"
       ],
       "correct": 2,
       "explanation": "Der Unterschied zwischen Einzelstumpf und Zahnreihe sowie die Kontaktspur weisen auf approximale Interferenz hin.",
@@ -232,12 +232,12 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Welche Korrektur ist angemessen?",
       "options": [
-        "Die gesamte Innenfläche ohne Befund ausarbeiten.",
-        "Den Nachbarzahn am Modell beschleifen.",
-        "Mesialen Kontakt gezielt anpassen und vollständigen Sitz sowie Kontakt erneut kontrollieren.",
-        "Beide Approximalkontakte ganz entfernen."
+        "Mesialen Kontakt korrigieren, Sitz nachprüfen",
+        "Beide Approximalkontakte ganz entfernen",
+        "Den Nachbarzahn am Modell beschleifen",
+        "Die gesamte Innenfläche ohne Befund ausarbeiten"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die Korrektur sollte sich auf den nachgewiesenen Störbereich beschränken.",
       "merksatz": "Störkontakt reduzieren, Kontaktfunktion erhalten.",
       "case": 2,
@@ -247,10 +247,10 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Welche Abschlussprüfung ist erforderlich?",
       "options": [
-        "Nur die ursprüngliche Einzelstumpfpassung übernehmen.",
-        "Nur die Form der vestibulären Fläche beurteilen.",
-        "Die Krone unabhängig von der Zahnreihe freigeben.",
-        "Sitz, Rand und beide Approximalkontakte im kontrollierten Modell prüfen."
+        "Nur die Form der vestibulären Fläche beurteilen",
+        "Die Krone unabhängig von der Zahnreihe freigeben",
+        "Nur die ursprüngliche Einzelstumpfpassung übernehmen",
+        "Sitz, Rand und beide Zahnkontakte"
       ],
       "correct": 3,
       "explanation": "Einzelstumpfpassung beweist nicht den korrekten Sitz in der Zahnreihe.",
@@ -262,10 +262,10 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Welcher Fehler muss zuerst ausgeschlossen werden?",
       "options": [
-        "Eine fehlerhafte Zuordnung der Kiefer aufgrund nicht zusammengehöriger Datensätze.",
-        "Eine falsche Fissurenfarbe.",
-        "Ein zu großes Bildschirmformat.",
-        "Eine zu geringe Zahnfarbe."
+        "Datensatz- und Relationsfehler",
+        "Eine zu geringe Zahnfarbe",
+        "Ein zu großes Bildschirmformat",
+        "Eine falsche Fissurenfarbe"
       ],
       "correct": 0,
       "explanation": "Ein unpassendes Registrat kann die simulierte räumliche Beziehung verfälschen.",
@@ -277,10 +277,10 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Wie gehst du vor, bevor du Kauflächen korrigierst?",
       "options": [
-        "Passende Kieferrelationsdaten mit der Praxis klären und erneut zuordnen.",
-        "Den Einzelkontakt sofort großflächig abtragen.",
-        "Die Gegenkieferdatei willkürlich verschieben.",
-        "Die Krone generell um 0,5 mm absenken."
+        "Korrekte Relationsdaten klären",
+        "Die Krone generell um 0,5 mm absenken",
+        "Die Gegenkieferdatei willkürlich verschieben",
+        "Den Einzelkontakt sofort großflächig abtragen"
       ],
       "correct": 0,
       "explanation": "Eine Korrektur auf einer falschen Relation kann eine ursprünglich passende Form verfälschen.",
@@ -292,12 +292,12 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Wie sicherst du die Nachvollziehbarkeit?",
       "options": [
-        "Dateinamen bei jeder Änderung identisch lassen.",
-        "Die erneute Funktionsprüfung auslassen.",
-        "Den fehlerhaften Datensatz als einziges Ergebnis speichern.",
-        "Dateiversionen, geprüfte Zuordnung und neue statische sowie dynamische Analyse dokumentieren."
+        "Dateinamen bei jeder Änderung identisch lassen",
+        "Version, Zuordnung und Kontaktanalyse",
+        "Den fehlerhaften Datensatz als einziges Ergebnis speichern",
+        "Die erneute Funktionsprüfung auslassen"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Eine kontrollierte Versionszuordnung und dokumentierte Prüfung reduzieren Wiederholungsfehler.",
       "merksatz": "Versionen eindeutig verwalten.",
       "case": 3,
@@ -307,10 +307,10 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Welche Qualitätsprobleme liegen zugleich vor?",
       "options": [
-        "Erschwerte Reinigungsmöglichkeit und eine Unterschreitung der Werkstoffanforderung.",
-        "Ein hinreichender Grund für sofortige Freigabe.",
-        "Ausschließlich ein zu großer Zementspalt.",
-        "Nur ein farblicher Unterschied."
+        "Pflegeproblem und zu geringe Stärke",
+        "Ausschließlich ein zu großer Zementspalt",
+        "Ein hinreichender Grund für sofortige Freigabe",
+        "Nur ein farblicher Unterschied"
       ],
       "correct": 0,
       "explanation": "Kontur und Mindeststärke sind eigenständige Qualitätsmerkmale; beide müssen erfüllt sein.",
@@ -322,10 +322,10 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Welche Maßnahme ist fachgerecht?",
       "options": [
-        "Die Mindeststärke im Programm einfach kleiner einstellen.",
-        "Die gesamte Wandstärke pauschal weiter reduzieren.",
-        "Kontur gezielt verbessern, Wandstärken überprüfen und bei nicht lösbarem Platzkonflikt Rücksprache halten.",
-        "Den Rand verlegen, ohne die Präparation zu beachten."
+        "Die gesamte Wandstärke pauschal weiter reduzieren",
+        "Den Rand verlegen, ohne die Präparation zu beachten",
+        "Kontur und Stärke korrigieren, Platzkonflikt abklären",
+        "Die Mindeststärke im Programm einfach kleiner einstellen"
       ],
       "correct": 2,
       "explanation": "Eine Formänderung darf keine neue Werkstoffinkompatibilität erzeugen; Konflikte müssen abgestimmt werden.",
@@ -337,12 +337,12 @@ window.TRAININGS["lf5-fehleranalyse"] = {
     {
       "question": "Welche Kontrolle schließt die Bearbeitung ab?",
       "options": [
-        "Nur den Export erfolgreich durchführen.",
-        "Rand, Kontur, Wandstärke, Kontakte und dokumentierte Auftragsvorgaben gemeinsam kontrollieren.",
-        "Nur die optische Ansicht der Krone beurteilen.",
-        "Nur die ursprüngliche Überkontur fotografieren."
+        "Nur die optische Ansicht der Krone beurteilen",
+        "Nur die ursprüngliche Überkontur fotografieren",
+        "Rand, Kontur, Stärke, Kontakte, Auftrag",
+        "Nur den Export erfolgreich durchführen"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Die abschließende Prüfung überprüft die zusammenhängenden Anforderungen am aktuellen Entwurf.",
       "merksatz": "Freigabe erst nach vollständiger Kontrolle.",
       "case": 4,

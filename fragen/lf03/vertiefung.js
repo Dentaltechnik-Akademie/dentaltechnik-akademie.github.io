@@ -5,34 +5,34 @@ window.TRAININGS["lf3-vertiefung"] = {
     {
       "question": "Was verändert eine größere vertikale Öffnung im Artikulator?",
       "options": [
-        "Räumliche Zahnbeziehungen entlang der Öffnungsbewegung",
         "Anatomische Breite der Modellzähne",
+        "Zahnbeziehungen beim Öffnen",
         "Chemische Zusammensetzung des Modellgipses",
         "Individuelle Form der Kondylenköpfe"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Die Öffnungsbewegung verändert die räumliche Zuordnung der Zahnreihen.",
       "merksatz": "Öffnung beeinflusst Zahnbeziehungen."
     },
     {
       "question": "Welche Folge kann ein komprimiertes Registrat haben?",
       "options": [
-        "Veränderte anatomische Zahnform",
+        "Verfälschte Zuordnung der Kiefer",
         "Veränderte Härte des Schienenkunststoffs",
-        "Verfälschte übertragene Kieferrelation",
+        "Veränderte anatomische Zahnform",
         "Veränderte Farbe der Kontaktmarkierung"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Kompression kann die registrierte Lage verändern.",
       "merksatz": "Registrate ohne Verformung übertragen."
     },
     {
       "question": "Was folgt bei gleicher horizontaler Strecke aus einer flacheren geraden Gelenkbahn?",
       "options": [
+        "Umkehr der horizontalen Bewegungsrichtung",
         "Größere vertikale Bewegungskomponente",
-        "Gleiche vertikale Bewegungskomponente",
         "Kleinere vertikale Bewegungskomponente",
-        "Umkehr der horizontalen Bewegungsrichtung"
+        "Gleiche vertikale Bewegungskomponente"
       ],
       "correct": 2,
       "explanation": "Bei gleicher Bezugsrichtung sinkt die vertikale Komponente mit dem Neigungswinkel.",
@@ -41,48 +41,48 @@ window.TRAININGS["lf3-vertiefung"] = {
     {
       "question": "Welche Folge kann eine steilere Frontzahnführung bei sonst gleichen Bedingungen haben?",
       "options": [
-        "Größere posteriore Separation",
         "Umkehr der Kondylenbewegung",
+        "Größere posteriore Separation",
         "Kleinere posteriore Separation",
         "Unveränderte Separation in jeder Position"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Eine steilere Führung kann die Trennung posteriorer Kontakte begünstigen.",
       "merksatz": "Führung beeinflusst Disklusion."
     },
     {
       "question": "Was erfassen Muskelspindeln?",
       "options": [
-        "Muskellänge und Längenänderung",
-        "Speichelmenge und Viskosität",
         "Zahnfarbe und Oberflächenstruktur",
-        "Kondylenform und Gelenkspaltbreite"
+        "Speichelmenge und Viskosität",
+        "Kondylenform und Gelenkspaltbreite",
+        "Muskellänge und Längenänderung"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Muskelspindeln liefern propriozeptive Informationen.",
       "merksatz": "Muskelspindeln erfassen Dehnung."
     },
     {
       "question": "Warum ist der interokklusale Ruheabstand keine automatische Schienenstärke?",
       "options": [
-        "Er ist unabhängig von der Unterkieferposition",
         "Er ist variabel und die Schienenhöhe wird klinisch vorgegeben",
-        "Er entspricht stets der maximalen Öffnung",
-        "Er entspricht stets der doppelten Schienenstärke"
+        "Er ist unabhängig von der Unterkieferposition",
+        "Er entspricht stets der doppelten Schienenstärke",
+        "Er entspricht stets der maximalen Öffnung"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Ruheabstand und therapeutische Schienenhöhe sind verschiedene Größen.",
       "merksatz": "Schienenhöhe folgt der Verordnung."
     },
     {
       "question": "Welche Folge kann Polymerisationsschrumpfung haben?",
       "options": [
-        "Änderung der individuellen Gelenkbahnwerte",
         "Änderung der anatomischen Modellzahnzahl",
-        "Maßänderung mit Einfluss auf die Passung",
-        "Änderung der registrierten Muskelaktivität"
+        "Änderung der registrierten Muskelaktivität",
+        "Änderung der individuellen Gelenkbahnwerte",
+        "Maßänderung mit Einfluss auf die Passung"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Volumenänderungen können die Geometrie beeinflussen.",
       "merksatz": "Schrumpfung bei der Fertigung berücksichtigen."
     },
@@ -101,46 +101,46 @@ window.TRAININGS["lf3-vertiefung"] = {
     {
       "question": "Welche Folge kann Wasseraufnahme bei Kunststoffen haben?",
       "options": [
+        "Änderung von Maßen und mechanischen Eigenschaften",
         "Ausschließliche Änderung der Gelenkbahn",
-        "Ausschließliche Änderung der Farbe",
         "Vollständige Beseitigung innerer Spannungen",
-        "Änderung von Maßen und mechanischen Eigenschaften"
+        "Ausschließliche Änderung der Farbe"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Wasseraufnahme kann Quellung und Eigenschaftsänderungen verursachen.",
       "merksatz": "Wasseraufnahme ist werkstoffabhängig."
     },
     {
       "question": "Ein Fräserradius von 0,5 mm trifft auf einen konkaven Radius von 0,2 mm. Was ist zu prüfen?",
       "options": [
-        "Geometrische Kompensation oder geeignetes Werkzeug",
         "Reduktion des Vorschubs bei gleicher Geometrie",
+        "CAD-Kompensation oder Werkzeugwechsel",
         "Erhöhung der Drehzahl bei gleicher Geometrie",
         "Verlängerung der Politur bei gleicher Geometrie"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Ein größerer Werkzeugradius kann kleine konkave Bereiche nicht exakt abbilden.",
       "merksatz": "Werkzeuggeometrie begrenzt Fräsbarkeit."
     },
     {
       "question": "Was ist bei der Druckorientierung zu berücksichtigen?",
       "options": [
-        "Nur der Preis des Druckharzes",
-        "Schichtaufbau, Stützstrukturen und Belastung",
+        "Nur die Farbe der Bauplattform",
         "Nur die Anzahl der Modellzähne",
-        "Nur die Farbe der Bauplattform"
+        "Schichtaufbau, Stützen, Belastung",
+        "Nur der Preis des Druckharzes"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Orientierung beeinflusst Fertigungsqualität und mechanische Eigenschaften.",
       "merksatz": "Druckorientierung funktionell planen."
     },
     {
       "question": "Was kann eine übermäßig hohe Einsetzkraft anzeigen?",
       "options": [
-        "Zu geringe sagittale Gelenkbahnneigung",
         "Zu flache Frontzahnführung",
-        "Ungeeignete Unterschnittnutzung",
-        "Zu geringe dynamische Kontaktzahl"
+        "Zu geringe dynamische Kontaktzahl",
+        "Ungeeignete Retentionsbereiche",
+        "Zu geringe sagittale Gelenkbahnneigung"
       ],
       "correct": 2,
       "explanation": "Mechanische Blockierungen können durch Unterschnitte entstehen.",
@@ -149,24 +149,24 @@ window.TRAININGS["lf3-vertiefung"] = {
     {
       "question": "Warum ist eine große Kontaktmarkierung keine quantitative Kraftmessung?",
       "options": [
+        "Abhängig von Folie und Oberfläche",
         "Markierungsgröße entspricht stets der Kontaktdauer",
-        "Markierungsgröße hängt nur vom Gelenkbahnwinkel ab",
         "Markierungsgröße entspricht stets der doppelten Kraft",
-        "Markierungsgröße hängt auch von Folie und Oberfläche ab"
+        "Markierungsgröße hängt nur vom Gelenkbahnwinkel ab"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Markierungen zeigen Kontakte, aber keine verlässliche absolute Kraft.",
       "merksatz": "Kontaktmarkierung ist keine Kraftmessung."
     },
     {
       "question": "Warum müssen Schleifriefen nach der Korrektur beseitigt werden?",
       "options": [
-        "Sie verbessern grundsätzlich die Retention",
-        "Sie können Verschleiß und Ablagerungen begünstigen",
+        "Sie verändern die individuelle Gelenkachse",
         "Sie erhöhen grundsätzlich die Vernetzungsdichte",
-        "Sie verändern die individuelle Gelenkachse"
+        "Sie können Verschleiß und Ablagerungen begünstigen",
+        "Sie verbessern grundsätzlich die Retention"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Riefen beeinträchtigen die Oberflächenqualität.",
       "merksatz": "Nach Korrektur nachpolieren."
     },
@@ -174,8 +174,8 @@ window.TRAININGS["lf3-vertiefung"] = {
       "question": "Was benötigt eine zuverlässige virtuelle Artikulation?",
       "options": [
         "Ausschließlich die Farbe der Antagonisten",
-        "Ausschließlich hochauflösende Oberkieferscans",
         "Ausschließlich die Rohlingabmessungen",
+        "Ausschließlich hochauflösende Oberkieferscans",
         "Verlässliche Kieferrelation und Bewegungsparameter"
       ],
       "correct": 3,

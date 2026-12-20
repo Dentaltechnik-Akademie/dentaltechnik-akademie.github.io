@@ -5,22 +5,22 @@ window.TRAININGS["lf10-grundlage"] = {
     {
       "question": "Was ist eine zahntechnische Brücke?",
       "options": [
-        "Eine Totalprothese ohne Pfeilerbezug.",
-        "Eine reine Schiene ohne Zahnersatz.",
-        "Eine Einzelkrone ohne Ersatzglied.",
-        "Eine Versorgung, die Zahnlücken mit getragenen Ersatzgliedern überbrückt."
+        "Eine reine Schiene ohne Zahnersatz",
+        "Zahnlückenversorgung durch getragene Ersatzglieder",
+        "Eine Einzelkrone ohne Ersatzglied",
+        "Eine Totalprothese ohne Pfeilerbezug"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Brücken ersetzen fehlende Zähne mithilfe geeigneter Pfeiler und Verankerungen.",
       "merksatz": "Pfeiler tragen, Brückenglieder ersetzen."
     },
     {
       "question": "Wie heißt das Element, das den fehlenden Zahn ersetzt?",
       "options": [
-        "Brückenglied oder Pontic.",
-        "Präparationsgrenze.",
-        "Zementspalt.",
-        "Verankerungskrone."
+        "Pontic",
+        "Verankerungskrone",
+        "Zementspalt",
+        "Präparationsgrenze"
       ],
       "correct": 0,
       "explanation": "Das Pontic stellt die fehlende Zahnform und Funktion wieder her.",
@@ -29,10 +29,10 @@ window.TRAININGS["lf10-grundlage"] = {
     {
       "question": "Was verbindet ein Brückenglied mit der Verankerung?",
       "options": [
-        "Approximalkontakt zum Nachbarzahn.",
-        "Verbinder.",
-        "Stumpflack.",
-        "Modellsockel."
+        "Modellsockel",
+        "Verbinder",
+        "Stumpflack",
+        "Approximalkontakt zum Nachbarzahn"
       ],
       "correct": 1,
       "explanation": "Verbinder übertragen Kräfte zwischen den Einheiten.",
@@ -41,22 +41,22 @@ window.TRAININGS["lf10-grundlage"] = {
     {
       "question": "Was kennzeichnet eine Schaltbrücke?",
       "options": [
-        "Die Lücke ist auf beiden Seiten durch Pfeiler begrenzt.",
-        "Sie ersetzt ausschließlich einen zahnlosen Kiefer.",
-        "Das Pontic reicht nur distal über einen Pfeiler hinaus.",
-        "Sie besitzt grundsätzlich keine Verankerungen."
+        "Sie ersetzt ausschließlich einen zahnlosen Kiefer",
+        "Sie besitzt grundsätzlich keine Verankerungen",
+        "Die Lücke ist auf beiden Seiten durch Pfeiler begrenzt",
+        "Das Pontic reicht nur distal über einen Pfeiler hinaus"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Die beidseitige Abstützung unterscheidet sie vom Freiendprinzip.",
       "merksatz": "Schaltlücke zwischen Pfeilern."
     },
     {
       "question": "Was kennzeichnet eine Freiendbrücke?",
       "options": [
-        "Jedes Ersatzglied liegt zwischen zwei Pfeilern.",
-        "Das Ersatzglied liegt außerhalb der beidseitigen Pfeilerabstützung.",
-        "Ihre Gerüstform besteht immer aus Keramik.",
-        "Die Versorgung ist stets abnehmbar."
+        "Jedes Ersatzglied liegt zwischen zwei Pfeilern",
+        "Ersatzglied außerhalb der Pfeilerabstützung",
+        "Die Versorgung ist stets abnehmbar",
+        "Ihre Gerüstform besteht immer aus Keramik"
       ],
       "correct": 1,
       "explanation": "Ein auskragendes Glied kann erhebliche Hebelmomente erzeugen.",
@@ -65,10 +65,10 @@ window.TRAININGS["lf10-grundlage"] = {
     {
       "question": "Wodurch unterscheidet sich die Adhäsivbrücke grundsätzlich von einer klassischen Vollkronenbrücke?",
       "options": [
-        "Sie enthält grundsätzlich keinen Verbinder.",
-        "Sie besitzt eine adhäsiv befestigte Verankerung, häufig in Form eines Klebeflügels.",
-        "Sie wird stets ohne Pfeiler befestigt.",
-        "Sie wird immer nur durch Reibung gehalten."
+        "Sie wird immer nur durch Reibung gehalten",
+        "Adhäsive Verankerung, etwa Klebeflügel",
+        "Sie enthält grundsätzlich keinen Verbinder",
+        "Sie wird stets ohne Pfeiler befestigt"
       ],
       "correct": 1,
       "explanation": "Adhäsive Verankerungen ermöglichen je nach Indikation einen zahnhartsubstanzschonenden Ansatz.",
@@ -77,46 +77,46 @@ window.TRAININGS["lf10-grundlage"] = {
     {
       "question": "Was bedeutet herausnehmbarer Brückenersatz?",
       "options": [
-        "Alle Pfeiler werden durch ein Brückenglied ersetzt.",
-        "Die Brücke soll sich bei jedem Kauen lösen.",
-        "Die Versorgung kann mithilfe dafür vorgesehener Verankerungselemente entnommen werden.",
-        "Das Gerüst ist grundsätzlich aus Kunststoff."
+        "Die Brücke soll sich bei jedem Kauen lösen",
+        "Das Gerüst ist grundsätzlich aus Kunststoff",
+        "Alle Pfeiler werden durch ein Brückenglied ersetzt",
+        "Die Versorgung kann mithilfe dafür vorgesehener Verankerungselemente entnommen werden"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Die Konstruktion benötigt eine definierte, funktionierende abnehmbare Verbindung.",
       "merksatz": "Herausnehmbar ist konstruktiv geplant."
     },
     {
       "question": "Welche Information betrifft den Parodontalzustand eines Pfeilers?",
       "options": [
-        "Der Durchmesser des Fräsers.",
-        "Die klinisch beurteilte Situation des Zahnhalteapparats.",
-        "Die Farbe des Modellgipses.",
-        "Die Anzahl der Brennprogramme."
+        "Klinischer Parodontalbefund",
+        "Die Farbe des Modellgipses",
+        "Die Anzahl der Brennprogramme",
+        "Der Durchmesser des Fräsers"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Der Zahnhalteapparat beeinflusst die Eignung zur Aufnahme von Belastungen.",
       "merksatz": "Pfeiler nach klinischem Befund planen."
     },
     {
       "question": "Was bezeichnet die Einschubrichtung einer konventionellen starren Brücke?",
       "options": [
-        "Die Drehrichtung der Fräsmaschine.",
-        "Den Weg der Zahnseide unter dem Pontic.",
-        "Den vorgesehenen gemeinsamen Aufsetzweg auf die Pfeiler.",
-        "Die Bewegungsrichtung des Unterkiefers beim Öffnen."
+        "Gemeinsamer Aufsetzweg",
+        "Die Drehrichtung der Fräsmaschine",
+        "Den Weg der Zahnseide unter dem Pontic",
+        "Die Bewegungsrichtung des Unterkiefers beim Öffnen"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die Innengeometrien müssen einen vollständigen Sitz auf dem vorgesehenen Weg ermöglichen.",
       "merksatz": "Gemeinsamer Aufsetzweg ist entscheidend."
     },
     {
       "question": "Was ist ein Randspalt?",
       "options": [
-        "Die Distanz zwischen Kiefergelenken.",
-        "Die Breite des Verbinders.",
-        "Ein Abstand zwischen Restaurationsrand und Präparationsgrenze.",
-        "Die Höhe des gesamten Pontics."
+        "Die Höhe des gesamten Pontics",
+        "Die Breite des Verbinders",
+        "Abstand zwischen Rand und Präparationsgrenze",
+        "Die Distanz zwischen Kiefergelenken"
       ],
       "correct": 2,
       "explanation": "Der Randsitz ist ein wesentliches Qualitätskriterium.",
@@ -125,34 +125,34 @@ window.TRAININGS["lf10-grundlage"] = {
     {
       "question": "Was bezeichnet ein Tangentialglied?",
       "options": [
-        "Eine ausschließlich okklusale Verankerung.",
-        "Ein künstlicher Zahn mit eigener Wurzel.",
-        "Ein Ersatzglied ohne Verbindung zum Gerüst.",
-        "Ein Pontic mit begrenztem, gestalteten Schleimhautkontakt."
+        "Ein Ersatzglied ohne Verbindung zum Gerüst",
+        "Ein künstlicher Zahn mit eigener Wurzel",
+        "Pontic mit begrenztem Schleimhautkontakt",
+        "Eine ausschließlich okklusale Verankerung"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Die Kontaktgestaltung orientiert sich an Lücke, Hygiene und ästhetischem Auftrag.",
       "merksatz": "Kontaktfläche bewusst gestalten."
     },
     {
       "question": "Welches Ziel verfolgt ein Hygieneglied mit Abstand zur Schleimhaut?",
       "options": [
-        "Vollständigen Verschluss aller Reinigungsräume.",
-        "Ersatz der Befestigung an den Pfeilern.",
-        "Maximalen flächigen Gewebedruck.",
-        "Zugänglichkeit für die Reinigung im geeigneten Indikationsbereich."
+        "Reinigungszugang bei passender Indikation",
+        "Ersatz der Befestigung an den Pfeilern",
+        "Vollständigen Verschluss aller Reinigungsräume",
+        "Maximalen flächigen Gewebedruck"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Ein kontaktfreies Design kommt nur in geeigneten Bereichen infrage.",
       "merksatz": "Hygiene und Indikation zusammen prüfen."
     },
     {
       "question": "Welche Eigenschaft beschreibt der Elastizitätsmodul?",
       "options": [
-        "Die chemische Zusammensetzung eines Zements.",
-        "Die Zahnfarbe unter Tageslicht.",
-        "Die Steifigkeit eines Werkstoffs im linear-elastischen Bereich.",
-        "Die Masse je Volumen."
+        "Die Zahnfarbe unter Tageslicht",
+        "Die Masse je Volumen",
+        "Linear-elastische Steifigkeit",
+        "Die chemische Zusammensetzung eines Zements"
       ],
       "correct": 2,
       "explanation": "Bei gleicher Geometrie beeinflusst der E-Modul die elastische Verformung.",
@@ -161,24 +161,24 @@ window.TRAININGS["lf10-grundlage"] = {
     {
       "question": "Was bedeutet CAD/CAM bei der Brückenherstellung?",
       "options": [
-        "Rechnergestützte Konstruktion und Fertigung.",
-        "Ausschließlich manuelles Aufwachsen.",
-        "Eine ausschließlich klinische Abformmethode.",
-        "Eine bestimmte Befestigungszementgruppe."
+        "Eine bestimmte Befestigungszementgruppe",
+        "Eine ausschließlich klinische Abformmethode",
+        "Ausschließlich manuelles Aufwachsen",
+        "Rechnergestützte Konstruktion und Fertigung"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "CAD dient dem Entwurf, CAM der technischen Umsetzung.",
       "merksatz": "Digital planen und fertigen."
     },
     {
       "question": "Welche Aufgabe hat die Endkontrolle?",
       "options": [
-        "Sitz, Materialintegrität, Form, Funktion, Oberfläche und Auftragsbezug bewerten.",
-        "Nur die Herstellungszeit stoppen.",
-        "Allein die Farbe bestimmen.",
-        "Nur die Masse des Werkstücks ermitteln."
+        "Nur die Masse des Werkstücks ermitteln",
+        "Allein die Farbe bestimmen",
+        "Nur die Herstellungszeit stoppen",
+        "Sitz, Integrität, Form, Funktion, Oberfläche, Auftrag"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Die Freigabe erfordert mehrere zusammenhängende Qualitätsprüfungen.",
       "merksatz": "Erst prüfen, dann freigeben."
     }

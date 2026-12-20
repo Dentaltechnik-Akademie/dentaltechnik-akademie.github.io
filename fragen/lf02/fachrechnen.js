@@ -5,12 +5,12 @@ window.TRAININGS["lf2-rechnen"] = {
     {
       "question": "Wie viel Wasser wird benötigt?",
       "options": [
-        "40 ml",
         "45 ml",
         "50 ml",
-        "55 ml"
+        "55 ml",
+        "40 ml"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die Wassermenge steigt proportional zur Pulvermenge.",
       "merksatz": "Herstellerangaben beachten.",
       "topic": 0,
@@ -33,8 +33,8 @@ window.TRAININGS["lf2-rechnen"] = {
     {
       "question": "Wie viel Gipspulver wird benötigt?",
       "options": [
-        "280 g",
         "320 g",
+        "280 g",
         "340 g",
         "300 g"
       ],
@@ -62,9 +62,9 @@ window.TRAININGS["lf2-rechnen"] = {
       "question": "Um wie viel nimmt die Länge der Gipsprobe zu?",
       "options": [
         "0,040 mm",
+        "0,400 mm",
         "0,080 mm",
-        "0,004 mm",
-        "0,400 mm"
+        "0,004 mm"
       ],
       "correct": 0,
       "explanation": "Auch geringe Expansionen sind messbar.",
@@ -89,12 +89,12 @@ window.TRAININGS["lf2-rechnen"] = {
     {
       "question": "Wie groß ist die Differenz der beiden Längenzunahmen?",
       "options": [
-        "0,020 mm",
-        "0,060 mm",
+        "0,080 mm",
         "0,040 mm",
-        "0,080 mm"
+        "0,060 mm",
+        "0,020 mm"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Die tatsächliche Modellverschiebung hängt von der Montage ab.",
       "merksatz": "Expansionsarmen Montagegips wählen.",
       "topic": 1,
@@ -121,10 +121,10 @@ window.TRAININGS["lf2-rechnen"] = {
     {
       "question": "Wie groß ist der Umfang des Dreiecks?",
       "options": [
-        "280 mm",
+        "340 mm",
         "300 mm",
-        "320 mm",
-        "340 mm"
+        "280 mm",
+        "320 mm"
       ],
       "correct": 1,
       "explanation": "Das idealisierte Dreieck hat drei gleich lange Seiten.",
@@ -149,12 +149,12 @@ window.TRAININGS["lf2-rechnen"] = {
     {
       "question": "Wie groß ist der senkrechte Abstand des Inzisalpunkts zur Kondylenverbindung?",
       "options": [
-        "81,6 mm",
-        "91,6 mm",
+        "86,6 mm",
         "96,6 mm",
-        "86,6 mm"
+        "91,6 mm",
+        "81,6 mm"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Die Höhe halbiert die Grundseite.",
       "merksatz": "Pythagoras anwenden.",
       "topic": 2,
@@ -177,12 +177,12 @@ window.TRAININGS["lf2-rechnen"] = {
     {
       "question": "Wie groß ist die vertikale Bewegungskomponente?",
       "options": [
-        "3,46 mm",
-        "3,00 mm",
         "4,24 mm",
-        "5,20 mm"
+        "3,00 mm",
+        "5,20 mm",
+        "3,46 mm"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Der Tangens verknüpft horizontale und vertikale Strecke.",
       "merksatz": "Horizontalstrecke × Tangens.",
       "topic": 3,
@@ -210,9 +210,9 @@ window.TRAININGS["lf2-rechnen"] = {
       "question": "Wie groß ist die Differenz der vertikalen Bewegungskomponenten?",
       "options": [
         "1,27 mm",
-        "1,43 mm",
+        "1,81 mm",
         "1,57 mm",
-        "1,81 mm"
+        "1,43 mm"
       ],
       "correct": 2,
       "explanation": "Die Differenz entspricht nicht unmittelbar der Separation an einem Zahn.",
@@ -249,12 +249,12 @@ window.TRAININGS["lf2-rechnen"] = {
     {
       "question": "Wie groß ist der mittlere Gelenkbahnwinkel?",
       "options": [
-        "30°",
-        "31°",
         "33°",
-        "32°"
+        "30°",
+        "32°",
+        "31°"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Summe durch Anzahl teilen.",
       "merksatz": "Mittelwerte sind keine Individualwerte.",
       "topic": 4,
@@ -285,10 +285,10 @@ window.TRAININGS["lf2-rechnen"] = {
     {
       "question": "Wie groß sind die absoluten Winkelabweichungen rechts und links?",
       "options": [
-        "Rechts 6°, links 8°",
+        "Rechts 4°, links 6°",
         "Rechts 8°, links 6°",
-        "Rechts 8°, links 4°",
-        "Rechts 4°, links 6°"
+        "Rechts 6°, links 8°",
+        "Rechts 8°, links 4°"
       ],
       "correct": 1,
       "explanation": "Die Abweichungen können seitenverschieden sein.",

@@ -43,11 +43,11 @@ window.TRAININGS["lf12-rechnen"] = {
       "question": "Wie groß ist die absolute Messabweichung in Mikrometern?",
       "options": [
         "18 µm",
-        "1800 µm",
         "180 µm",
+        "1800 µm",
         "24 µm"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Die Rechnung gibt die Abweichung eines fiktiven Referenzabstands an.",
       "merksatz": "1 mm = 1000 µm.",
       "title": "Maßabweichung einer Referenzstrecke",
@@ -71,8 +71,8 @@ window.TRAININGS["lf12-rechnen"] = {
       "question": "Wie groß ist die mittlere Prüflänge?",
       "options": [
         "15,15 mm",
-        "15,45 mm",
         "45,45 mm",
+        "15,45 mm",
         "15,06 mm"
       ],
       "correct": 0,
@@ -94,10 +94,10 @@ window.TRAININGS["lf12-rechnen"] = {
     {
       "question": "Welches rechnerische Drehmoment entsteht?",
       "options": [
-        "72 Nmm",
+        "98 Nmm",
         "720 Nmm",
-        "11 Nmm",
-        "98 Nmm"
+        "72 Nmm",
+        "11 Nmm"
       ],
       "correct": 1,
       "explanation": "Der Wert beschreibt nur das vorgegebene idealisierte Versuchsmodell.",
@@ -122,12 +122,12 @@ window.TRAININGS["lf12-rechnen"] = {
     {
       "question": "Welche mittlere rechnerische Druckspannung ergibt sich?",
       "options": [
-        "40,00 N/mm²",
-        "160,00 N/mm²",
         "0,25 N/mm²",
-        "4,00 N/mm²"
+        "160,00 N/mm²",
+        "4,00 N/mm²",
+        "40,00 N/mm²"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Reale Spannungsverteilungen sind nicht notwendigerweise gleichmäßig.",
       "merksatz": "Senkrechte Kraft durch Fläche.",
       "title": "Idealisierte Druckspannung",
@@ -150,12 +150,12 @@ window.TRAININGS["lf12-rechnen"] = {
     {
       "question": "Welche radiale Wandstärke ergibt sich rechnerisch?",
       "options": [
-        "1,60 mm",
+        "0,80 mm",
         "4,60 mm",
         "3,20 mm",
-        "0,80 mm"
+        "1,60 mm"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Ein Durchmesser umfasst zwei gegenüberliegende Wandstärken.",
       "merksatz": "Durchmesserdifferenz halbieren.",
       "title": "Querschnitt eines Prüfkörpers",
@@ -178,12 +178,12 @@ window.TRAININGS["lf12-rechnen"] = {
     {
       "question": "Wie viel rechnerischer Restplatz verbleibt?",
       "options": [
+        "1,65 mm",
         "1,50 mm",
         "0,75 mm",
-        "0,15 mm",
-        "1,65 mm"
+        "0,15 mm"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Der Restwert sagt nichts über eine klinische Eignung aus.",
       "merksatz": "Gesamt minus alle belegten Schichten.",
       "title": "Platzreserve im Modellquerschnitt",
@@ -212,10 +212,10 @@ window.TRAININGS["lf12-rechnen"] = {
       "options": [
         "32,0 ml",
         "52,0 ml",
-        "38,4 ml",
-        "33,6 ml"
+        "33,6 ml",
+        "38,4 ml"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Reserve bezieht sich auf den gesamten Grundbedarf.",
       "merksatz": "Grundbedarf mal Zuschlagsfaktor.",
       "title": "Harzbedarf einer Übungsserie",
@@ -243,9 +243,9 @@ window.TRAININGS["lf12-rechnen"] = {
       "question": "Wie groß ist ihr geometrisches Volumen in Kubikzentimetern?",
       "options": [
         "1,20 cm³",
-        "120,00 cm³",
         "12,00 cm³",
-        "0,12 cm³"
+        "0,12 cm³",
+        "120,00 cm³"
       ],
       "correct": 0,
       "explanation": "Bei Volumina gilt eine kubische Einheitenumrechnung.",
@@ -274,12 +274,12 @@ window.TRAININGS["lf12-rechnen"] = {
     {
       "question": "Wie lange dauert der Gesamtprozess rechnerisch?",
       "options": [
-        "50 min",
         "65 min",
-        "55 min",
-        "75 min"
+        "75 min",
+        "50 min",
+        "55 min"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Aufeinanderfolgende Zeiten werden addiert.",
       "merksatz": "Arbeitsgänge vollständig summieren.",
       "title": "Arbeitszeit einer CAD-Konstruktion",
@@ -306,12 +306,12 @@ window.TRAININGS["lf12-rechnen"] = {
     {
       "question": "Welche fiktive Gesamtsumme ergibt sich?",
       "options": [
-        "63,00 €",
         "85,50 €",
+        "120,00 €",
         "141,00 €",
-        "120,00 €"
+        "63,00 €"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Teilekosten und kalkulatorische Arbeitszeit werden addiert.",
       "merksatz": "Stundenanteil korrekt umrechnen.",
       "title": "Komponenten und Arbeitsaufwand",

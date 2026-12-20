@@ -42,12 +42,12 @@ window.TRAININGS["lf10-rechnen"] = {
     {
       "question": "Welches Biegemoment ergibt sich?",
       "options": [
-        "13 Nmm",
-        "48 Nmm",
         "480 Nmm",
-        "86 Nmm"
+        "48 Nmm",
+        "86 Nmm",
+        "13 Nmm"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Die Drehwirkung wächst mit Kraft und Hebelarm.",
       "merksatz": "Moment = Kraft mal Hebelarm.",
       "title": "Moment am Freiendglied",
@@ -70,12 +70,12 @@ window.TRAININGS["lf10-rechnen"] = {
     {
       "question": "Um wie viel Prozent sinkt das rechnerische Moment?",
       "options": [
-        "60,0 %",
+        "30,0 %",
         "62,5 %",
-        "37,5 %",
-        "30,0 %"
+        "60,0 %",
+        "37,5 %"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Die relative Abnahme bezieht sich auf das ursprüngliche Moment.",
       "merksatz": "Abnahme durch Ausgangswert teilen.",
       "title": "Hebelarm vergleichen",
@@ -103,9 +103,9 @@ window.TRAININGS["lf10-rechnen"] = {
       "question": "Wie groß ist die Querschnittsfläche?",
       "options": [
         "11,20 mm²",
-        "22,40 mm²",
         "6,70 mm²",
-        "10,70 mm²"
+        "10,70 mm²",
+        "22,40 mm²"
       ],
       "correct": 0,
       "explanation": "Die Fläche des Rechtecks ist das Produkt der Seitenlängen.",
@@ -130,12 +130,12 @@ window.TRAININGS["lf10-rechnen"] = {
     {
       "question": "Wie groß ist die rechnerische mittlere axiale Spannung?",
       "options": [
-        "2160 N/mm²",
         "15 N/mm²",
         "12 N/mm²",
+        "2160 N/mm²",
         "150 N/mm²"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Diese mittlere axiale Spannung ist keine reale Biegespannung einer Brücke.",
       "merksatz": "Kraft durch Fläche.",
       "title": "Nennspannung",
@@ -159,8 +159,8 @@ window.TRAININGS["lf10-rechnen"] = {
       "question": "Mit welchem Faktor steigt die Durchbiegung?",
       "options": [
         "0,667",
-        "1,500",
         "2,250",
+        "1,500",
         "3,375"
       ],
       "correct": 3,
@@ -190,12 +190,12 @@ window.TRAININGS["lf10-rechnen"] = {
     {
       "question": "Mit welchem Faktor wächst das Flächenträgheitsmoment?",
       "options": [
-        "2,37",
-        "1,78",
         "1,33",
-        "4,00"
+        "4,00",
+        "2,37",
+        "1,78"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Die Breite bleibt konstant; die Höhe geht kubisch in I ein.",
       "merksatz": "Biegewirksame Höhe zählt stark.",
       "title": "Verbinderhöhe im Vergleich",
@@ -222,12 +222,12 @@ window.TRAININGS["lf10-rechnen"] = {
     {
       "question": "Welche Länge benötigt die Vorform rechnerisch?",
       "options": [
-        "19,20 mm",
         "28,80 mm",
         "25,00 mm",
-        "30,00 mm"
+        "30,00 mm",
+        "19,20 mm"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Die Rückrechnung erfolgt durch den Restfaktor.",
       "merksatz": "Vorform = Endmaß / Restfaktor.",
       "title": "Skalierung der Vorform",
@@ -250,9 +250,9 @@ window.TRAININGS["lf10-rechnen"] = {
     {
       "question": "Welche lineare Schrumpfung bezogen auf das Ausgangsmaß liegt vor?",
       "options": [
-        "4,5 %",
-        "18,0 %",
         "22,0 %",
+        "18,0 %",
+        "4,5 %",
         "82,0 %"
       ],
       "correct": 1,
@@ -278,12 +278,12 @@ window.TRAININGS["lf10-rechnen"] = {
     {
       "question": "Wie groß ist der Gesamtbedarf?",
       "options": [
+        "5,88 g",
         "10,92 g",
         "11,40 g",
-        "8,70 g",
-        "5,88 g"
+        "8,70 g"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Die Reserve bezieht sich auf den Grundbedarf.",
       "merksatz": "Grundbedarf mal Zuschlagsfaktor.",
       "title": "Legierungsbedarf",
@@ -306,10 +306,10 @@ window.TRAININGS["lf10-rechnen"] = {
     {
       "question": "Wie hoch ist der Gesamtaufwand?",
       "options": [
-        "92,00 €",
+        "80,00 €",
         "108,00 €",
-        "112,00 €",
-        "80,00 €"
+        "92,00 €",
+        "112,00 €"
       ],
       "correct": 1,
       "explanation": "Zeit wird in Stunden umgerechnet und die Zusatzkosten werden addiert.",

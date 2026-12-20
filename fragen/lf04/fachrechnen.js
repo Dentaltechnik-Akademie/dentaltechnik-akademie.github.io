@@ -59,12 +59,12 @@ window.TRAININGS["lf4-rechnen"] = {
       "question": "Wie viel Flüssigkeit muss rechnerisch dosiert werden?",
       "rounding": "Runde auf eine Nachkommastelle.",
       "options": [
-        "7,0 ml",
         "11,2 ml",
-        "10,8 ml",
-        "12,4 ml"
+        "12,4 ml",
+        "7,0 ml",
+        "10,8 ml"
       ],
-      "correct": 1,
+      "correct": 0,
       "rechenweg": "1. Bedarf pro Gramm = 4 ml ÷ 10 g = 0,4 ml/g\n2. 28 g × 0,4 ml/g = 11,2 ml",
       "explanation": "Die Flüssigkeitsmenge steigt im gleichen Verhältnis wie die Pulvermenge.",
       "merksatz": "Pulvermenge × Flüssigkeit je Gramm.",
@@ -92,11 +92,11 @@ window.TRAININGS["lf4-rechnen"] = {
       "rounding": "Runde auf ganze Gramm.",
       "options": [
         "40 g",
+        "35 g",
         "28 g",
-        "32 g",
-        "35 g"
+        "32 g"
       ],
-      "correct": 3,
+      "correct": 1,
       "rechenweg": "1. Pulver je ml = 10 g ÷ 4 ml = 2,5 g/ml\n2. 14 ml × 2,5 g/ml = 35 g",
       "explanation": "Die Rechnung stellt dasselbe Mischungsverhältnis nach der Pulvermenge um.",
       "merksatz": "Flüssigkeitsmenge × Pulver je Milliliter.",
@@ -119,12 +119,12 @@ window.TRAININGS["lf4-rechnen"] = {
       "question": "Wie groß ist der mittlere Druck?",
       "rounding": "Runde auf zwei Nachkommastellen in N/mm².",
       "options": [
-        "0,30 N/mm²",
-        "0,33 N/mm²",
         "3,00 N/mm²",
-        "0,27 N/mm²"
+        "0,33 N/mm²",
+        "0,27 N/mm²",
+        "0,30 N/mm²"
       ],
-      "correct": 0,
+      "correct": 3,
       "rechenweg": "1. p = F ÷ A\n2. 90 N ÷ 300 mm² = 0,30 N/mm²",
       "explanation": "Die Formel berechnet den mittleren Flächendruck. Lokale Druckspitzen können davon abweichen.",
       "merksatz": "Druck = Kraft ÷ Fläche.",
@@ -147,12 +147,12 @@ window.TRAININGS["lf4-rechnen"] = {
       "question": "Wie groß ist das Drehmoment in Nmm?",
       "rounding": "Runde auf ganze Nmm.",
       "options": [
-        "270 Nmm",
-        "720 Nmm",
         "450 Nmm",
-        "43 Nmm"
+        "43 Nmm",
+        "720 Nmm",
+        "270 Nmm"
       ],
-      "correct": 2,
+      "correct": 0,
       "rechenweg": "1. M = F × l\n2. 25 N × 18 mm = 450 Nmm",
       "explanation": "Das Drehmoment wächst bei gleichbleibender Kraft proportional zur senkrechten Hebelarmlänge.",
       "merksatz": "Moment = Kraft × senkrechter Hebelarm.",
@@ -179,9 +179,9 @@ window.TRAININGS["lf4-rechnen"] = {
       "question": "Wie viel Draht wird insgesamt benötigt?",
       "rounding": "Runde auf ganze Millimeter.",
       "options": [
-        "118 mm",
-        "126 mm",
         "142 mm",
+        "126 mm",
+        "118 mm",
         "110 mm"
       ],
       "correct": 1,
@@ -207,12 +207,12 @@ window.TRAININGS["lf4-rechnen"] = {
       "question": "Wie groß ist die Querschnittsfläche?",
       "rounding": "Runde auf zwei Nachkommastellen in mm².",
       "options": [
-        "0,50 mm²",
-        "1,57 mm²",
         "3,14 mm²",
-        "0,79 mm²"
+        "0,79 mm²",
+        "0,50 mm²",
+        "1,57 mm²"
       ],
-      "correct": 3,
+      "correct": 1,
       "rechenweg": "1. Radius r = d ÷ 2 = 0,50 mm\n2. A = π × r² = 3,14159 × (0,50 mm)² = 0,7853975 mm²\n3. A ≈ 0,79 mm²",
       "explanation": "Bei rundem Querschnitt wird die Kreisfläche aus dem Radius berechnet.",
       "merksatz": "Kreisfläche = π × Radius².",
@@ -235,12 +235,12 @@ window.TRAININGS["lf4-rechnen"] = {
       "question": "Welche rechnerische Endlänge ergibt sich?",
       "rounding": "Runde auf zwei Nachkommastellen.",
       "options": [
-        "59,58 mm",
         "60,42 mm",
+        "59,30 mm",
         "59,79 mm",
-        "59,30 mm"
+        "59,58 mm"
       ],
-      "correct": 0,
+      "correct": 3,
       "rechenweg": "1. Längenabnahme = 60,00 mm × 0,70 ÷ 100 = 0,42 mm\n2. Endlänge = 60,00 − 0,42 = 59,58 mm",
       "explanation": "Die Prozentangabe bezieht sich auf das ursprüngliche Längenmaß.",
       "merksatz": "Endmaß = Ausgangsmaß × (1 − Schrumpfungsanteil).",
@@ -263,12 +263,12 @@ window.TRAININGS["lf4-rechnen"] = {
       "question": "Wie groß ist das rechnerische Endvolumen?",
       "rounding": "Runde auf zwei Nachkommastellen in cm³.",
       "options": [
-        "11,52 cm³",
-        "11,04 cm³",
         "12,48 cm³",
-        "11,60 cm³"
+        "11,60 cm³",
+        "11,52 cm³",
+        "11,04 cm³"
       ],
-      "correct": 0,
+      "correct": 2,
       "rechenweg": "1. Volumenabnahme = 12,00 cm³ × 4 ÷ 100 = 0,48 cm³\n2. Endvolumen = 12,00 − 0,48 = 11,52 cm³",
       "explanation": "Eine gegebene Volumenschrumpfung wird direkt auf das Volumen angewendet und nicht als lineare Schrumpfung interpretiert.",
       "merksatz": "Volumenprozente nicht mit Längenprozenten verwechseln.",
@@ -307,12 +307,12 @@ window.TRAININGS["lf4-rechnen"] = {
       "question": "Wie hoch sind die gesamten Nettomaterialkosten für Pulver und Flüssigkeit?",
       "rounding": "Zwischenergebnisse ungerundet lassen; Endergebnis auf zwei Nachkommastellen runden.",
       "options": [
-        "2,58 €",
         "2,59 €",
-        "2,42 €",
-        "3,03 €"
+        "2,58 €",
+        "3,03 €",
+        "2,42 €"
       ],
-      "correct": 1,
+      "correct": 0,
       "rechenweg": "1. Pulver: 18 × 69,00 ÷ 1.000 = 1,242 €\n2. Flüssigkeit: 8 × 42,00 ÷ 250 = 1,344 €\n3. Summe = 2,586 € ≈ 2,59 €",
       "explanation": "Die Kosten beider Materialien werden nach ihrem jeweiligen Verbrauch anteilig ermittelt und erst am Ende gerundet.",
       "merksatz": "Verbrauch × Einheitspreis; Kosten addieren.",
@@ -339,10 +339,10 @@ window.TRAININGS["lf4-rechnen"] = {
       "question": "Wie hoch sind die angesetzten Netto-Arbeits- und Materialkosten zusammen?",
       "rounding": "Runde auf zwei Nachkommastellen.",
       "options": [
-        "42,20 €",
         "57,40 €",
+        "29,56 €",
         "43,00 €",
-        "29,56 €"
+        "42,20 €"
       ],
       "correct": 2,
       "rechenweg": "1. 42 min ÷ 60 = 0,70 h\n2. Arbeitskosten = 0,70 × 48,00 = 33,60 €\n3. 33,60 + 9,40 = 43,00 €",

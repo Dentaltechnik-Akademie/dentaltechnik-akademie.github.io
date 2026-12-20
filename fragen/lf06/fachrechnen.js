@@ -42,12 +42,12 @@ window.TRAININGS["lf6-rechnen"] = {
     {
       "question": "Welches Drehmoment ergibt sich?",
       "options": [
+        "900 Nmm",
         "75 Nmm",
         "450 Nmm",
-        "900 Nmm",
         "4 Nmm"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Das Moment berechnet sich aus Kraft und senkrechtem Hebelarm.",
       "merksatz": "Moment = Kraft mal Hebelarm.",
       "title": "Moment am Freiend",
@@ -70,12 +70,12 @@ window.TRAININGS["lf6-rechnen"] = {
     {
       "question": "Welche Kraft wird rechnerisch benötigt?",
       "options": [
+        "456 N",
         "20 N",
         "12 N",
-        "456 N",
         "11520 N"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Bei diesem idealisierten Momentengleichgewicht wird das Moment durch den Hebelarm geteilt.",
       "merksatz": "Kraft = Moment durch Hebelarm.",
       "title": "Gegenmoment",
@@ -98,10 +98,10 @@ window.TRAININGS["lf6-rechnen"] = {
     {
       "question": "Welchen mittleren Druck erzeugen 90 N auf der angegebenen Fläche?",
       "options": [
-        "3,33 N/mm²",
-        "0,30 N/mm²",
         "0,03 N/mm²",
-        "27000 N/mm²"
+        "0,30 N/mm²",
+        "27000 N/mm²",
+        "3,33 N/mm²"
       ],
       "correct": 1,
       "explanation": "Der mittlere Druck ist das Verhältnis von Kraft zur belasteten Fläche.",
@@ -126,12 +126,12 @@ window.TRAININGS["lf6-rechnen"] = {
     {
       "question": "Welche nominelle Zugspannung ergibt sich?",
       "options": [
-        "0,45 MPa",
         "180 MPa",
+        "45 MPa",
         "720 MPa",
-        "45 MPa"
+        "0,45 MPa"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Bei zentrischem Zug ergibt sich die nominelle Spannung durch Kraft geteilt durch Querschnitt.",
       "merksatz": "1 N/mm² = 1 MPa.",
       "title": "Zugspannung eines Gerüstprüfkörpers",
@@ -154,12 +154,12 @@ window.TRAININGS["lf6-rechnen"] = {
     {
       "question": "Welche elastische Dehnung ergibt sich?",
       "options": [
-        "0,005 %",
-        "0,05 %",
         "0,50 %",
-        "5,00 %"
+        "0,005 %",
+        "5,00 %",
+        "0,05 %"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Die dimensionslose Dehnung wird für die Prozentangabe mit 100 multipliziert.",
       "merksatz": "Dehnung = Spannung durch E-Modul.",
       "title": "Elastische Dehnung",
@@ -182,12 +182,12 @@ window.TRAININGS["lf6-rechnen"] = {
     {
       "question": "Welche Querschnittsfläche hat das rechteckige Prüfprofil?",
       "options": [
-        "4,70 mm²",
+        "2,13 mm²",
         "9,60 mm²",
-        "4,80 mm²",
-        "2,13 mm²"
+        "4,70 mm²",
+        "4,80 mm²"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Die Fläche des Rechtecks ist das Produkt aus Breite und Höhe. Das allein beschreibt noch nicht die Biegesteifigkeit.",
       "merksatz": "Rechteckfläche = Breite mal Höhe.",
       "title": "Querschnitt eines Prüfverbinders",
@@ -210,12 +210,12 @@ window.TRAININGS["lf6-rechnen"] = {
     {
       "question": "Wie viel Legierung wird rechnerisch eingeplant?",
       "options": [
-        "18,25 g",
+        "18,70 g",
         "19,20 g",
         "17,00 g",
-        "18,70 g"
+        "18,25 g"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Die Reserve bezieht sich auf den gesamten angegebenen Grundbedarf.",
       "merksatz": "Grundbedarf plus Reserve.",
       "title": "Metallbedarf",
@@ -242,12 +242,12 @@ window.TRAININGS["lf6-rechnen"] = {
     {
       "question": "Welches Ausgangsmaß ist rechnerisch nötig?",
       "options": [
-        "40,60 mm",
         "40,61 mm",
-        "39,40 mm",
-        "41,50 mm"
+        "40,60 mm",
+        "41,50 mm",
+        "39,40 mm"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Für das Ausgangsmaß muss das Zielmaß durch den Restfaktor geteilt werden. Der reale Gussprozess ist komplexer.",
       "merksatz": "Zielmaß durch Restfaktor.",
       "title": "Lineare Maßkompensation",
@@ -270,12 +270,12 @@ window.TRAININGS["lf6-rechnen"] = {
     {
       "question": "Wie hoch sind die angesetzten Verbrauchskosten?",
       "options": [
-        "6,48 €",
-        "10,00 €",
         "3,60 €",
-        "18,00 €"
+        "18,00 €",
+        "6,48 €",
+        "10,00 €"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Der Gramm-Preis wird mit dem angesetzten Verbrauch multipliziert.",
       "merksatz": "Kosten = Verbrauch mal Einheitspreis.",
       "title": "Legierungskosten",
@@ -302,12 +302,12 @@ window.TRAININGS["lf6-rechnen"] = {
     {
       "question": "Wie hoch sind die Arbeits- und Materialkosten zusammen?",
       "options": [
-        "50,30 €",
-        "42,00 €",
         "68,30 €",
+        "42,00 €",
+        "50,30 €",
         "44,30 €"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Arbeitszeit in Stunden umrechnen und anschließend die angegebenen Materialkosten addieren.",
       "merksatz": "Zeit mal Stundensatz plus Material.",
       "title": "Reparaturkalkulation",

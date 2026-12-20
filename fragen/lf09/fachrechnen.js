@@ -42,12 +42,12 @@ window.TRAININGS["lf9-rechnen"] = {
     {
       "question": "Welche lineare Längenzunahme ergibt sich?",
       "options": [
-        "0,028 mm",
-        "0,280 mm",
         "0,014 mm",
-        "2,800 mm"
+        "0,028 mm",
+        "2,800 mm",
+        "0,280 mm"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Die Rechnung setzt konstanten WAK und freie Ausdehnung voraus.",
       "merksatz": "WAK in 1/K einsetzen.",
       "title": "Thermische Längenänderung",
@@ -76,8 +76,8 @@ window.TRAININGS["lf9-rechnen"] = {
       "options": [
         "0,012 mm",
         "0,120 mm",
-        "0,324 mm",
-        "0,001 mm"
+        "0,001 mm",
+        "0,324 mm"
       ],
       "correct": 0,
       "explanation": "Die Differenz freier Maßänderungen ist nicht direkt die tatsächliche Spannung einer gebundenen Krone.",
@@ -110,12 +110,12 @@ window.TRAININGS["lf9-rechnen"] = {
     {
       "question": "Wie viel Platz bleibt rechnerisch für die Verblendung?",
       "options": [
-        "2,30 mm",
-        "1,10 mm",
+        "1,18 mm",
         "1,02 mm",
-        "1,18 mm"
+        "2,30 mm",
+        "1,10 mm"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Der Zementspalt und die Gerüstwand werden vom Gesamtmaß abgezogen.",
       "merksatz": "Gesamtmaß minus Spalt minus Gerüst.",
       "title": "Verbleibender Verblendplatz",
@@ -142,12 +142,12 @@ window.TRAININGS["lf9-rechnen"] = {
     {
       "question": "Wie groß ist die rechnerische Reserve über der Übungsuntergrenze?",
       "options": [
-        "0,03 mm",
-        "0,53 mm",
         "0,12 mm",
+        "0,53 mm",
+        "0,03 mm",
         "0,21 mm"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Die verbleibende Wand wird erst ermittelt und dann mit dem vorgegebenen Übungswert verglichen.",
       "merksatz": "Restwand minus Mindestmaß.",
       "title": "Restgerüst nach Nacharbeit",
@@ -175,11 +175,11 @@ window.TRAININGS["lf9-rechnen"] = {
       "question": "Welches rechnerische Endmaß ergibt sich?",
       "options": [
         "11,90 mm",
+        "10,80 mm",
         "13,20 mm",
-        "10,00 mm",
-        "10,80 mm"
+        "10,00 mm"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Eine lineare Abnahme wird mit dem Restfaktor berechnet.",
       "merksatz": "Bei Abnahme mit kleinerem Faktor multiplizieren.",
       "title": "Lineares Endmaß",
@@ -202,12 +202,12 @@ window.TRAININGS["lf9-rechnen"] = {
     {
       "question": "Welches Ausgangsmaß ist rechnerisch nötig?",
       "options": [
+        "10,00 mm",
         "9,94 mm",
         "11,50 mm",
-        "10,00 mm",
         "8,46 mm"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Bei gegebenem Endmaß wird durch den Restfaktor dividiert. Eine reale Schichtung verhält sich komplexer.",
       "merksatz": "Zielmaß durch Restfaktor.",
       "title": "Ausgangsmaß bestimmen",
@@ -231,11 +231,11 @@ window.TRAININGS["lf9-rechnen"] = {
       "question": "Wie groß sind die beiden Massen?",
       "options": [
         "0,60 g und 1,80 g",
-        "2,00 g und 0,40 g",
+        "1,80 g und 0,60 g",
         "1,20 g und 1,20 g",
-        "1,80 g und 0,60 g"
+        "2,00 g und 0,40 g"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Verhältnismengen werden über die Summe der Anteile berechnet.",
       "merksatz": "Gesamtmasse durch Gesamtteile.",
       "title": "Schichtmassen aufteilen",
@@ -258,12 +258,12 @@ window.TRAININGS["lf9-rechnen"] = {
     {
       "question": "Welcher rechnerische Materialbedarf einschließlich Reserve entsteht?",
       "options": [
-        "5,40 g",
-        "6,00 g",
         "3,60 g",
+        "6,00 g",
+        "5,40 g",
         "4,70 g"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Der Zuschlag bezieht sich auf den gesamten Grundbedarf.",
       "merksatz": "Grundbedarf mit Zuschlagsfaktor.",
       "title": "Materialreserve für drei Kronen",
@@ -290,12 +290,12 @@ window.TRAININGS["lf9-rechnen"] = {
     {
       "question": "Welche rechnerischen Stromkosten entstehen?",
       "options": [
-        "0,90 €",
         "19,44 €",
         "0,32 €",
+        "0,90 €",
         "0,43 €"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Elektrische Energie ist Leistung mal Zeit; Kosten folgen aus dem Energiepreis.",
       "merksatz": "kW mal Stunden ergibt kWh.",
       "title": "Energie eines Übungsbrands",
@@ -322,12 +322,12 @@ window.TRAININGS["lf9-rechnen"] = {
     {
       "question": "Wie hoch ist die Summe aus Arbeits- und Materialkosten?",
       "options": [
-        "90,50 €",
         "120,50 €",
+        "131,83 €",
         "102,00 €",
-        "131,83 €"
+        "90,50 €"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die Arbeitszeit wird in Stunden umgerechnet; Materialkosten werden addiert.",
       "merksatz": "Arbeitszeit × Stundensatz plus Material.",
       "title": "Fertigungskalkulation",

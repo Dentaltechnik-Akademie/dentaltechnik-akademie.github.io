@@ -42,12 +42,12 @@ window.TRAININGS["lf11-rechnen"] = {
     {
       "question": "Wie groß ist die rechnerische Reibkraft im Coulomb-Modell?",
       "options": [
-        "0,70 N",
         "7,00 N",
+        "28,25 N",
         "112,00 N",
-        "28,25 N"
+        "0,70 N"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Das einfache Modell betrachtet einen idealisierten Reibkontakt, nicht den tatsächlichen Halt einer Prothese.",
       "merksatz": "Reibkraft = Reibwert mal Normalkraft.",
       "title": "Reibkraft eines Prüfkörpers",
@@ -70,12 +70,12 @@ window.TRAININGS["lf11-rechnen"] = {
     {
       "question": "Welcher rechnerische Mittelwert ergibt sich?",
       "options": [
+        "7,2 N",
         "6,8 N",
         "20,4 N",
-        "7,2 N",
         "0,8 N"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Der Mittelwert ist eine statistische Kenngröße, nicht automatisch ein klinischer Sollwert.",
       "merksatz": "Summe der Werte durch Anzahl.",
       "title": "Mittlere Abzugskraft",
@@ -94,12 +94,12 @@ window.TRAININGS["lf11-rechnen"] = {
     {
       "question": "Welches rechnerische Moment ergibt sich?",
       "options": [
-        "720 Nmm",
         "72 Nmm",
+        "720 Nmm",
         "5 Nmm",
         "600 Nmm"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Der Wert beschreibt ein idealisiertes Moment um die angegebene Achse.",
       "merksatz": "Kraft mal senkrechter Hebelarm.",
       "title": "Hebelmoment eines Sattels",
@@ -122,12 +122,12 @@ window.TRAININGS["lf11-rechnen"] = {
     {
       "question": "Welcher mittlere Druck entsteht rechnerisch?",
       "options": [
-        "11,52 N/mm²",
         "0,20 N/mm²",
         "0,02 N/mm²",
+        "11,52 N/mm²",
         "5,00 N/mm²"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "In realen Prothesenlagern verteilt sich der Druck nicht notwendigerweise gleichmäßig.",
       "merksatz": "Druck = Kraft durch Fläche.",
       "title": "Mittlere Flächenbelastung",
@@ -150,12 +150,12 @@ window.TRAININGS["lf11-rechnen"] = {
     {
       "question": "Wie groß ist die Differenz der zugehörigen Radien?",
       "options": [
-        "0,80 mm",
-        "0,20 mm",
+        "1,60 mm",
         "0,40 mm",
-        "1,60 mm"
+        "0,80 mm",
+        "0,20 mm"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Ein Radius ist der halbe Durchmesser.",
       "merksatz": "Durchmesserdifferenz halbieren.",
       "title": "Radiusänderung eines Modellkonus",
@@ -178,12 +178,12 @@ window.TRAININGS["lf11-rechnen"] = {
     {
       "question": "Wie viel rechnerischer Platz bleibt für die übrige Schichtgestaltung?",
       "options": [
-        "0,98 mm",
         "1,02 mm",
         "1,53 mm",
+        "0,98 mm",
         "1,12 mm"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Alle belegten Bereiche werden vom Gesamtmaß abgezogen.",
       "merksatz": "Gesamtplatz minus belegte Schichten.",
       "title": "Querschnitt einer Modell-Doppelkrone",
@@ -218,12 +218,12 @@ window.TRAININGS["lf11-rechnen"] = {
     {
       "question": "Welche mittlere rechnerische Schubspannung ergibt sich?",
       "options": [
-        "7,50 N/mm²",
-        "0,20 N/mm²",
         "1125,00 N/mm²",
-        "5,00 N/mm²"
+        "0,20 N/mm²",
+        "5,00 N/mm²",
+        "7,50 N/mm²"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Das Modell geht von gleichmäßiger Belastung aus und erfasst keine Spannungsspitzen.",
       "merksatz": "Tangentialkraft durch Fügefläche.",
       "title": "Mittlere Schubspannung",
@@ -246,12 +246,12 @@ window.TRAININGS["lf11-rechnen"] = {
     {
       "question": "Wie groß ist die rechnerische Längenzunahme?",
       "options": [
-        "0,480 mm",
         "0,012 mm",
-        "0,120 mm",
-        "1,200 mm"
+        "1,200 mm",
+        "0,480 mm",
+        "0,120 mm"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Die freie Ausdehnung eines Prüfkörpers bildet keine reale verspannte Fügezone ab.",
       "merksatz": "WAK mal Länge mal Temperaturdifferenz.",
       "title": "Thermisches Längenmaß",
@@ -278,8 +278,8 @@ window.TRAININGS["lf11-rechnen"] = {
     {
       "question": "Wie groß ist der rechnerische Gesamtbedarf?",
       "options": [
-        "19,25 g",
         "21,50 g",
+        "19,25 g",
         "14,25 g",
         "23,75 g"
       ],
@@ -310,12 +310,12 @@ window.TRAININGS["lf11-rechnen"] = {
     {
       "question": "Welcher kalkulierte Gesamtaufwand ergibt sich?",
       "options": [
-        "53,80 €",
         "59,80 €",
-        "89,80 €",
-        "42,00 €"
+        "42,00 €",
+        "53,80 €",
+        "89,80 €"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die Arbeitszeitkosten werden mit dem Ersatzteilpreis addiert.",
       "merksatz": "Minuten durch 60, dann Kosten addieren.",
       "title": "Reparaturkosten",

@@ -127,10 +127,10 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Welche Ursachenhypothese ist besonders naheliegend?",
       "options": [
-        "Ein zwingend ausschließlich chemischer Verbundbruch ohne Berücksichtigung der Geometrie.",
-        "Ein Fehler nur in der Modellfarbe.",
-        "Ein zu geringer Farbsättigungswert als alleinige Ursache.",
-        "Ungünstige mechanische Unterstützung und lokale Lastkonzentration in der Verblendung."
+        "Ein zwingend ausschließlich chemischer Verbundbruch ohne Berücksichtigung der Geometrie",
+        "Ein Fehler nur in der Modellfarbe",
+        "Ein zu geringer Farbsättigungswert als alleinige Ursache",
+        "Ungünstige mechanische Unterstützung und lokale Lastkonzentration in der Verblendung"
       ],
       "correct": 3,
       "explanation": "Schichtgeometrie und Belastung können Spannungsspitzen begünstigen; Bruchbild und weitere Faktoren sind zu prüfen.",
@@ -142,12 +142,12 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Wie entscheidest du, ob eine Nacharbeit genügt?",
       "options": [
-        "Unabhängig von Schaden und Werkstoff sämtliche Kronen neu herstellen.",
-        "Den Kontakt allein durch Verändern des Gegenkiefermodells korrigieren.",
-        "Schadenstiefe, Restkeramik, Gerüst, Kontakt und geeignete Reparaturmöglichkeit mit der Praxis beurteilen.",
-        "Jede Absplitterung mit beliebiger Glasur abdecken."
+        "Unabhängig von Schaden und Werkstoff sämtliche Kronen neu herstellen",
+        "Schaden, Restkeramik, Gerüst, Kontakte und Reparatur",
+        "Den Kontakt allein durch Verändern des Gegenkiefermodells korrigieren",
+        "Jede Absplitterung mit beliebiger Glasur abdecken"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Nicht jeder Schaden ist technisch und klinisch sinnvoll reparierbar.",
       "merksatz": "Nacharbeit nur bei geeigneter Restversorgung.",
       "case": 0,
@@ -157,12 +157,12 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Welche Vorbeugung ist bei einem neuen Entwurf sinnvoll?",
       "options": [
-        "Nur die Zahnfarbe früher festlegen.",
-        "Die gesamte Gerüstwand gleichmäßig ohne Bezug zur Anatomie reduzieren.",
-        "Anatomische Gerüstunterstützung, Schichtstärken und funktionelle Kontaktlage bereits vor Fertigung prüfen.",
-        "Die Verblendschicht am betroffenen Höcker generell dicker machen."
+        "Die gesamte Gerüstwand gleichmäßig ohne Bezug zur Anatomie reduzieren",
+        "Gerüststützung, Schichtstärke und Kontakte prüfen",
+        "Die Verblendschicht am betroffenen Höcker generell dicker machen",
+        "Nur die Zahnfarbe früher festlegen"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Eine abgestimmte Konstruktion unterstützt die Verblendung dort, wo Kräfte wirken.",
       "merksatz": "Konstruktion und Funktion früh prüfen.",
       "case": 0,
@@ -172,10 +172,10 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Welche Prüfung ist besonders sinnvoll?",
       "options": [
-        "Werkstoffkombination, Oxidschicht, Reinigung, Kontamination und Brennprotokoll nachvollziehen.",
-        "Ausschließlich die Farbe des Gegenkiefermodells kontrollieren.",
-        "Die Ursache sicher nur als zu hohen WAK bezeichnen.",
-        "Die Grenzfläche ungeprüft als kohäsiven Bruch klassifizieren."
+        "Werkstoffe, Oxid, Reinigung und Brennprotokoll",
+        "Ausschließlich die Farbe des Gegenkiefermodells kontrollieren",
+        "Die Grenzfläche ungeprüft als kohäsiven Bruch klassifizieren",
+        "Die Ursache sicher nur als zu hohen WAK bezeichnen"
       ],
       "correct": 0,
       "explanation": "Grenzflächenversagen kann mehrere chemische, thermische oder mechanische Ursachen haben.",
@@ -187,12 +187,12 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Wie ist vor einer erneuten Verblendung vorzugehen?",
       "options": [
-        "Gerüstzustand und systemgerechte Aufarbeitung prüfen; bei nicht zuverlässig geeigneter Grundlage neu fertigen.",
-        "Jede Oxidschicht unabhängig von Legierung möglichst dick wachsen lassen.",
-        "Weitere Keramik ohne Vorbehandlung auf die Schadstelle aufbringen.",
-        "Das Gerüst grundsätzlich nur hochglanzpolieren, unabhängig vom Verblendsystem."
+        "Weitere Keramik ohne Vorbehandlung auf die Schadstelle aufbringen",
+        "Das Gerüst grundsätzlich nur hochglanzpolieren, unabhängig vom Verblendsystem",
+        "Jede Oxidschicht unabhängig von Legierung möglichst dick wachsen lassen",
+        "Gerüstzustand kontrollieren, ggf. eine Neufertigung vornehmen"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Der vorgesehene Verbund muss auf einer geeigneten Oberfläche wiederhergestellt werden.",
       "merksatz": "Vor Neuverblendung Ursache und Untergrund klären.",
       "case": 1,
@@ -202,12 +202,12 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Wie lässt sich die Fehlervermeidung dokumentieren?",
       "options": [
-        "Freigegebene Werkstoffkombination, Konditionierungsparameter, Brennprotokoll und Prüfbefund zusammen erfassen.",
-        "Nur den Namen der Polierpaste notieren.",
-        "Nur die endgültige Zahnfarbe erfassen.",
-        "Auf Prozessdaten künftig verzichten."
+        "Nur den Namen der Polierpaste notieren",
+        "Auf Prozessdaten künftig verzichten",
+        "Materialkombination, Konditionierung, Brenn- und Prüfprotokoll",
+        "Nur die endgültige Zahnfarbe erfassen"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Nachvollziehbare Schritte vereinfachen die Kontrolle und Wiederholbarkeit.",
       "merksatz": "Verbundprozess dokumentieren.",
       "case": 1,
@@ -217,10 +217,10 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Welche Hypothese sollte gezielt geprüft werden?",
       "options": [
-        "Eine grundsätzlich zu hohe Härte des Modells.",
-        "Ungünstige thermische Gradienten und Restspannungen infolge der geänderten Kühlführung.",
-        "Ein ausschließlich falscher Zahnfarbton.",
-        "Die alleinige Annahme eines klinischen Überlastungsfehlers vor der Eingliederung."
+        "Ein ausschließlich falscher Zahnfarbton",
+        "Kühlgradienten und thermische Restspannungen",
+        "Eine grundsätzlich zu hohe Härte des Modells",
+        "Die alleinige Annahme eines klinischen Überlastungsfehlers vor der Eingliederung"
       ],
       "correct": 1,
       "explanation": "Zeitlicher Zusammenhang mit der Kühländerung begründet eine Prozesshypothese, beweist sie aber nicht.",
@@ -232,10 +232,10 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Wie gehst du mit den betroffenen Kronen um?",
       "options": [
-        "Nur überglasieren und Risse als vollständig behoben erklären.",
-        "Die Risse nur auf Fotos überdecken.",
-        "Nicht freigeben, Risse und Werkstoffzustand beurteilen sowie Herstellerprozess und geeignete Neufertigung oder Nacharbeit klären.",
-        "Kühlzeiten weiter verkürzen, um Arbeit zu sparen."
+        "Kühlzeiten weiter verkürzen, um Arbeit zu sparen",
+        "Nur überglasieren und Risse als vollständig behoben erklären",
+        "Sperren, Risse prüfen, Korrektur oder Neufertigung klären",
+        "Die Risse nur auf Fotos überdecken"
       ],
       "correct": 2,
       "explanation": "Eine oberflächliche Kaschierung stellt die Integrität der Verblendung nicht zuverlässig wieder her.",
@@ -247,12 +247,12 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Welche Maßnahme prüft die Wirksamkeit der Prozesskorrektur?",
       "options": [
-        "Zukünftig nur die Solltemperatur am Display ansehen.",
-        "Vorgesehenen Zyklus wiederherstellen, mit geeigneten Prüfstücken und Protokollen kontrollieren und Ergebnisse dokumentieren.",
-        "Nur die Kühlprogrammnummer umbenennen.",
-        "Alle Kontrollproben ohne Prüfung entsorgen."
+        "Alle Kontrollproben ohne Prüfung entsorgen",
+        "Zukünftig nur die Solltemperatur am Display ansehen",
+        "Sollzyklus wiederherstellen und dokumentiert prüfen",
+        "Nur die Kühlprogrammnummer umbenennen"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Eine kontrollierte Überprüfung zeigt, ob die wiederhergestellte Prozessführung wirksam ist.",
       "merksatz": "Prozessänderung mit Qualitätsbefund überprüfen.",
       "case": 2,
@@ -262,10 +262,10 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Welche optische Fehlerursache ist zu untersuchen?",
       "options": [
-        "Beleuchtungs- und mögliche Metamerieeffekte sowie Unterschiede in Helligkeit und Schichtoptik.",
-        "Eine zu hohe Lichtleistung des Polymerisationsgeräts als sicherer Grund.",
-        "Ein Fehler ausschließlich der Präparationsgrenze.",
-        "Ein zwangsläufiger Gerüstbruch."
+        "Beleuchtung, Metamerie und Schichtoptik",
+        "Ein zwangsläufiger Gerüstbruch",
+        "Eine zu hohe Lichtleistung des Polymerisationsgeräts als sicherer Grund",
+        "Ein Fehler ausschließlich der Präparationsgrenze"
       ],
       "correct": 0,
       "explanation": "Die wechselnde Wahrnehmung kann durch spektrale Unterschiede und Vergleichsbedingungen beeinflusst werden.",
@@ -277,12 +277,12 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Welche Korrekturentscheidung ist geeignet?",
       "options": [
-        "Sämtliche Schneidemassen unabhängig vom Befund entfernen.",
-        "Nur für das warme Laborlicht nacharbeiten.",
-        "Die Kronenstärke zur Farbkorrektur beliebig verringern.",
-        "Neue abgestimmte Farbreferenz verwenden, Helligkeit und individuelle Merkmale beurteilen und werkstoffgerecht korrigieren."
+        "Die Kronenstärke zur Farbkorrektur beliebig verringern",
+        "Sämtliche Schneidemassen unabhängig vom Befund entfernen",
+        "Farbreferenz erneuern, Helligkeit und Schichtung korrigieren",
+        "Nur für das warme Laborlicht nacharbeiten"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Ästhetische Korrektur braucht kontrollierte Referenzen und ausreichende Restschichtstärke.",
       "merksatz": "Farbanpassung nicht ohne Referenz.",
       "case": 3,
@@ -292,10 +292,10 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Was ist für künftige Fälle hilfreich?",
       "options": [
-        "Ausschließlich Aufnahme von Fotos ohne Farbvergleichsmuster.",
-        "Nur die Farbbestimmung am trockenen Modellstumpf.",
-        "Die gleiche Zahnfarbe für alle Frontzähne vorgeben.",
-        "Standardisierte Lichtbedingungen, Dokumentation der Farbzonen und geeigneter Referenzfotos."
+        "Nur die Farbbestimmung am trockenen Modellstumpf",
+        "Ausschließlich Aufnahme von Fotos ohne Farbvergleichsmuster",
+        "Die gleiche Zahnfarbe für alle Frontzähne vorgeben",
+        "Standardisierte Lichtbedingungen, Dokumentation der Farbzonen und geeigneter Referenzfotos"
       ],
       "correct": 3,
       "explanation": "Reproduzierbare Referenzen reduzieren Fehler in der Kommunikation und Schichtung.",
@@ -307,12 +307,12 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Welche Ursachen werden besonders geprüft?",
       "options": [
-        "Nur die Farbe der Glanzpolitur.",
-        "Lichtleistung, Materialzustand, Schichtdicke und vorgeschriebene Polymerisationsparameter.",
-        "Ausschließlich die Masse des Gegenkiefermodells.",
-        "Nur der WAK des Metallgerüsts."
+        "Lichtleistung, Materialzustand, Schichtdicke und vorgeschriebene Polymerisationsparameter",
+        "Ausschließlich die Masse des Gegenkiefermodells",
+        "Nur der WAK des Metallgerüsts",
+        "Nur die Farbe der Glanzpolitur"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Unzureichende Lichtdurchdringung oder ein fehlerhafter Prozess können die Polymerisation beeinträchtigen.",
       "merksatz": "Schicht und Härteprozess analysieren.",
       "case": 4,
@@ -322,12 +322,12 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Was ist vor der Freigabe zu tun?",
       "options": [
-        "Eine weitere Deckschicht ohne Prüfung auftragen.",
-        "Nur die Oberfläche härter polieren.",
-        "Die Arbeit sperren, Gerätestatus und Materialeignung prüfen und eine systemgerechte Korrektur oder Neufertigung festlegen.",
-        "Bei beliebig hoher Temperatur einen Keramikbrand ausführen."
+        "Sperren, Gerät und Material prüfen, Korrektur klären",
+        "Bei beliebig hoher Temperatur einen Keramikbrand ausführen",
+        "Eine weitere Deckschicht ohne Prüfung auftragen",
+        "Nur die Oberfläche härter polieren"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Unzureichende Aushärtung wird nicht durch optisches Finish zuverlässig behoben.",
       "merksatz": "Keine Freigabe bei unklarer Aushärtung.",
       "case": 4,
@@ -337,10 +337,10 @@ window.TRAININGS["lf9-fehleranalyse"] = {
     {
       "question": "Welche Vorbeugung ist sinnvoll?",
       "options": [
-        "Alle Komposite mit einem pauschalen Minimalzyklus verarbeiten.",
-        "Gerät entsprechend Vorgaben warten und prüfen, geeignete Schichten und dokumentierte Aushärteparameter verwenden.",
-        "Den Wartungsplan streichen.",
-        "Die Lichtleistung nur anhand der sichtbaren Helligkeit einschätzen."
+        "Den Wartungsplan streichen",
+        "Gerätewartung, Schichtstärken, Aushärteparameter",
+        "Die Lichtleistung nur anhand der sichtbaren Helligkeit einschätzen",
+        "Alle Komposite mit einem pauschalen Minimalzyklus verarbeiten"
       ],
       "correct": 1,
       "explanation": "Kontrollierte Gerätebedingungen und produktspezifische Verarbeitung sichern die Wiederholbarkeit.",

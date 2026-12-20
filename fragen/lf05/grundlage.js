@@ -5,46 +5,46 @@ window.TRAININGS["lf5-grundlage"] = {
     {
       "question": "Welche Funktion hat der Zahnschmelz?",
       "options": [
-        "Er bildet die hoch mineralisierte Schutzschicht der natürlichen Zahnkrone.",
-        "Er bildet den weichen Kern des Zahns.",
-        "Er ernährt die Pulpa direkt über Blutgefäße.",
-        "Er verankert die Zahnwurzel über Fasern im Knochen."
+        "Er verankert die Zahnwurzel über Fasern im Knochen",
+        "Er bildet den weichen Kern des Zahns",
+        "Hochmineralisierte Kronenschutzschicht",
+        "Er ernährt die Pulpa direkt über Blutgefäße"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Schmelz bedeckt die anatomische Krone und schützt das darunterliegende Dentin. Er besitzt keine eigenen Blutgefäße.",
       "merksatz": "Schmelz schützt die Krone."
     },
     {
       "question": "Welche Zahnsubstanz bildet den größten Teil des Zahnhartgewebes?",
       "options": [
-        "Wurzelzement",
-        "Schmelz",
         "Dentin",
-        "Pulpa"
+        "Schmelz",
+        "Pulpa",
+        "Wurzelzement"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Dentin liegt unter Schmelz beziehungsweise Zement und umgibt die Pulpa. Es bildet den Hauptanteil der Zahnsubstanz.",
       "merksatz": "Dentin bildet den Zahnkörper."
     },
     {
       "question": "Wie wird Zahn 26 im FDI-Schema bezeichnet?",
       "options": [
-        "Erster bleibender Molar im rechten Unterkiefer",
         "Erster bleibender Molar im linken Oberkiefer",
+        "Zweiter bleibender Prämolar im rechten Oberkiefer",
         "Zweiter bleibender Molar im linken Oberkiefer",
-        "Zweiter bleibender Prämolar im rechten Oberkiefer"
+        "Erster bleibender Molar im rechten Unterkiefer"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die erste Ziffer 2 steht für den linken Oberkiefer, die zweite Ziffer 6 für den ersten Molaren.",
       "merksatz": "Quadrant 2 links oben, 6 erster Molar."
     },
     {
       "question": "Welche Fläche einer Frontzahnkrone weist zur Lippe?",
       "options": [
-        "Palatinalfläche",
         "Distalfläche",
+        "Inzisalkante",
         "Labialfläche",
-        "Inzisalkante"
+        "Palatinalfläche"
       ],
       "correct": 2,
       "explanation": "Labial bedeutet zur Lippe hin. Die zum Gaumen gerichtete Fläche eines Oberkieferzahns heißt palatinal.",
@@ -53,12 +53,12 @@ window.TRAININGS["lf5-grundlage"] = {
     {
       "question": "Was bedeutet mesial?",
       "options": [
-        "Zur Wurzelspitze hin",
+        "Zur Mitte des Zahnbogens hin",
         "Zur Wange hin",
-        "Zum Ende des Zahnbogens hin",
-        "Zur Mitte des Zahnbogens hin"
+        "Zur Wurzelspitze hin",
+        "Zum Ende des Zahnbogens hin"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Mesial bezeichnet die zur Mittellinie des Zahnbogens gerichtete Seite. Distal bedeutet von ihr weg.",
       "merksatz": "Mesial zur Mitte, distal weg."
     },
@@ -66,23 +66,23 @@ window.TRAININGS["lf5-grundlage"] = {
       "question": "Was ist die typische Schneidefläche eines Schneidezahnes?",
       "options": [
         "Zentralfossa",
-        "Zervikaler Wulst",
         "Inzisalkante",
+        "Zervikaler Wulst",
         "Marginalleiste"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Die Schneidezähne besitzen eine Schneidekante anstelle einer ausgeprägten Kaufläche mit Höckern.",
       "merksatz": "Inzisalkante schneidet."
     },
     {
       "question": "Was bezeichnet ein Cingulum am Frontzahn?",
       "options": [
-        "Den erhabenen Bereich oral im zervikalen Kronendrittel",
-        "Den stärksten approximalen Kontaktbereich",
         "Die Verbindung zweier bukkaler Höcker",
+        "Den stärksten approximalen Kontaktbereich",
+        "Den erhabenen Bereich oral im zervikalen Kronendrittel",
         "Die zentrale Einsenkung eines Molaren"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Das Cingulum ist eine typische anatomische Erhebung an der lingualen oder palatinalen Seite von Frontzähnen.",
       "merksatz": "Cingulum: oraler Zahnhalswulst."
     },
@@ -90,95 +90,95 @@ window.TRAININGS["lf5-grundlage"] = {
       "question": "Wie viele Haupthöcker besitzt der bleibende erste Oberkiefermolar typischerweise?",
       "options": [
         "Drei",
-        "Vier",
         "Zwei",
+        "Vier",
         "Fünf obligate"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Die vier Hauptspitzen liegen mesiobukkal, distobukkal, mesiopalatinal und distopalatinal. Ein Carabelli-Merkmal kann zusätzlich auftreten.",
       "merksatz": "Oben erster Molar: vier Haupthöcker."
     },
     {
       "question": "Wie viele Höcker besitzt der bleibende erste Unterkiefermolar in der häufigen fünf-höckrigen Form?",
       "options": [
+        "Fünf: drei bukkal, zwei lingual",
         "Vier: zwei bukkal, zwei palatinal",
         "Drei: einer bukkal, zwei lingual",
-        "Fünf: drei bukkal, zwei lingual",
         "Fünf: zwei bukkal, drei lingual"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Der erste Unterkiefermolar ist häufig fünfhöckrig, wobei anatomische Varianten vorkommen. Seine typischen fünf Höcker umfassen drei bukkale beziehungsweise distale und zwei linguale.",
       "merksatz": "UK-Sechser häufig fünf Höcker."
     },
     {
       "question": "Was verbindet die Crista obliqua am typischen ersten Oberkiefermolaren?",
       "options": [
+        "Mesiobukkalen und distopalatinalen Höcker",
         "Die beiden bukkalen Höcker ausschließlich",
-        "Mesiopalatinalen und distobukkalen Höcker",
         "Die mesiale und distale Randleiste",
-        "Mesiobukkalen und distopalatinalen Höcker"
+        "Mesiopalatinalen und distobukkalen Höcker"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Die schräge Leiste verbindet den mesiopalatinalen mit dem distobukkalen Höcker und ist ein wichtiges Merkmal oberer Molaren.",
       "merksatz": "Crista obliqua verläuft schräg über die Kaufläche."
     },
     {
       "question": "Welche Struktur begrenzt eine Seitenzahnkaufläche nach mesial und distal?",
       "options": [
-        "Randleisten",
         "Zervikallinien",
+        "Höckerspitzen allein",
         "Zahnäquatoren",
-        "Höckerspitzen allein"
+        "Randleisten"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Marginal- oder Randleisten bilden die approximalen Grenzen der Kaufläche und beeinflussen die Kontaktgestaltung.",
       "merksatz": "Randleisten begrenzen die Kaufläche."
     },
     {
       "question": "Was ist eine Fossa auf der Kaufläche?",
       "options": [
-        "Eine schmale konvexe Höckerleiste",
-        "Eine Vertiefung zwischen Erhebungen der Kaufläche",
+        "Der größte Umfang der Außenfläche",
         "Die zervikale Begrenzung der Krone",
-        "Der größte Umfang der Außenfläche"
+        "Eine schmale konvexe Höckerleiste",
+        "Eine Vertiefung zwischen Erhebungen der Kaufläche"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Fossae bilden Einsenkungen in der okklusalen Topografie. In ihnen können funktionell abgestimmte Antagonistenkontakte liegen.",
       "merksatz": "Fossa ist eine Vertiefung."
     },
     {
       "question": "Welche Höcker übernehmen bei regulärer Seitenzahnokklusion typischerweise die Abstützung?",
       "options": [
-        "Obere bukkale und untere linguale Höcker",
-        "Obere und untere linguale Höcker",
         "Ausschließlich die Frontzähne",
-        "Obere palatinale und untere bukkale Höcker"
+        "OK palatinal und UK bukkal",
+        "Obere bukkale und untere linguale Höcker",
+        "Obere und untere linguale Höcker"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Bei regelrechter Verzahnung stützen die oberen oralen und unteren bukkalen Höcker die Kieferrelation. Andere Bisslagen können abweichen.",
       "merksatz": "Stützhöcker: oben innen, unten außen."
     },
     {
       "question": "Was bezeichnet ein Approximalkontakt?",
       "options": [
-        "Die Verbindung zwischen Schmelz und Dentin",
         "Den Kontakt zwischen Krone und Präparationsgrenze",
+        "Die Kontaktzone zwischen benachbarten Zähnen desselben Kiefers",
         "Den Kontakt eines Zahnes mit seinem Gegenkieferzahn",
-        "Die Kontaktzone zwischen benachbarten Zähnen desselben Kiefers"
+        "Die Verbindung zwischen Schmelz und Dentin"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Approximalkontakte unterstützen die geschlossene Zahnreihe und begrenzen unerwünschte Speiseeinlagerung.",
       "merksatz": "Approximal verbindet Nachbarn."
     },
     {
       "question": "Was kennzeichnet die Präparationsgrenze?",
       "options": [
-        "Sie liegt stets auf Höhe der Gingivagrenze.",
-        "Sie bestimmt ausschließlich die Lage des Antagonistenkontakts.",
-        "Sie entspricht immer dem natürlichen Zahnäquator.",
-        "Sie markiert den vorgesehenen Übergang vom präparierten Zahn zur unpräparierten Zahnhartsubstanz und dient als Referenz für den Kronenrand."
+        "Sie bestimmt ausschließlich die Lage des Antagonistenkontakts",
+        "Präparationsgrenze als Kronenrandreferenz",
+        "Sie entspricht immer dem natürlichen Zahnäquator",
+        "Sie liegt stets auf Höhe der Gingivagrenze"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Die Präparationsgrenze muss auf der Arbeitsunterlage sicher identifizierbar sein. Ihre Lage und Form variieren mit der Präparation.",
       "merksatz": "Die Grenze führt den Kronenrand."
     }

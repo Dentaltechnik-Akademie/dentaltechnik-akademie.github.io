@@ -5,12 +5,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Einheiten hat eine konventionelle dreigliedrige Schaltbrücke mit einer Zahnlücke?",
       "options": [
-        "Zwei herausnehmbare Basen ohne Verbindung.",
-        "Ein einzelnes Ersatzglied ohne Verankerung.",
-        "Drei voneinander unabhängige Einzelkronen.",
-        "Zwei Pfeilerverankerungen, ein Brückenglied und tragende Verbinder."
+        "Ein einzelnes Ersatzglied ohne Verankerung",
+        "Zwei herausnehmbare Basen ohne Verbindung",
+        "Zwei Verankerungen, Pontic und Verbinder",
+        "Drei voneinander unabhängige Einzelkronen"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Der Ersatz für den fehlenden Zahn wird mit zwei Verankerungen verbunden.",
       "merksatz": "Drei Einheiten, eine Versorgung.",
       "category": "Fachwissen und Anwendung"
@@ -18,12 +18,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Eine Brücke soll eine Lücke zwischen 24 und 26 schließen. Welches Brückenglied ersetzt den fehlenden Zahn?",
       "options": [
-        "24",
-        "26",
+        "23",
         "25",
-        "23"
+        "24",
+        "26"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Bei Pfeilern 24 und 26 liegt die Lücke an Position 25.",
       "merksatz": "Zahnnummern vor Konstruktion zuordnen.",
       "category": "Fachwissen und Anwendung"
@@ -31,12 +31,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Befundkombination ist vor der definitiven Pfeilerplanung besonders aussagekräftig?",
       "options": [
-        "Modellfarbe, Lieferzeit, Fräsermarke und Verpackung.",
-        "Klinischer Zahnhalteapparat, Restzahnhartsubstanz, Pfeilerachsen und Präparation.",
-        "Nur der E-Modul des Gerüsts.",
-        "Nur die Länge des Pontics."
+        "Nur der E-Modul des Gerüsts",
+        "Nur die Länge des Pontics",
+        "Klinischer Zahnhalteapparat, Restzahnhartsubstanz, Pfeilerachsen und Präparation",
+        "Modellfarbe, Lieferzeit, Fräsermarke und Verpackung"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Die klinische Eignung und die technische Geometrie gehören zusammen.",
       "merksatz": "Pfeilerbefund ganzheitlich betrachten.",
       "category": "Fachwissen und Anwendung"
@@ -44,12 +44,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Konstruktion wirkt wie ein einseitig auskragender Träger?",
       "options": [
-        "Monolithische Einzelkrone ohne Anhänger.",
-        "Freiendbrücke.",
-        "Herausnehmbarer Aufbissbehelf ohne Pontic.",
-        "Beidseitig abgestützte Schaltbrücke."
+        "Beidseitig abgestützte Schaltbrücke",
+        "Herausnehmbarer Aufbissbehelf ohne Pontic",
+        "Monolithische Einzelkrone ohne Anhänger",
+        "Freiendbrücke"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Ein Freiendglied besitzt am freien Ende keine zweite Pfeilerabstützung.",
       "merksatz": "Auskragung erzeugt Hebelwirkung.",
       "category": "Fachwissen und Anwendung"
@@ -57,12 +57,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Besonderheit ist bei Klebebrücken im Vergleich zu Vollkronenverankerungen wichtig?",
       "options": [
-        "Eine grundsätzlich großflächige Vollkronenpräparation.",
-        "Ein beliebiger Zement unabhängig von der Haftfläche.",
-        "Geeignete adhäsive Befestigungsflächen und systemgerechte Konditionierung.",
-        "Ein Verzicht auf Kontrolle der Okklusionsbeziehungen."
+        "Ein Verzicht auf Kontrolle der Okklusionsbeziehungen",
+        "Ein beliebiger Zement unabhängig von der Haftfläche",
+        "Eine grundsätzlich großflächige Vollkronenpräparation",
+        "Geeignete Haftflächen mit Systemkonditionierung"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Die Verankerung setzt eine geeignete adhäsive Verbindung voraus.",
       "merksatz": "Haftsystem und Flügelgeometrie abstimmen.",
       "category": "Fachwissen und Anwendung"
@@ -70,12 +70,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Was zeichnet eine teleskopierende herausnehmbare Brückenverankerung aus?",
       "options": [
-        "Aufeinander abgestimmte Primär- und Sekundärelemente mit definierter Halte- und Entnahmefunktion.",
-        "Ein einzelnes Pontic ohne Verankerung.",
-        "Eine reine Weichgewebeabstützung ohne Pfeilerbezug.",
-        "Ein dauerhaft unlösbar verschweißtes Primär- und Sekundärelement."
+        "Eine reine Weichgewebeabstützung ohne Pfeilerbezug",
+        "Passende Primär-/Sekundärteile mit lösbarem Halt",
+        "Ein dauerhaft unlösbar verschweißtes Primär- und Sekundärelement",
+        "Ein einzelnes Pontic ohne Verankerung"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Die definierten Elemente ermöglichen die vorgesehene Halteverbindung.",
       "merksatz": "Primär- und Sekundärteile zusammen planen.",
       "category": "Fachwissen und Anwendung"
@@ -83,12 +83,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Eigenschaft eines Pontics unterstützt die tägliche Reinigbarkeit besonders?",
       "options": [
-        "Scharfe Kanten in den Zwischenräumen.",
-        "Eine bewusst raue großflächige Basis.",
-        "Zugängliche, glatte und zum klinischen Profil passende Basal- und Approximalflächen.",
-        "Eine tiefe unzugängliche konkave Tasche."
+        "Scharfe Kanten in den Zwischenräumen",
+        "Zugängliche, glatte und zum klinischen Profil passende Basal- und Approximalflächen",
+        "Eine bewusst raue großflächige Basis",
+        "Eine tiefe unzugängliche konkave Tasche"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Form und Oberflächen beeinflussen den Pflegezugang.",
       "merksatz": "Reinigbarkeit ist Teil der Qualität.",
       "category": "Fachwissen und Anwendung"
@@ -96,12 +96,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Warum muss die okklusale Kontur mehrerer Ersatzglieder gemeinsam betrachtet werden?",
       "options": [
-        "Sie ersetzt die Randpassung.",
-        "Sie bestimmt allein die Sinterschrumpfung.",
-        "Sie beeinflusst nur die Zahnfarbe.",
-        "Sie beeinflusst Kraftangriffspunkte und funktionelle Kontaktbeziehungen der Gesamtversorgung."
+        "Kraftangriff und Funktionskontakte",
+        "Sie bestimmt allein die Sinterschrumpfung",
+        "Sie ersetzt die Randpassung",
+        "Sie beeinflusst nur die Zahnfarbe"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Die Brücke überträgt Kräfte über mehrere verbundene Einheiten.",
       "merksatz": "Funktion als Einheit prüfen.",
       "category": "Fachwissen und Anwendung"
@@ -109,10 +109,10 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welchen Zweck erfüllt eine kontrollierte Präparationsgrenzenmarkierung im CAD?",
       "options": [
-        "Sie dient der präzisen Definition des vorgesehenen Restaurationsrands.",
-        "Sie bestimmt automatisch die klinische Prognose.",
-        "Sie erzeugt die Gerüstfestigkeit.",
-        "Sie ersetzt die Kontrolle der Innenpassung."
+        "Definition der Restaurationsrandlage",
+        "Sie erzeugt die Gerüstfestigkeit",
+        "Sie ersetzt die Kontrolle der Innenpassung",
+        "Sie bestimmt automatisch die klinische Prognose"
       ],
       "correct": 0,
       "explanation": "Die Randlinie muss in den Daten korrekt erfasst und konstruktiv berücksichtigt werden.",
@@ -122,10 +122,10 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Folge kann ein eingeklemmter Approximalkontakt an einem Brückenpfeiler haben?",
       "options": [
-        "Der vollständige Sitz kann behindert werden.",
-        "Die Sinterschrumpfung wird kompensiert.",
-        "Der Zementspalt wird sicher gleichmäßig.",
-        "Die Festigkeit der Legierung erhöht sich."
+        "Verhinderter Gesamtsitz",
+        "Der Zementspalt wird sicher gleichmäßig",
+        "Die Sinterschrumpfung wird kompensiert",
+        "Die Festigkeit der Legierung erhöht sich"
       ],
       "correct": 0,
       "explanation": "Kontaktinterferenzen können Randabweichungen vortäuschen oder verursachen.",
@@ -135,12 +135,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Wann ist eine digital vorgeschlagene Verbinderfläche als ausreichend zu beurteilen?",
       "options": [
-        "Wenn die Dimension und Form für das konkrete System und die Indikation freigegeben und geprüft sind.",
-        "Wenn nur das maximale Außenmaß passt.",
-        "Wenn die Software keine Farbe im Verbinder anzeigt.",
-        "Wenn der CAD-Wert bei allen Werkstoffen gleich ist."
+        "Wenn nur das maximale Außenmaß passt",
+        "Wenn der CAD-Wert bei allen Werkstoffen gleich ist",
+        "Wenn die Software keine Farbe im Verbinder anzeigt",
+        "System- und indikationsgerechte Dimensionierung"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Die zulässige Gestaltung ist systemabhängig und umfasst mehr als eine Zahl.",
       "merksatz": "Keine universellen Mindestwerte annehmen.",
       "category": "Fachwissen und Anwendung"
@@ -148,10 +148,10 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Belastungsfolge ist bei größerem E-Modul und gleicher Geometrie im elastischen Balkenmodell zu erwarten?",
       "options": [
-        "Identische Durchbiegung unabhängig von E.",
-        "Eine automatisch höhere Bruchzähigkeit.",
-        "Geringere elastische Durchbiegung bei gleicher Kraft.",
-        "Größere Durchbiegung bei jeder Kraft."
+        "Identische Durchbiegung unabhängig von E",
+        "Größere Durchbiegung bei jeder Kraft",
+        "Geringere Durchbiegung bei gleicher Kraft",
+        "Eine automatisch höhere Bruchzähigkeit"
       ],
       "correct": 2,
       "explanation": "Der E-Modul geht in die elastische Biegesteifigkeit ein.",
@@ -161,12 +161,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Warum ist eine polierte keramische Funktionsfläche nach einer zulässigen Korrektur zu kontrollieren?",
       "options": [
-        "Politur erhöht in jedem Fall den WAK.",
-        "Rauheit kann Verschleißverhalten, Belaganlagerung und Werkstoffintegrität beeinflussen.",
-        "Sie garantiert nach jedem Abtrag ausreichende Mindeststärke.",
-        "Sie ersetzt Kontrolle der Okklusion."
+        "Sie garantiert nach jedem Abtrag ausreichende Mindeststärke",
+        "Politur erhöht in jedem Fall den WAK",
+        "Sie ersetzt Kontrolle der Okklusion",
+        "Verschleiß, Beläge und Werkstoffintegrität"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Die Bearbeitung muss systemgerecht abgeschlossen und überprüft werden.",
       "merksatz": "Nach Bearbeitung Oberfläche prüfen.",
       "category": "Fachwissen und Anwendung"
@@ -174,12 +174,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Information ist beim konventionellen Metallguss zur Vermeidung von Maßfehlern relevant?",
       "options": [
-        "Allein die Modellgröße ohne Verfahrensdaten.",
-        "Nur Anzahl der Goldpigmente.",
-        "Nur die Nummer der Farbskala.",
-        "Systemgerechte Einbettmasse, Maßänderung, Guss- und Abkühlprozess."
+        "Nur Anzahl der Goldpigmente",
+        "Nur die Nummer der Farbskala",
+        "Einbettung, Maßkompensation, Guss und Abkühlung",
+        "Allein die Modellgröße ohne Verfahrensdaten"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Die einzelnen Prozessschritte beeinflussen das Endmaß.",
       "merksatz": "Maßänderungen im Prozess beachten.",
       "category": "Fachwissen und Anwendung"
@@ -187,12 +187,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Was gehört zur digitalen Fertigungskontrolle bei Brückengerüsten?",
       "options": [
-        "Datensatzintegrität, Konstruktion, Werkzeug oder Bauprozess, Materialparameter und Endpassung.",
-        "Ausschließlich die Dauer des Scannens.",
-        "Nur die Anzeige des Dateinamens.",
-        "Nur die Kontrolle der E-Mail-Adresse."
+        "Nur die Kontrolle der E-Mail-Adresse",
+        "Nur die Anzeige des Dateinamens",
+        "Datensatzintegrität, Konstruktion, Werkzeug oder Bauprozess, Materialparameter und Endpassung",
+        "Ausschließlich die Dauer des Scannens"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Die gesamte Daten- und Prozesskette beeinflusst die Genauigkeit.",
       "merksatz": "Digital ist nicht automatisch fehlerfrei.",
       "category": "Fachwissen und Anwendung"
@@ -200,12 +200,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Eine Verblendung splittert über einem Pontic ab. Welche Prüfung ist besonders sinnvoll?",
       "options": [
-        "Den Schaden ungeprüft als reinen Farbfehler bezeichnen.",
-        "Nur die Form des Sockels.",
-        "Gerüstunterstützung, Schichtstärke, Bruchbild, Kontaktlage und thermische Prozessdaten.",
-        "Nur die Legierungsdichte ohne Bruchprüfung."
+        "Den Schaden ungeprüft als reinen Farbfehler bezeichnen",
+        "Nur die Legierungsdichte ohne Bruchprüfung",
+        "Nur die Form des Sockels",
+        "Gerüstunterstützung, Schichtstärke, Bruchbild, Kontaktlage und thermische Prozessdaten"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Chipping kann durch Geometrie, Last, Werkstoff und Verarbeitung beeinflusst werden.",
       "merksatz": "Schaden aus mehreren Blickwinkeln analysieren.",
       "category": "Fachwissen und Anwendung"
@@ -213,10 +213,10 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Warum ist die Herstellungsfreigabe eines adhäsiven Gerüstmaterials zu beachten?",
       "options": [
-        "Die Freigabe betrifft lediglich die Verpackung.",
-        "Es muss für Bauform, Lage und vorgesehenes Befestigungssystem geeignet sein.",
-        "Nur das billigste Material lässt sich adhäsiv verbinden.",
-        "Jede Keramik lässt sich identisch befestigen."
+        "Die Freigabe betrifft lediglich die Verpackung",
+        "Indikations- und systemgerechter Befestigungswerkstoff",
+        "Nur das billigste Material lässt sich adhäsiv verbinden",
+        "Jede Keramik lässt sich identisch befestigen"
       ],
       "correct": 1,
       "explanation": "Werkstoffsysteme unterscheiden sich in Konstruktion und Haftverfahren.",
@@ -226,10 +226,10 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Was kann bei der Phonetikprüfung einer Frontzahnbrücke auffallen?",
       "options": [
-        "Eine Veränderung des Fräsmaschinenprogramms allein.",
-        "Eine veränderte Lautbildung durch ungünstige Stellung oder palatinale Form der Ersatzglieder.",
-        "Eine Erhöhung der Legierungsdichte.",
-        "Eine direkte Änderung des Elastizitätsmoduls."
+        "Eine Erhöhung der Legierungsdichte",
+        "Phonetikstörung durch Zahnstellung oder Gaumenkontur",
+        "Eine Veränderung des Fräsmaschinenprogramms allein",
+        "Eine direkte Änderung des Elastizitätsmoduls"
       ],
       "correct": 1,
       "explanation": "Frontzahnkonturen beeinflussen Zungenbeziehungen und Luftstrom.",
@@ -239,12 +239,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Was ist bei einem sichtbaren Riss in einem tragenden Keramikverbinder zu tun?",
       "options": [
-        "Ohne Befund den Kontakt entfernen.",
-        "Nur überglasieren und unverändert abgeben.",
-        "Riss durch kräftigen Druck auf die Brücke testen.",
-        "Arbeit sperren, Integrität und Ursache beurteilen und geeignete Neufertigung oder zulässige Maßnahme klären."
+        "Sperren, Schaden prüfen, Korrektur oder Neufertigung klären",
+        "Nur überglasieren und unverändert abgeben",
+        "Riss durch kräftigen Druck auf die Brücke testen",
+        "Ohne Befund den Kontakt entfernen"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Sichtbare Strukturschäden dürfen nicht rein kosmetisch verdeckt werden.",
       "merksatz": "Riss ist ein Freigabehindernis.",
       "category": "Fachwissen und Anwendung"
@@ -252,12 +252,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Maßnahme ist bei unklarem Zahnarztauftrag zu einem neuen Brückenglied sinnvoll?",
       "options": [
-        "Den Auftrag eigenständig klinisch umdeuten.",
-        "Alle Angaben pauschal aus einem anderen Fall übernehmen.",
-        "Nur den Liefertermin ergänzen.",
-        "Fehlende Angaben zur Form, Funktion oder Indikation gezielt abstimmen."
+        "Alle Angaben pauschal aus einem anderen Fall übernehmen",
+        "Den Auftrag eigenständig klinisch umdeuten",
+        "Form-, Funktions- und Indikationsvorgaben abklären",
+        "Nur den Liefertermin ergänzen"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Auftragsklärung ist Teil der professionellen Planung.",
       "merksatz": "Offene Angaben klären.",
       "category": "Fachwissen und Anwendung"
@@ -265,12 +265,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Wie kann ein Labor eine wirtschaftliche Fertigung mit Materialschonung verbinden?",
       "options": [
-        "Freigegebene Dimensionen absichtlich unterschreiten.",
-        "Nicht zugelassene Reststoffe vermischen.",
-        "Passenden Herstellungsweg, effiziente Materialanordnung und kontrollierte Nacharbeit wählen.",
-        "Qualitätskontrollen komplett streichen."
+        "Geeigneter Fertigungsweg, effizientes Nesting, Nacharbeit",
+        "Freigegebene Dimensionen absichtlich unterschreiten",
+        "Nicht zugelassene Reststoffe vermischen",
+        "Qualitätskontrollen komplett streichen"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Wirtschaftlichkeit schließt Qualität und Arbeitsschutz ein.",
       "merksatz": "Effizienz ohne Qualitätsverlust.",
       "category": "Fachwissen und Anwendung"
@@ -278,12 +278,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Wie sind getrennt gesammelte Metall- und Keramikbearbeitungsreste zu behandeln?",
       "options": [
-        "Nach betrieblicher Gefährdungsbeurteilung und den geeigneten Entsorgungs- oder Recyclingwegen.",
-        "Ungeprüft als Rohstoff in jeder neuen Brücke einsetzen.",
-        "Grundsätzlich in den Ausguss geben.",
-        "Immer zusammen mit allen übrigen Resten vermischen."
+        "Grundsätzlich in den Ausguss geben",
+        "Ungeprüft als Rohstoff in jeder neuen Brücke einsetzen",
+        "Gefährdungsbeurteilung und geregelte Entsorgung",
+        "Immer zusammen mit allen übrigen Resten vermischen"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Materialgruppen benötigen geeignete und sichere Reststoffwege.",
       "merksatz": "Reststoffe fachgerecht trennen.",
       "category": "Fachwissen und Anwendung"
@@ -291,12 +291,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Aussage gilt für die Endprüfung eines mehrgliedrigen Gerüsts?",
       "options": [
-        "Eine optisch intakte Einzelverankerung beweist bereits Gesamtqualität.",
-        "Die Maßkontrolle kann entfallen, wenn die Brücke digital gefertigt wurde.",
-        "Nur die Kosten müssen geprüft werden.",
-        "Werkstoffhomogenität, Gesamtpassung und tragende Verbindungen müssen gemeinsam beurteilt werden."
+        "Eine optisch intakte Einzelverankerung beweist bereits Gesamtqualität",
+        "Homogenität, Passung und Verbindungsintegrität",
+        "Nur die Kosten müssen geprüft werden",
+        "Die Maßkontrolle kann entfallen, wenn die Brücke digital gefertigt wurde"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Eine Mehrgliedversorgung benötigt Kontrolle der gesamten Struktur.",
       "merksatz": "Gesamtprüfung statt Einzeleindruck.",
       "category": "Fachwissen und Anwendung"
@@ -304,12 +304,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Wie verbessert eine dokumentierte Team-Fehleranalyse die Fertigung?",
       "options": [
-        "Sie verbindet Befunde mit Ursachenhypothesen, Korrektur und erneuter Prüfung.",
-        "Sie dokumentiert nur das Datum und keine Befunde.",
-        "Sie löscht alle Prozessinformationen.",
-        "Sie ersetzt die Prüfung durch Pauschalschuldzuweisung."
+        "Sie ersetzt die Prüfung durch Pauschalschuldzuweisung",
+        "Befund, Ursache, Korrektur, Nachprüfung",
+        "Sie dokumentiert nur das Datum und keine Befunde",
+        "Sie löscht alle Prozessinformationen"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Nachvollziehbare Fehleranalysen fördern reproduzierbare Verbesserungen.",
       "merksatz": "Fehler erkennen, beheben und Wirkung prüfen.",
       "category": "Fachwissen und Anwendung"
@@ -344,12 +344,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Fläche ergibt sich?",
       "options": [
+        "20,80 mm²",
         "7,00 mm²",
-        "10,40 mm²",
         "6,60 mm²",
-        "20,80 mm²"
+        "10,40 mm²"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Es handelt sich lediglich um eine geometrische Übungsrechnung.",
       "merksatz": "Rechteckfläche = Breite mal Höhe.",
       "title": "Verbinderfläche im Modell",
@@ -371,12 +371,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Wie groß ist der Faktor der Durchbiegung?",
       "options": [
-        "0,579",
         "1,728",
+        "1,440",
         "1,200",
-        "1,440"
+        "0,579"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Die dritte Potenz bezieht sich auf das Verhältnis beider Spannweiten.",
       "merksatz": "L-Verhältnis hoch drei.",
       "title": "Spannweitenfaktor",
@@ -399,9 +399,9 @@ window.PRUEFUNGEN["lf10"] = {
       "question": "Welches Endmaß wird rechnerisch erreicht?",
       "options": [
         "27,20 mm",
-        "31,85 mm",
+        "36,80 mm",
         "4,80 mm",
-        "36,80 mm"
+        "31,85 mm"
       ],
       "correct": 0,
       "explanation": "Das Endmaß ist um den genannten Anteil verkleinert.",
@@ -425,12 +425,12 @@ window.PRUEFUNGEN["lf10"] = {
     {
       "question": "Welche Gesamtmasse wird geplant?",
       "options": [
-        "16,0 g",
         "18,0 g",
         "15,0 g",
+        "16,0 g",
         "12,0 g"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Der Zuschlag bezieht sich auf den gesamten Grundbedarf.",
       "merksatz": "Erst Gesamtbedarf, dann Reserve.",
       "title": "Massenreserve",
@@ -457,11 +457,11 @@ window.PRUEFUNGEN["lf10"] = {
       "question": "Welche Summe ergibt sich?",
       "options": [
         "54,00 €",
-        "91,50 €",
         "73,50 €",
-        "63,50 €"
+        "63,50 €",
+        "91,50 €"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Arbeitszeitkosten und Maschinenkosten addieren sich.",
       "merksatz": "Zeit in Stunden umrechnen.",
       "title": "Kalkulation zweier Prozessschritte",

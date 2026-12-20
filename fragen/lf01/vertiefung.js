@@ -5,34 +5,34 @@ window.TRAININGS["lf1-vertiefung"] = {
     {
       "question": "Warum entsteht Abbindeexpansion bei Dentalgips?",
       "options": [
-        "Verdunstung",
-        "Ausdehnung des Gefäßes",
-        "Auflösung der Kristalle",
-        "Wachstum und gegenseitige Behinderung der Dihydratkristalle"
+        "Wachstum und gegenseitige Behinderung der Dihydratkristalle",
+        "Auflösung der neu gebildeten Kristalle",
+        "Verdunstung des Anmischwassers aus der Gipsmasse",
+        "Wärmeausdehnung des Anmischgefäßes"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Wachsende Kristalle üben Kräfte aufeinander aus.",
       "merksatz": "Kristallwachstum verursacht Expansion."
     },
     {
       "question": "Warum darf ansteifender Gips nicht nachverdünnt werden?",
       "options": [
-        "Gips wird Kunststoff",
-        "Farbe wird dunkler",
-        "Festigkeit verdoppelt sich",
-        "Kristallgefüge wird gestört"
+        "Gleichmäßigeres Kristallgefüge bei gleicher Festigkeit",
+        "Vollständige Rückkehr ins ursprüngliche Halbhydrat",
+        "Gestörtes Kristallgefüge und Festigkeitsverlust",
+        "Erhöhte Endfestigkeit durch den Wasserüberschuss"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Nachbearbeitung stört das entstehende Gefüge.",
       "merksatz": "Ansteifenden Gips nicht nachverdünnen."
     },
     {
       "question": "Welche Folge hat längere Wasserlagerung von Alginat?",
       "options": [
-        "Keine Volumenänderung",
-        "Austrocknung",
+        "Erhöhung der Druckfestigkeit durch Hydratation",
+        "Schrumpfung durch Wasserabgabe",
         "Quellung durch Wasseraufnahme",
-        "Höhere Druckfestigkeit"
+        "Maßkonstanz durch Gleichgewicht der Flüssigkeit"
       ],
       "correct": 2,
       "explanation": "Imbibition verändert das Volumen.",
@@ -41,22 +41,22 @@ window.TRAININGS["lf1-vertiefung"] = {
     {
       "question": "Was unterscheidet C-Silikon von A-Silikon?",
       "options": [
-        "Flüchtiges Vernetzungsnebenprodukt",
-        "Keine Elastizität",
-        "Nur Wasser enthalten",
-        "Nicht abformfähig"
+        "Hydratation statt Vernetzung beim C-Silikon",
+        "Wasseraufnahme als Abbindemechanismus beim A-Silikon",
+        "Keine elastische Rückstellung beim C-Silikon",
+        "Flüchtiges Vernetzungsnebenprodukt beim C-Silikon"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Flüchtige Nebenprodukte können zu Schrumpfung führen.",
       "merksatz": "C-Silikon kann nachschrumpfen."
     },
     {
       "question": "Warum ist die Mischzeit bei Gips wichtig?",
       "options": [
-        "Einfluss auf Keimbildung und Abbinden",
-        "Keine Expansion",
-        "Nur Farbe",
-        "Ersetzt Dosierung"
+        "Einfluss auf Keimbildung und Abbindung",
+        "Ausschließlich eine Änderung der Gipsfarbe",
+        "Verhinderung jeder Abbindeexpansion",
+        "Unabhängigkeit von Pulver-Wasser-Verhältnis"
       ],
       "correct": 0,
       "explanation": "Mischdauer beeinflusst Kristallisationskeime.",
@@ -65,22 +65,22 @@ window.TRAININGS["lf1-vertiefung"] = {
     {
       "question": "Was unterscheidet anatomische und klinische Krone?",
       "options": [
-        "Schmelzbedeckt gegenüber sichtbar",
-        "Beide nur Wurzel",
-        "Anatomische Krone nur Dentin",
-        "Klinische immer größer"
+        "Wurzelzementbedeckter gegenüber freiliegendem Zahnabschnitt",
+        "Schmelzbedeckter gegenüber sichtbarem Zahnabschnitt",
+        "Anatomische Krone ist stets kleiner als die sichtbare Krone",
+        "Klinische Krone gegenüber vollständig pulpafreiem Zahn"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Die klinische Krone hängt vom Gingivaverlauf ab.",
       "merksatz": "Anatomisch: Schmelz. Klinisch: sichtbar."
     },
     {
       "question": "Welche Folge hat eine ungenaue Bissregistrierung?",
       "options": [
-        "Genauere Grenzen",
-        "Höhere Festigkeit",
-        "Falsche Kieferzuordnung und Kontakte",
-        "Weniger Expansion"
+        "Ungenaue Präparationsgrenze bei unveränderter Relation",
+        "Geringere Gipsfestigkeit nach der Modellmontage",
+        "Verfälschte Kieferrelation und Kontakte",
+        "Stärkere Expansion des Gipses im Gegenkiefermodell"
       ],
       "correct": 2,
       "explanation": "Die räumliche Zuordnung kann verfälscht sein.",
@@ -89,34 +89,34 @@ window.TRAININGS["lf1-vertiefung"] = {
     {
       "question": "Welche Bewegung erfolgt bei zunehmender Mundöffnung?",
       "options": [
-        "Nur seitwärts",
         "Rotation und Translation",
-        "Nur Rotation",
-        "Keine Gelenkbewegung"
+        "Ausschließlich Rotation",
+        "Seitwärtsbewegung ohne Gelenkbewegung",
+        "Ausschließlich Translation"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Dreh- und Gleitbewegungen wirken zusammen.",
       "merksatz": "Rotation und Translation ermöglichen Mundöffnung."
     },
     {
       "question": "Warum muss die Abformung fest am Löffel haften?",
       "options": [
-        "Schneller abbinden",
-        "Ablösung und Verformung vermeiden",
-        "Löffel leichter machen",
-        "Zahnfarbe erhalten"
+        "Erhöhung der Gipsfestigkeit beim Ausgießen",
+        "Beschleunigung der Silikonvernetzung beim Entformen",
+        "Verringerung des Löffelgewichts bei der Entnahme",
+        "Ablösung und Verzug der Abformung vermeiden"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Ablösungen können Dimensionsfehler verursachen.",
       "merksatz": "Sicherer Löffelverbund schützt Präzision."
     },
     {
       "question": "Welche Folge hat zu frühes Entformen?",
       "options": [
-        "Bessere Oberfläche",
-        "Keine Expansion",
-        "Höhere Endfestigkeit",
-        "Bruch und beschädigte Strukturen"
+        "Verminderung der Porosität durch frühe Entformung",
+        "Erhöhung der Endfestigkeit durch Nachhärtung",
+        "Vollständige Kompensation der Abbindeexpansion",
+        "Bruch und Beschädigung von Modellstrukturen"
       ],
       "correct": 3,
       "explanation": "Noch nicht erhärteter Gips ist mechanisch empfindlich.",
@@ -125,10 +125,10 @@ window.TRAININGS["lf1-vertiefung"] = {
     {
       "question": "Welche Bedeutung hat der Approximalkontakt?",
       "options": [
-        "Bestimmt Farbe",
-        "Stabilisiert Zahnreihe und reduziert Speiseimpaktion",
-        "Verhindert jede Bewegung",
-        "Ersetzt Zahnhalteapparat"
+        "Steigerung der Wurzelfestigkeit durch Kontaktpressung",
+        "Zahnreihenstabilität und Schutz vor Speiseeinlagerung",
+        "Ersatz der parodontalen Abstützung benachbarter Zähne",
+        "Vollständige Unterbindung physiologischer Zahnbewegung"
       ],
       "correct": 1,
       "explanation": "Physiologische Kontakte unterstützen die Zahnreihe.",
@@ -137,10 +137,10 @@ window.TRAININGS["lf1-vertiefung"] = {
     {
       "question": "Warum können lange Scanstrecken geometrische Fehler aufweisen?",
       "options": [
-        "STL ist zweidimensional",
-        "Registrierungsfehler können sich summieren",
-        "Digitale Modelle schrumpfen immer",
-        "Scanner erfasst nur Farbe"
+        "Stetige Schrumpfung digitaler Netzdateien",
+        "Kumulierte Registrierfehler entlang der Strecke",
+        "Verringerte Gipsfestigkeit mit zunehmender Scanlänge",
+        "Zunehmende Farberfassung ohne Forminformation"
       ],
       "correct": 1,
       "explanation": "Beim Zusammenfügen können Stitching-Fehler entstehen.",
@@ -149,22 +149,22 @@ window.TRAININGS["lf1-vertiefung"] = {
     {
       "question": "Was bedeutet Thixotropie?",
       "options": [
+        "Dauerhafte Volumenzunahme nach Bewegung",
         "Zeitabhängige Viskositätsabnahme unter Scherung mit Erholung in Ruhe",
-        "Sofortige Härtung bei Druck",
-        "Irreversible Volumenzunahme",
-        "Unlöslichkeit"
+        "Irreversible Viskositätszunahme bei Scherung",
+        "Sofortige elastische Rückstellung bei Druck"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Die Materialstruktur baut sich in Ruhe wieder auf.",
       "merksatz": "Unter Scherung fließfähiger, in Ruhe standfester."
     },
     {
       "question": "Warum sind geeignete Desinfektionsmittel und Einwirkzeiten wichtig?",
       "options": [
-        "Gezielte Vergrößerung",
-        "Unabhängige Gipsfestigkeit",
-        "Wirksamkeit und Dimensionsstabilität",
-        "Keine Kontrolle nötig"
+        "Materialfestigkeit durch verlängerte Einwirkzeit erhöhen",
+        "Geometrie der Abformung durch gezielte Quellung optimieren",
+        "Desinfektionswirkung und Maßhaltigkeit sicherstellen",
+        "Abbindeexpansion des späteren Gipses steuern"
       ],
       "correct": 2,
       "explanation": "Ungeeignete Mittel können Werkstoffe beeinträchtigen.",
@@ -174,9 +174,9 @@ window.TRAININGS["lf1-vertiefung"] = {
       "question": "Auftrag und Modell widersprechen sich. Was tun?",
       "options": [
         "Stoppen, dokumentieren und Rücksprache halten",
-        "Zahn erraten",
-        "Modell beschleifen",
-        "Auftrag heimlich ändern"
+        "Fehlenden Zahn aus der vorhandenen Lücke ableiten",
+        "Modell nach Auftragsannahme entsprechend beschleifen",
+        "Abweichung durch eigenständige Auftragsänderung beheben"
       ],
       "correct": 0,
       "explanation": "Widersprüche müssen vor Fertigung geklärt werden.",

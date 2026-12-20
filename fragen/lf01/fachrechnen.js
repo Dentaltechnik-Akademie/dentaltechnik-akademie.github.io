@@ -5,12 +5,12 @@ window.TRAININGS["lf1-rechnen"] = {
     {
       "question": "22 ml Wasser je 100 g Gips. Wie viel für 250 g?",
       "options": [
-        "44 ml",
         "75 ml",
         "55 ml",
-        "62,5 ml"
+        "62,5 ml",
+        "44 ml"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Proportional umrechnen.",
       "merksatz": "Mischungsverhältnis beachten.",
       "topic": 0,
@@ -29,10 +29,10 @@ window.TRAININGS["lf1-rechnen"] = {
     {
       "question": "30 ml Wasser je 100 g Gips. Wie viel Pulver für 75 ml?",
       "options": [
-        "200 g",
+        "150 g",
         "225 g",
         "250 g",
-        "150 g"
+        "200 g"
       ],
       "correct": 2,
       "explanation": "Die Formel nach Pulvermenge umstellen.",
@@ -53,12 +53,12 @@ window.TRAININGS["lf1-rechnen"] = {
     {
       "question": "80 mm Modell, Expansion 0,12 %. Längenänderung?",
       "options": [
+        "0,12 mm",
         "0,096 mm",
         "0,96 mm",
-        "0,12 mm",
         "0,0096 mm"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Expansion ist eine positive Längenänderung.",
       "merksatz": "Kleine Abweichungen sind relevant.",
       "topic": 1,
@@ -78,9 +78,9 @@ window.TRAININGS["lf1-rechnen"] = {
       "question": "60 mm Abformung schrumpft um 0,25 %. Endmaß?",
       "options": [
         "59,85 mm",
+        "59,25 mm",
         "59,95 mm",
-        "60,15 mm",
-        "59,25 mm"
+        "60,15 mm"
       ],
       "correct": 0,
       "explanation": "Schrumpfung vom Ausgangsmaß abziehen.",
@@ -101,12 +101,12 @@ window.TRAININGS["lf1-rechnen"] = {
     {
       "question": "Acht Modelle benötigen je 125 g Gips. Gesamtbedarf?",
       "options": [
-        "1,0 kg",
-        "0,8 kg",
+        "1,5 kg",
         "1,25 kg",
-        "1,5 kg"
+        "1,0 kg",
+        "0,8 kg"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Einzelbedarf mit Anzahl multiplizieren.",
       "merksatz": "1000 g = 1 kg.",
       "topic": 2,
@@ -125,12 +125,12 @@ window.TRAININGS["lf1-rechnen"] = {
     {
       "question": "750 g Gips plus 10 % Reserve. Gesamtmenge?",
       "options": [
-        "760 g",
-        "800 g",
+        "825 g",
         "775 g",
-        "825 g"
+        "760 g",
+        "800 g"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Reserve zur Grundmenge addieren.",
       "merksatz": "Reserve einplanen.",
       "topic": 2,
@@ -149,12 +149,12 @@ window.TRAININGS["lf1-rechnen"] = {
     {
       "question": "5 kg Gips kosten 42,50 €. Kosten für 180 g?",
       "options": [
-        "1,53 €",
         "1,80 €",
-        "4,25 €",
-        "2,35 €"
+        "1,53 €",
+        "2,35 €",
+        "4,25 €"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Preis pro Gramm mal Verbrauch.",
       "merksatz": "Einheiten angleichen.",
       "topic": 3,
@@ -173,12 +173,12 @@ window.TRAININGS["lf1-rechnen"] = {
     {
       "question": "2 % Gebrauchslösung, 1,5 Liter Endvolumen. Konzentrat?",
       "options": [
-        "150 ml",
         "15 ml",
-        "30 ml",
-        "20 ml"
+        "150 ml",
+        "20 ml",
+        "30 ml"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Bei Volumenprozent auf Endvolumen auffüllen; Herstellerangaben beachten.",
       "merksatz": "Konzentration und Einwirkzeit beachten.",
       "topic": 3,
@@ -197,9 +197,9 @@ window.TRAININGS["lf1-rechnen"] = {
     {
       "question": "Referenz 48,00 mm, Scan 48,12 mm. Relative Abweichung?",
       "options": [
-        "0,12 %",
         "2,5 %",
         "1,2 %",
+        "0,12 %",
         "0,25 %"
       ],
       "correct": 3,
@@ -221,12 +221,12 @@ window.TRAININGS["lf1-rechnen"] = {
     {
       "question": "18 Minuten Arbeitszeit bei 45 € pro Stunde. Kosten?",
       "options": [
-        "8,10 €",
         "13,50 €",
+        "12,00 €",
         "10,50 €",
-        "12,00 €"
+        "8,10 €"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Minuten in Stunden umrechnen.",
       "merksatz": "Zeitbasis beachten.",
       "topic": 4,
