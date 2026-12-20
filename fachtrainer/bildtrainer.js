@@ -108,7 +108,8 @@ function setPhase(next){
  $('study').hidden=!study;$('answer-form').hidden=!quiz;$('result').hidden=phase!=='result';
  $('image-labels').hidden=quiz;$('zoom-labels').hidden=quiz;
  $('progress').hidden=study;
- $('flip-main').textContent=study?'↻ Karte umdrehen':phase==='result'?'↻ Neu lernen':'↻ Zur Lernseite';
+ $('flip-main').textContent=study?'↻ Karte umdrehen – '+(mode==='beschriften'?'Beschriftung starten':'Zuordnung starten'):phase==='result'?'↻ Neu lernen':'↻ Zur Lernseite';
+ $('flip-bottom').textContent='↻ Karte umdrehen – '+(mode==='beschriften'?'Beschriftung starten':'Zuordnung starten');
  $('instruction').textContent=study
   ?'Lerne die beschriftete Abbildung und die Fachbegriffe. Drehe die Karte um, sobald du bereit bist.'
   :phase==='result'?'Vergleiche deine Antworten mit der beschrifteten Abbildung und den Lösungen.'
@@ -119,8 +120,6 @@ function setPhase(next){
 }
 function init(next){
  mode=next==='zuordnen'?'zuordnen':'beschriften';finished=false;items=[];
- $('mode-label').setAttribute('aria-pressed',String(mode==='beschriften'));
- $('mode-match').setAttribute('aria-pressed',String(mode==='zuordnen'));
  $('title').textContent=(mode==='beschriften'?'Bildbeschriftung':'Bildzuordnung')+' – Die 22 Schädelknochen';
  renderStudy();
  setPhase('study');
@@ -190,13 +189,6 @@ function flip(){
  if(!canLeave())return;init(mode);$('title').scrollIntoView({block:'start',behavior:'smooth'});
 }
 $('flip-main').onclick=flip;$('flip-bottom').onclick=flip;
-function changeMode(target){
- if(mode===target||!canLeave())return;
- init(target);
- try{const u=new URL(location.href);u.searchParams.set('modus',target);history.replaceState(null,'',u.href);}catch(_){}
-}
-$('mode-label').onclick=()=>changeMode('beschriften');
-$('mode-match').onclick=()=>changeMode('zuordnen');
 $('retry').onclick=()=>{init(mode);$('title').scrollIntoView({block:'start',behavior:'smooth'});};
 for(const a of document.querySelectorAll('.bild-nav a'))a.addEventListener('click',e=>{if(!canLeave())e.preventDefault();});
 window.addEventListener('beforeunload',e=>{if(dirty()){e.preventDefault();e.returnValue='';}});

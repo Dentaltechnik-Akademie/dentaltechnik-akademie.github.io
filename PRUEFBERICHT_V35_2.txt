@@ -1,3 +1,9 @@
+PRÜFBERICHT V35.2 – KOMPAKTER BILDTRAINER
+- Modus-Schalter entfernt, keine redundanten Selbstverweise.
+- Beide Fachtrainer-Links führen weiterhin in den jeweils richtigen Modus; Lernseite, Flip, Zoom, 22 Eingaben bzw. Selects, fehlerfreie und fehlerhafte Auswertung, Wiederholung und Verlassensschutz getestet (DOM-Simulation).
+- 13 LF: Navigation und Prüfungslogik unverändert; Regressionstests bestanden.
+- Fragebanken und Abbildung unverändert.
+--------------------------------
 PRÜFBERICHT V35.1 – BILDTRAINER WENDEKARTE (20.12.2026)
 - Beide Modi beginnen mit Lernseite: 22 Bildlabels und 22 gelistete deutsch/lateinische Lösungen.
 - Nach Flip: Lösungsliste und Bildlabels inklusive Zoom verborgen, 22 Eingaben/Zuordnungen sichtbar, Fortschritt korrekt.

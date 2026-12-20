@@ -1,4 +1,7 @@
-# Lern- & Prüfungsakademie Dental – V35.1 (20.12.2026)
+# Lern- & Prüfungsakademie Dental – V35.2 (20.12.2026)
+
+## V35.2: Kompakterer Bildtrainer
+Die redundanten Modus-Schalter auf der Lernseite sind entfernt. Bildbeschriftung und Bildzuordnung werden wie vorgesehen direkt im Fachtrainer über die beiden separaten Menükarten gewählt. Der zentrale Umdreh-Button benennt jetzt eindeutig den jeweiligen Start („Beschriftung starten“ bzw. „Zuordnung starten“). Lernseite, Zoom, Seitenhinweis, Auswertung und Rücknavigation bleiben unverändert.
 
 ## V35.1: Wendekarte im Bildtrainer
 - Beide Trainingsmodi starten auf der Lernseite: beschriftete Abbildung mit 22 direkt eingeblendeten deutschen Bezeichnungen, zusätzlich nummerierte Liste mit deutschen und lateinischen Begriffen. Nach „Karte umdrehen“ verschwinden alle Lösungseinblendungen auch in der Bildvergrößerung; Eingabe bzw. Zuordnung wird sichtbar.
