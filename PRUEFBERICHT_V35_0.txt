@@ -1,3 +1,14 @@
+PRÜFBERICHT V35.0 – BILDTRAINER DENTAL (20.12.2026)
+- 22 eindeutig nummerierte Positionen in zwei Gruppen (8 + 14), Quelle bildlich geprüft: jede Nummer je Gruppe vorhanden.
+- Bildbeschriftung: 22 Eingabefelder; deutsche/lateinische Begriffe, Synonyme, Seitenangabe, richtige/falsche Eingaben und 22/22 sowie 20/22 Auswertung getestet.
+- Bildzuordnung: 22 Selects, zufällige Fachwortreihenfolge, Nummer pro Gruppe eindeutig; Duplikat blockiert Auswertung, korrekte und falsche Zuordnungen getestet.
+- Wiederholung, Moduswechsel, Verlassensschutz, Bildvergrößerung, Ergebnisansichten und beide Menülinks sowie Navigationspaare geprüft (JavaScript/DOM-Simulation).
+- 13 LF: Regressionstests zu 91 Trainings, 26 Menüs, 13 Prüfungssimulationen bestanden; Fragebanken unverändert.
+- Abbildung schematisch, KI-bearbeitet nach Nutzer-Vorlage; nicht unabhängig auf genaue Knochenformen fachlich validiert. Bezeichnungen fachlich referenziert, Nummern folgen der Legende der Vorlage.
+- Keine Anmeldung, kein zusätzlicher Backend-Dienst, Admin-Platzhalter wie V33.0.
+- Lokaler Browser nicht verfügbar: Funktionstests mittels DOM-Simulation, keine vollständige Browserprüfung.
+--------------------------------
+Vorheriger Stand V33.0:
 PRÜFBERICHT V33.0 – 20.12.2026
 Dentaltechnik-Akademie | LF 13 und Antwortqualität LF 1–12
 

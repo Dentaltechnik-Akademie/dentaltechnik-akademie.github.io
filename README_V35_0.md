@@ -1,4 +1,14 @@
-# Lern- & Prüfungsakademie Dental – V33.0 (20.12.2026)
+# Lern- & Prüfungsakademie Dental – V35.0 (20.12.2026)
+
+## Neuer Bildtrainer Dental
+Die beiden bisherigen Platzhalter im Fachtrainer sind durch echte interaktive Übungen ersetzt.
+- **Bildbeschriftung:** 22 Eingabefelder, deutsche und lateinische Fachbegriffe, ausgewählte Synonyme und übliche rechts/links-Angaben. Ohne Seitenangabe zählt der richtige Knochenname; wird die falsche Seite ausdrücklich genannt, wird die Antwort als falsch gewertet.
+- **Bildzuordnung:** 22 Fachbegriffe in zufälliger Reihenfolge, jede Nummer innerhalb ihrer Gruppe nur einmal vergeben; doppelte Nummern verhindern die Auswertung.
+- Hirnschädel (8) und Gesichtsschädel (14) getrennt; die Nummern zählen je Gruppe separat. Die Seiten beziehen sich auf den dargestellten Schädel.
+- Fortschritt, Punkte, Prozent, Übungsnote und Lösungen nach Abgabe; Wiederholung; Bildvergrößerung; Navigation oben und unten zum Fachtrainer und zur Akademie. Keine Anmeldung, keine zentrale Speicherung.
+- Bild: durch KI bearbeitete Version der vom Betreiber bereitgestellten Illustration (Beschriftungslegende entfernt, deutsche Titel, ursprüngliche Nummern und Quellenvermerk Shashi Maurya erhalten). Die Nummer-Zuordnung folgt der Vorlage. Die anatomische Formtreue ist nicht unabhängig fachlich validiert; die Darstellung ist schematisch und kein Ersatz für einen Fachatlas. Nutzungsrechte der Vorlage für eine öffentliche Veröffentlichung vom Betreiber zu klären.
+- Fachbegriffe: OpenStax Anatomy & Physiology 2e, The Skull https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull ; Kenhub Gesichtsknochen https://www.kenhub.com/de/library/anatomie/gesicht . 8 + 14 = 22 Knochen.
+- Die 104 Fragenbanken (1.690 Aufgaben) und alle bestehenden LF-Funktionen bleiben unverändert. Der pausierte Admin-Bereich bleibt beim bisherigen öffentlich sichtbaren Platzhalter.
 
 ## Alle 13 Lernfelder vollständig
 LF 13 – Therapeutische Geräte herstellen (4. Ausbildungsjahr, 60 Unterrichtsstunden gemäß Rahmenlehrplan der Neuordnung 2022).
