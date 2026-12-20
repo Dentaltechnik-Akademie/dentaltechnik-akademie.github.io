@@ -1,6 +1,14 @@
-# Lern- & Prüfungsakademie Dental – V35.0 (20.12.2026)
+# Lern- & Prüfungsakademie Dental – V35.1 (20.12.2026)
 
-## Neuer Bildtrainer Dental
+## V35.1: Wendekarte im Bildtrainer
+- Beide Trainingsmodi starten auf der Lernseite: beschriftete Abbildung mit 22 direkt eingeblendeten deutschen Bezeichnungen, zusätzlich nummerierte Liste mit deutschen und lateinischen Begriffen. Nach „Karte umdrehen“ verschwinden alle Lösungseinblendungen auch in der Bildvergrößerung; Eingabe bzw. Zuordnung wird sichtbar.
+- Zurück zur Lernseite oder Wechsel des Modus bei bereits bearbeiteten Aufgaben nur nach Bestätigung; Wiederholung beginnt auf der Lernseite. Nach Auswertung erscheinen die Lösungen wieder.
+- Der deutliche Orientierungshinweis bleibt erhalten: in der Vorderansicht ist links im Bild anatomisch rechts (R); rechts im Bild anatomisch links (L). Die Grafik wird nicht tatsächlich horizontal gespiegelt.
+- Bildbeschriftung akzeptiert nun auch englische anatomische Fachbezeichnungen (frontal, parietal, temporal, occipital, sphenoid, ethmoid usw.), sowie eindeutige Schreibvarianten mit höchstens einem Zeichen Unterschied. Häufige Seiten-Tippfehler wie „rehts“ werden erkannt. Nahe oder exakte Bezeichnungen eines anderen Knochentyps und eine ausdrücklich falsche Seite bleiben falsch. Seitenangabe bleibt wie V35.0 freiwillig.
+- Eigene Testeingaben aus dem Nutzerfoto, z.B. „parital rehts“, „spenoid“, „etmoid“, „maxila rechts“, werden nun richtig bewertet. Keine pauschale Lösung für beliebige Fehlschreibungen.
+- Mobile, kompakte Bedienung: oben stets erreichbare Flip- und Vergrößerungsfunktion; reduzierte Bewegung wird berücksichtigt.
+
+## Bildtrainer Dental
 Die beiden bisherigen Platzhalter im Fachtrainer sind durch echte interaktive Übungen ersetzt.
 - **Bildbeschriftung:** 22 Eingabefelder, deutsche und lateinische Fachbegriffe, ausgewählte Synonyme und übliche rechts/links-Angaben. Ohne Seitenangabe zählt der richtige Knochenname; wird die falsche Seite ausdrücklich genannt, wird die Antwort als falsch gewertet.
 - **Bildzuordnung:** 22 Fachbegriffe in zufälliger Reihenfolge, jede Nummer innerhalb ihrer Gruppe nur einmal vergeben; doppelte Nummern verhindern die Auswertung.

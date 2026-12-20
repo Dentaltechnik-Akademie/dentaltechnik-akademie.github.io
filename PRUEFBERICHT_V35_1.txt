@@ -1,3 +1,13 @@
+PRÜFBERICHT V35.1 – BILDTRAINER WENDEKARTE (20.12.2026)
+- Beide Modi beginnen mit Lernseite: 22 Bildlabels und 22 gelistete deutsch/lateinische Lösungen.
+- Nach Flip: Lösungsliste und Bildlabels inklusive Zoom verborgen, 22 Eingaben/Zuordnungen sichtbar, Fortschritt korrekt.
+- Nach Auswertung: Punkte, Note, Lösungen sichtbar; Retry beginnt wieder auf Lernseite.
+- Tippfehlertoleranz und englische Synonyme: alle 8 sichtbaren Eingaben des Nutzerfotos (frontal, parital rehts/links, temporal rechts/links, occipital, spenoid, etmoid) akzeptiert; maxila rehts ebenso. Eine falsche Seite und ein anderer Knochenbegriff werden abgelehnt. Vollständige Tests 22/22 sowie 20/22.
+- Bildzuordnung: 22 Felder, Zufallsreihenfolge, Duplikat blockiert, Navigation, Flip, Zoom und Verlassensschutz getestet (DOM-Simulation).
+- 13 LF: Regressionstest 91 Trainings, 26 Menüs, 13 Prüfungssimulationen bestanden; Fragebanken und Bilddatei unverändert.
+- Abbildung und Nutzungsrechte weiterhin vom Betreiber zu prüfen; KI-bearbeitete schematische Vorlage nicht eigenständig fachlich validiert.
+--------------------------------
+Vorheriger Stand V35.0:
 PRÜFBERICHT V35.0 – BILDTRAINER DENTAL (20.12.2026)
 - 22 eindeutig nummerierte Positionen in zwei Gruppen (8 + 14), Quelle bildlich geprüft: jede Nummer je Gruppe vorhanden.
 - Bildbeschriftung: 22 Eingabefelder; deutsche/lateinische Begriffe, Synonyme, Seitenangabe, richtige/falsche Eingaben und 22/22 sowie 20/22 Auswertung getestet.

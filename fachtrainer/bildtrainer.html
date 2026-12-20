@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bildtrainer Dental – Die 22 Schädelknochen</title>
 <link rel="stylesheet" href="../design.css?v=29.2">
-<link rel="stylesheet" href="bildtrainer.css?v=35.0">
-<script defer src="bildtrainer.js?v=35.0"></script>
+<link rel="stylesheet" href="bildtrainer.css?v=35.1">
+<script defer src="bildtrainer.js?v=35.1"></script>
 </head>
 <body>
 <main id="bildtrainer">
@@ -17,12 +17,18 @@
 <button type="button" class="action" id="mode-label" aria-pressed="false">🖼️ Bildbeschriftung</button>
 <button type="button" class="action" id="mode-match" aria-pressed="false">🔢 Bildzuordnung</button>
 </div>
-<div class="bild-intro"><strong>Schädelanatomie · 22 Knochen</strong><p id="instruction"></p><small>Rechts und links beziehen sich auf die Seiten des dargestellten Schädels, nicht auf den Betrachter.</small></div>
-<div class="bild-progress" id="progress-box"><strong id="progress-label">0 / 22 bearbeitet</strong><progress id="progress" max="22" value="0" aria-label="Bearbeitete Aufgaben"></progress><button type="button" class="action" id="zoom-shortcut">🔍 Bild</button></div>
-<div class="bild-layout">
-<figure class="bild-figure"><button type="button" id="zoom-open" class="bild-imagebutton" aria-label="Schädelabbildung vergrößern"><img src="bilder/schaedelknochen.webp?v=35.0" width="941" height="1672" alt="Nummerierte, farbige Schädelknochen in Explosionsdarstellung. Oben Hirnschädel 1 bis 8, unten Gesichtsschädel 1 bis 14."><span>🔍 Abbildung vergrößern</span></button><figcaption>KI-bearbeitete Illustration nach Vorlage von Shashi Maurya. Schematische Darstellung; für exakte Knochenformen einen Fachatlas heranziehen.</figcaption></figure>
+<div class="bild-intro"><strong>Schädelanatomie · 22 Knochen</strong><p id="instruction"></p></div>
+<div class="bild-orientation" role="note"><strong>⚠ Seitenwechsel in der Vorderansicht</strong><div><span>← Bild links = <b>anatomisch rechts (R)</b></span><span>Bild rechts = <b>anatomisch links (L)</b> →</span></div></div>
+<div class="bild-progress" id="progress-box"><strong id="progress-label">Lernseite</strong><progress id="progress" max="22" value="0" aria-label="Bearbeitete Aufgaben" hidden></progress><button type="button" class="action" id="zoom-shortcut">🔍 Bild</button><button type="button" class="action flip-action" id="flip-main">↻ Karte umdrehen</button></div>
+<div class="bild-layout" id="bild-layout" data-phase="study">
+<figure class="bild-figure"><button type="button" id="zoom-open" class="bild-imagebutton" aria-label="Schädelabbildung vergrößern"><span class="bild-frame"><img src="bilder/schaedelknochen.webp?v=35.1" width="941" height="1672" alt="Nummerierte, farbige Schädelknochen in Explosionsdarstellung. Oben Hirnschädel 1 bis 8, unten Gesichtsschädel 1 bis 14."><span class="bild-labels" id="image-labels" aria-hidden="true"></span></span><span class="zoom-caption">🔍 Abbildung vergrößern</span></button><figcaption>KI-bearbeitete Illustration nach Vorlage von Shashi Maurya. Schematische Darstellung; für exakte Knochenformen einen Fachatlas heranziehen.</figcaption></figure>
 <div class="bild-work">
-<form id="answer-form" novalidate>
+<section id="study" class="bild-study" aria-label="Lernseite mit allen Lösungen">
+<section class="bild-panel"><h2>Hirnschädel · 8 Knochen</h2><div id="study-cranial" class="study-rows"></div></section>
+<section class="bild-panel"><h2>Gesichtsschädel · 14 Knochen</h2><div id="study-facial" class="study-rows"></div></section>
+<button type="button" class="action bild-submit flip-action" id="flip-bottom">↻ Karte umdrehen – jetzt abfragen</button>
+</section>
+<form id="answer-form" novalidate hidden>
 <section class="bild-panel" aria-labelledby="cranial-title"><h2 id="cranial-title">Hirnschädel · 8 Knochen</h2><div id="rows-cranial" class="bild-rows"></div></section>
 <section class="bild-panel" aria-labelledby="facial-title"><h2 id="facial-title">Gesichtsschädel · 14 Knochen</h2><div id="rows-facial" class="bild-rows"></div></section>
 <p id="validation" role="status" aria-live="polite"></p>
@@ -38,7 +44,7 @@
 </section>
 </div>
 </div>
-<dialog id="zoom" aria-label="Vergrößerte Schädelabbildung"><button class="action" type="button" id="zoom-close">× Schließen</button><img src="bilder/schaedelknochen.webp?v=35.0" width="941" height="1672" alt="Vergrößerte nummerierte Schädelabbildung mit zwei Gruppen"></dialog>
+<dialog id="zoom" aria-label="Vergrößerte Schädelabbildung"><button class="action" type="button" id="zoom-close">× Schließen</button><p class="zoom-orientation">Bild links = anatomisch rechts (R) · Bild rechts = anatomisch links (L)</p><div class="bild-frame zoom-frame"><img src="bilder/schaedelknochen.webp?v=35.1" width="941" height="1672" alt="Vergrößerte nummerierte Schädelabbildung mit zwei Gruppen"><div class="bild-labels" id="zoom-labels" aria-hidden="true"></div></div></dialog>
 <nav class="bild-nav bottom" aria-label="Navigation unten"><a class="action" href="../index.html#fachtrainer">← Zurück zum Fachtrainer</a><a class="action" href="../index.html">⌂ Startseite der Akademie</a></nav>
 </main>
 </body>

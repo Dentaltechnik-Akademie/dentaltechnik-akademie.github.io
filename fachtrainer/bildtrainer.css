@@ -57,3 +57,51 @@
 @media(max-width:720px){.bild-layout{display:block}.bild-figure{position:static;max-width:440px;margin:0 auto 10px}.bild-imagebutton img{max-height:none;width:100%}.bild-nav,.bild-mode{gap:6px}.bild-nav .action,.bild-mode .action{font-size:12px}.bild-row{font-size:13px}.bild-row input,.bild-row select{font-size:16px}.bild-panel{padding:8px}.bild-kpis strong{font-size:20px}}
 
 .bild-progress{position:sticky;top:0;z-index:3;background:var(--navy);padding:6px 0}.bild-progress button{flex:none;padding:6px 9px;font-size:12px!important}.bild-figure{top:48px}.bild-imagebutton img{max-height:calc(100vh - 135px)}@media(max-width:720px){.bild-figure{top:auto}.bild-imagebutton img{max-height:none}}
+
+/* V35.1: Lernseite und Abfrageseite – eine Wendekarte, mit klarer Seitenorientierung. */
+.bild-orientation{border:1px solid var(--gold);background:#20475f;border-radius:7px;padding:8px 10px;text-align:center;margin:8px 0;color:#e0e9ef;font-size:13px;line-height:1.4}
+.bild-orientation>strong{display:block;color:var(--gold);margin-bottom:4px;font-size:14px}
+.bild-orientation>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.bild-orientation>div span{border:1px solid #6d8491;border-radius:5px;padding:5px}
+.bild-orientation b{display:block;color:#fff}
+.flip-action{background:#d4b578!important;color:#163448!important;white-space:nowrap}
+.bild-progress{gap:7px;margin:6px 0;padding:7px 0;align-items:center}
+.bild-progress strong{flex:1}
+.bild-progress progress{flex:1;margin:0;min-width:40px}
+.bild-progress:has(progress:not([hidden])) strong{flex:0 0 auto}
+.bild-progress .flip-action{padding:9px 10px;font-size:13px!important}
+.bild-progress #zoom-shortcut{padding:9px 7px}
+.bild-frame{position:relative;display:block;width:min(100%,calc((100vh - 145px)*0.5628));margin:auto;container-type:inline-size}
+.bild-frame img,.bild-imagebutton .bild-frame img{display:block;width:100%;height:auto;max-height:none;max-width:none;margin:0}
+.bild-imagebutton .bild-frame,.bild-imagebutton .bild-labels{padding:0}
+.bild-imagebutton .zoom-caption{display:block;font-size:13px;padding:7px}
+.bild-labels{position:absolute;inset:0;pointer-events:none;display:block!important;line-height:1.05;font-weight:bold}
+#bildtrainer .bild-labels[hidden]{display:none!important}
+.bild-labels .bone-label{position:absolute;transform:translate(-50%,-50%);white-space:normal;width:max-content;max-width:23%;text-align:center;display:block;padding:2px 3px!important;font-size:clamp(8px,2.65cqw,16px)!important;letter-spacing:-.25px;color:#fff;background:#102e40eb;border:1px solid #d4b578;border-radius:4px;box-shadow:0 1px 3px #0008;overflow-wrap:normal;line-height:1.08}
+.bild-labels .bone-label.tight{max-width:16%;font-size:clamp(7px,2.35cqw,14px)!important;padding:2px 2px!important}
+.bild-labels .bone-label.long{max-width:22%;font-size:clamp(7px,2.35cqw,14px)!important}
+.study-rows{display:grid;gap:0}
+.study-row{display:flex;align-items:center;gap:9px;border-bottom:1px solid #49677a;padding:6px 0;font-size:14px}
+.study-row:last-child{border-bottom:0}
+.study-number{display:grid;place-items:center;flex:none;width:30px;height:30px;color:var(--gold);border:1px solid var(--gold);border-radius:50%;font-weight:bold;background:#102e40}
+.study-name{font-weight:bold;color:white;line-height:1.3}
+.study-latin{display:block;color:#b9c9d4;font-size:12px;font-style:italic;line-height:1.2}
+.zoom-frame{width:min(100%,941px);margin:8px auto 0}
+#zoom .zoom-frame img{max-width:none;width:100%;height:auto;margin:0}
+.zoom-orientation{font-size:13px;text-align:center;margin:8px 0;color:var(--gold)}
+.bild-layout[data-phase=quiz] .bild-frame{animation:flip-to-quiz .32s ease-out}
+.bild-layout[data-phase=study] .bild-frame{animation:flip-to-study .32s ease-out}
+@keyframes flip-to-quiz{from{transform:perspective(1000px) rotateY(-65deg);opacity:.25}to{transform:none;opacity:1}}
+@keyframes flip-to-study{from{transform:perspective(1000px) rotateY(65deg);opacity:.25}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.bild-layout .bild-frame{animation:none!important}}
+@media(max-width:720px){
+.bild-frame{width:100%}.bild-figure{max-width:440px}
+.bild-progress{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:5px}
+.bild-progress strong{font-size:11px;white-space:nowrap}
+.bild-progress progress{grid-column:1 / -1;grid-row:2;height:8px}
+.bild-progress .flip-action{font-size:11px!important;white-space:normal;padding:7px 5px}
+.bild-progress #zoom-shortcut{font-size:11px!important;padding:7px 4px;justify-self:end}
+.bild-orientation{font-size:12px;padding:6px}
+.bild-orientation>strong{font-size:13px}
+.study-row{font-size:13px;padding:5px 0}.study-number{width:26px;height:26px}.study-latin{font-size:11px}
+}
